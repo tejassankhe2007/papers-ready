@@ -38,8 +38,8 @@
     "questions": [
       {
         "id": "applicationType",
-        "question": "Are you applying for a new passport or renewing an existing one?",
-        "questionHi": "क्या आप नया पासपोर्ट बनवा रहे हैं या पुराना रिन्यू करा रहे हैं?",
+        "label": "Are you applying for a new passport or renewing an existing one?",
+        "labelHi": "क्या आप नया पासपोर्ट बनवा रहे हैं या पुराना रिन्यू करा रहे हैं?",
         "options": [
           {
             "value": "fresh",
@@ -47,16 +47,16 @@
             "labelHi": "नया / पहला पासपोर्ट"
           },
           {
-            "value": "reissue",
+            "value": "renewal",
             "label": "Renew / re-issue",
             "labelHi": "रिन्यू / दोबारा जारी"
           }
         ]
       },
       {
-        "id": "ageGroup",
-        "question": "How old is the applicant?",
-        "questionHi": "आवेदक की उम्र कितनी है?",
+        "id": "age",
+        "label": "How old is the applicant?",
+        "labelHi": "आवेदक की उम्र कितनी है?",
         "options": [
           {
             "value": "adult",
@@ -72,8 +72,8 @@
       },
       {
         "id": "serviceType",
-        "question": "Which service do you want?",
-        "questionHi": "आप कौन सी सेवा चाहते हैं?",
+        "label": "Which service do you want?",
+        "labelHi": "आप कौन सी सेवा चाहते हैं?",
         "options": [
           {
             "value": "normal",
@@ -89,8 +89,8 @@
       },
       {
         "id": "employment",
-        "question": "Is the applicant a government, PSU or statutory body employee?",
-        "questionHi": "क्या आवेदक सरकारी, PSU या सांविधिक निकाय का कर्मचारी है?",
+        "label": "Is the applicant a government, PSU or statutory body employee?",
+        "labelHi": "क्या आवेदक सरकारी, PSU या सांविधिक निकाय का कर्मचारी है?",
         "options": [
           {
             "value": "government",
@@ -160,7 +160,7 @@
         "why": "Shows that the applicant is an Indian citizen. It is usually covered by the birth certificate and identity documents.",
         "alternatives": [
           "Birth Certificate",
-          "Existing Indian passport (for re-issue)"
+          "Existing Indian passport (for renewal)"
         ],
         "ifMissing": "Check the official Document Advisor. Nationality is normally established by the birth certificate and identity proof.",
         "showIf": {},
@@ -170,13 +170,13 @@
         "id": "oldPassport",
         "name": "Existing passport (original)",
         "nameHi": "मौजूदा पासपोर्ट (मूल)",
-        "why": "Needed to check the old details and decide the re-issue category.",
+        "why": "Needed to check the old details and decide the renewal category.",
         "alternatives": [
           "Previous passport booklet",
           "For a lost passport: police FIR and the official lost-passport documents"
         ],
-        "ifMissing": "For a lost passport, follow the official lost-passport process and carry the FIR. Otherwise a re-issue cannot proceed.",
-        "showIf": { "applicationType": ["reissue"] },
+        "ifMissing": "For a lost passport, follow the official lost-passport process and carry the FIR. Otherwise a renewal cannot proceed.",
+        "showIf": { "applicationType": "renewal" },
         "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
       },
       {
@@ -188,7 +188,7 @@
           "Self-attested first and last pages of each parent's passport"
         ],
         "ifMissing": "If a parent does not hold a passport, carry that parent's identity and address proof instead. Confirm with your PSK.",
-        "showIf": { "ageGroup": ["minor"] },
+        "showIf": { "age": "minor" },
         "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
       },
       {
@@ -202,7 +202,7 @@
           "Parent's bank passbook with address"
         ],
         "ifMissing": "Use another parent address proof from the official list.",
-        "showIf": { "ageGroup": ["minor"] },
+        "showIf": { "age": "minor" },
         "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
       },
       {
@@ -216,7 +216,7 @@
           "Annexure H — Prior Intimation Letter"
         ],
         "ifMissing": "Ask your employer for the correct annexure. Without it the application is incomplete.",
-        "showIf": { "employment": ["government"] },
+        "showIf": { "employment": "government" },
         "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
       },
       {
@@ -229,23 +229,23 @@
           "Any 2 documents from the official Tatkaal list (minors)"
         ],
         "ifMissing": "Choose documents from the official Tatkaal list. Missing Tatkaal proof delays the application.",
-        "showIf": { "serviceType": ["tatkaal"] },
+        "showIf": { "serviceType": "tatkaal" },
         "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
       }
     ],
     "rejectionTips": [
       {
-        "reason": "The address on the application does not match the address proof.",
+        "title": "The address on the application does not match the address proof.",
         "fix": "Copy the address exactly as printed on your proof, and carry the original plus a self-attested copy.",
         "source": "https://www.passportindia.gov.in/psp/GettingStarted"
       },
       {
-        "reason": "Originals or self-attested photocopies are missing at the PSK.",
+        "title": "Originals or self-attested photocopies are missing at the PSK.",
         "fix": "Carry every original document and one self-attested photocopy of each. Photographs are taken at the PSK.",
         "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
       },
       {
-        "reason": "Incomplete Tatkaal supporting documents.",
+        "title": "Incomplete Tatkaal supporting documents.",
         "fix": "Adults need 3 of the 13 Tatkaal documents; minors need 2 of the 6. Check the official list before booking.",
         "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
       }

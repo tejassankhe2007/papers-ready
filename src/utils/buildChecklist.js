@@ -5,8 +5,8 @@
  * matches the answers. An empty or missing `showIf` means "always show".
  *
  * Condition shape:
- *   showIf: { applicationType: ["reissue"], ageGroup: ["minor"] }
- * Every key must match. Values are compared against the answer for that key.
+ *   showIf: { applicationType: "renewal", age: "minor" }
+ * Every key must match. A value may also be an array of accepted answers.
  *
  * @param {object} task - A task object from tasks.json.
  * @param {Record<string, string>} answers - Question id -> chosen option value.

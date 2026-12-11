@@ -52,12 +52,11 @@ function Home() {
               Official sources. No guesswork.
             </p>
             <h1 className="font-display text-3xl font-bold leading-tight text-primary sm:text-5xl">
-              Stop getting rejected at the counter.
+              Never get sent back from an office.
             </h1>
             <p className="mt-4 max-w-2xl text-lg text-slate-600">
-              Answer a few simple questions and get the exact document checklist
-              for Indian government services — with official links and
-              rejection tips.
+              DigiLocker stores your papers. We tell you if they will actually
+              get accepted.
             </p>
 
             <div className="mt-6">

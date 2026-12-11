@@ -16,17 +16,17 @@ const cases = [
     name: 'Fresh · Adult · Normal · Not a government employee',
     answers: {
       applicationType: 'fresh',
-      ageGroup: 'adult',
+      age: 'adult',
       serviceType: 'normal',
       employment: 'other',
     },
     expected: ['dob', 'identity', 'residence', 'nationality'],
   },
   {
-    name: 'Re-issue · Adult · Normal · Not a government employee',
+    name: 'Renewal · Adult · Normal · Not a government employee',
     answers: {
-      applicationType: 'reissue',
-      ageGroup: 'adult',
+      applicationType: 'renewal',
+      age: 'adult',
       serviceType: 'normal',
       employment: 'other',
     },
@@ -36,7 +36,7 @@ const cases = [
     name: 'Fresh · Minor · Normal · Not a government employee',
     answers: {
       applicationType: 'fresh',
-      ageGroup: 'minor',
+      age: 'minor',
       serviceType: 'normal',
       employment: 'other',
     },
@@ -50,10 +50,10 @@ const cases = [
     ],
   },
   {
-    name: 'Re-issue · Adult · Tatkaal · Government employee',
+    name: 'Renewal · Adult · Tatkaal · Government employee',
     answers: {
-      applicationType: 'reissue',
-      ageGroup: 'adult',
+      applicationType: 'renewal',
+      age: 'adult',
       serviceType: 'tatkaal',
       employment: 'government',
     },
@@ -71,7 +71,7 @@ const cases = [
     name: 'Fresh · Minor · Tatkaal · Government employee',
     answers: {
       applicationType: 'fresh',
-      ageGroup: 'minor',
+      age: 'minor',
       serviceType: 'tatkaal',
       employment: 'government',
     },

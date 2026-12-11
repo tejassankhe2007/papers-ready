@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 
-function TaskQuestions() {
+function Questions() {
   const { id } = useParams()
 
   return (
@@ -19,4 +19,4 @@ function TaskQuestions() {
   )
 }
 
-export default TaskQuestions
+export default Questions

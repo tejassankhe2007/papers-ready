@@ -1,9 +1,11 @@
 # Papers Ready
 
-Papers Ready is a mobile-first guidance tool that turns confusing Indian
-government form requirements into a clear document checklist. Users answer a
-few questions, and the app builds the exact list of documents they need, with
-official sources and common rejection reasons.
+**DigiLocker stores your papers. We tell you if they will actually get accepted.**
+
+Papers Ready is a mobile-first guidance tool for Indian government services.
+Pick a task (passport, driving licence, PAN, Aadhaar and more), answer a few
+simple questions, and get the exact document checklist for your situation —
+with official sources and the top reasons people get rejected.
 
 > This is a guidance tool. Always confirm details on the official website
 > before visiting an office.
@@ -23,13 +25,15 @@ npm install
 npm run dev
 ```
 
-Open the printed local URL (default `http://localhost:5173`).
+Open the printed local URL (default `http://localhost:5173`). If `localhost`
+resolves to IPv6 on Windows, use `http://127.0.0.1:5173`.
 
 ## Build and test
 
 ```bash
 npm run build      # production build into dist/
 npm run lint       # oxlint
+npm run test:logic # buildChecklist test cases
 npm run test:smoke # boots the preview server and checks every route
 ```
 
@@ -37,15 +41,36 @@ npm run test:smoke # boots the preview server and checks every route
 
 ```
 src/
-  components/   Shared layout (Navbar, Footer, Layout)
-  pages/        Home, TaskQuestions, Checklist, About, NotFound
+  components/   Navbar, Footer, Layout, TaskCard
+  pages/        Home, Questions, Checklist, About, NotFound
+  data/         tasks.json, taskCatalog.js
+  utils/        buildChecklist.js
   index.css     Tailwind entry + design tokens
 tailwind.config.js   Brand colours and fonts
 vercel.json          SPA rewrite so deep links work on refresh
 public/_redirects    Netlify equivalent
-docs/                Project blueprint and step prompts
-scripts/             Smoke test
+docs/                Blueprint and step prompts
+scripts/             Logic + smoke tests
 ```
+
+## Data sources
+
+The Passport task was checked against these official pages on 11 Dec 2026:
+
+- https://www.passportindia.gov.in/psp/onlineHtml/feeDocument
+- https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp
+- https://www.passportindia.gov.in/psp/GettingStarted
+- https://www.passportindia.gov.in/psp/apply
+- https://www.passportindia.gov.in/psp/FeeCalculator
+- https://services1.passportindia.gov.in/psp/FaqServicesAvailable
+
+Known caveats:
+
+- Processing time is not published as a fixed number; the app says to check
+  the official site.
+- The official fee page lists ₹2,500 for a 36-page adult passport, while an RPO
+  advisory PDF shows ₹1,500. The app tells users to confirm on the official Fee
+  Calculator.
 
 ## Deploy
 
@@ -54,6 +79,5 @@ to `index.html`, so refreshing `/task/passport/checklist` works.
 
 ## Docs
 
+- `docs/Reject-Proof-Checker-Project-Blueprint.md` — the source of truth.
 - `docs/Papers-Ready-Step-Prompts.md` — build steps and master prompt.
-- The project blueprint (`Reject-Proof-Checker-Project-Blueprint.md`) was not
-  included with the prompts; add it to `docs/` when available.
