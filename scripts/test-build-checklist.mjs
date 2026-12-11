@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
-import { buildChecklist } from '../src/utils/buildChecklist.js'
+import { buildChecklist, calculateReadiness } from '../src/utils/buildChecklist.js'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const tasks = JSON.parse(
@@ -114,6 +114,63 @@ console.log(`${alwaysShown ? 'PASS' : 'FAIL'}  Missing answers never keep condit
 
 if (unknownTask.length !== 0 || emptyAnswers.length !== 4 || !alwaysShown) {
   failures += 1
+}
+
+// Readiness must be safe at 0 documents and must ignore stale/duplicate ticks.
+const readinessCases = [
+  {
+    name: 'Empty checklist is 0% ready',
+    checkedIds: [],
+    documents: [],
+    expected: { checkedCount: 0, totalCount: 0, percent: 0, isReady: false },
+  },
+  {
+    name: 'No ticks gives 0%',
+    checkedIds: [],
+    documents: [{ id: 'a' }, { id: 'b' }],
+    expected: { checkedCount: 0, totalCount: 2, percent: 0, isReady: false },
+  },
+  {
+    name: 'One of two ticks gives 50%',
+    checkedIds: ['a'],
+    documents: [{ id: 'a' }, { id: 'b' }],
+    expected: { checkedCount: 1, totalCount: 2, percent: 50, isReady: false },
+  },
+  {
+    name: 'All ticks gives 100% and ready',
+    checkedIds: ['a', 'b'],
+    documents: [{ id: 'a' }, { id: 'b' }],
+    expected: { checkedCount: 2, totalCount: 2, percent: 100, isReady: true },
+  },
+  {
+    name: 'Duplicate and stale ids are ignored',
+    checkedIds: ['a', 'a', 'stale'],
+    documents: [{ id: 'a' }, { id: 'b' }],
+    expected: { checkedCount: 1, totalCount: 2, percent: 50, isReady: false },
+  },
+  {
+    name: 'Bad input does not throw',
+    checkedIds: null,
+    documents: null,
+    expected: { checkedCount: 0, totalCount: 0, percent: 0, isReady: false },
+  },
+]
+
+for (const testCase of readinessCases) {
+  const actual = calculateReadiness(testCase.checkedIds, testCase.documents)
+  const passed =
+    actual.checkedCount === testCase.expected.checkedCount &&
+    actual.totalCount === testCase.expected.totalCount &&
+    actual.percent === testCase.expected.percent &&
+    actual.isReady === testCase.expected.isReady
+
+  if (!passed) failures += 1
+
+  console.log(`${passed ? 'PASS' : 'FAIL'}  ${testCase.name}`)
+  if (!passed) {
+    console.log(`      got:      ${JSON.stringify(actual)}`)
+    console.log(`      expected: ${JSON.stringify(testCase.expected)}`)
+  }
 }
 
 if (failures) {

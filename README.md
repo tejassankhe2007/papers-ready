@@ -33,7 +33,8 @@ resolves to IPv6 on Windows, use `http://127.0.0.1:5173`.
 ```bash
 npm run build      # production build into dist/
 npm run lint       # oxlint
-npm run test:logic # buildChecklist test cases
+npm run test:logic # buildChecklist + readiness test cases
+npm run test:storage # localStorage key, read, write and clear tests
 npm run test:smoke # boots the preview server and checks every route
 ```
 
@@ -44,7 +45,7 @@ src/
   components/   Navbar, Footer, Layout, TaskCard
   pages/        Home, Questions, Checklist, About, NotFound
   data/         tasks.json, taskCatalog.js
-  utils/        buildChecklist.js
+  utils/        buildChecklist.js, checklistStorage.js
   index.css     Tailwind entry + design tokens
 tailwind.config.js   Brand colours and fonts
 vercel.json          SPA rewrite so deep links work on refresh

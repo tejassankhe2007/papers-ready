@@ -30,4 +30,35 @@ export function buildChecklist(task, answers = {}) {
   })
 }
 
+/**
+ * Calculate readiness for the filtered checklist.
+ *
+ * - Stale or unknown ids never inflate the score.
+ * - Duplicate ids are counted once.
+ * - An empty checklist is 0% ready, never NaN or Infinity.
+ */
+export function calculateReadiness(checkedIds, documents) {
+  const validDocuments = Array.isArray(documents) ? documents : []
+  const totalCount = validDocuments.length
+  const validIds = new Set(
+    validDocuments.map((document) => document?.id).filter(Boolean),
+  )
+
+  const checkedCount = new Set(
+    (Array.isArray(checkedIds) ? checkedIds : []).filter((id) =>
+      validIds.has(id),
+    ),
+  ).size
+
+  const percent =
+    totalCount === 0 ? 0 : Math.round((checkedCount / totalCount) * 100)
+
+  return {
+    checkedCount,
+    totalCount,
+    percent,
+    isReady: totalCount > 0 && checkedCount === totalCount,
+  }
+}
+
 export default buildChecklist
