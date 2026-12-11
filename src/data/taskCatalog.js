@@ -1,0 +1,95 @@
+import {
+  BookUser,
+  Car,
+  CreditCard,
+  Fingerprint,
+  Vote,
+  Landmark,
+  Wheat,
+  IndianRupee,
+  ScrollText,
+  GraduationCap,
+} from 'lucide-react'
+import tasks from './tasks.json'
+
+// Every service the app plans to cover. `available` is derived from
+// tasks.json, so a card becomes clickable as soon as its data exists.
+const catalog = [
+  {
+    id: 'passport',
+    name: 'Passport',
+    nameHi: 'पासपोर्ट',
+    icon: BookUser,
+    description: 'New passport or renewal — the exact documents to carry.',
+  },
+  {
+    id: 'driving-licence',
+    name: 'Driving Licence',
+    nameHi: 'ड्राइविंग लाइसेंस',
+    icon: Car,
+    description: "Learner's licence or permanent DL — forms, fees and documents.",
+  },
+  {
+    id: 'pan',
+    name: 'PAN Card',
+    nameHi: 'पैन कार्ड',
+    icon: CreditCard,
+    description: 'Apply for a new PAN or correct your existing one.',
+  },
+  {
+    id: 'aadhaar-update',
+    name: 'Aadhaar Update',
+    nameHi: 'आधार अपडेट',
+    icon: Fingerprint,
+    description: 'Change address, name, date of birth or mobile number.',
+  },
+  {
+    id: 'voter-id',
+    name: 'Voter ID',
+    nameHi: 'वोटर आईडी',
+    icon: Vote,
+    description: 'Register as a voter or correct your voter card details.',
+  },
+  {
+    id: 'bank-account',
+    name: 'Bank Account',
+    nameHi: 'बैंक खाता',
+    icon: Landmark,
+    description: 'Open a savings account with the right KYC documents.',
+  },
+  {
+    id: 'ration-card',
+    name: 'Ration Card',
+    nameHi: 'राशन कार्ड',
+    icon: Wheat,
+    description: 'New ration card or add/remove a family member.',
+  },
+  {
+    id: 'income-certificate',
+    name: 'Income Certificate',
+    nameHi: 'आय प्रमाण पत्र',
+    icon: IndianRupee,
+    description: 'Income proof for scholarships, schemes and admissions.',
+  },
+  {
+    id: 'caste-certificate',
+    name: 'Caste Certificate',
+    nameHi: 'जाति प्रमाण पत्र',
+    icon: ScrollText,
+    description: 'Category certificate for reservations and scheme benefits.',
+  },
+  {
+    id: 'scholarship',
+    name: 'Scholarship',
+    nameHi: 'छात्रवृत्ति',
+    icon: GraduationCap,
+    description: 'State and central scholarship document checklists.',
+  },
+]
+
+const dataById = new Map(tasks.map((task) => [task.id, task]))
+
+export const taskCatalog = catalog.map((task) => ({
+  ...task,
+  available: Boolean(dataById.get(task.id)?.questions?.length),
+}))
