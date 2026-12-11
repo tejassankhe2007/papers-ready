@@ -1,0 +1,1069 @@
+# Papers Ready — Project Handoff
+
+**Last updated:** 12 Dec 2026<br>
+**Repository:** https://github.com/tejassankhe2007/papers-ready<br>
+**Branch:** `main`<br>
+**Latest feature commit:** `e6e15d1` — `feat: add official help channels and common questions`<br>
+**Remote status:** `main` is clean and pushed. The newest commit is the one that added this handoff file.<br>
+**Handoff commit:** run `git log -1 -- PROJECT_HANDOFF.md` to see the exact commit.
+
+This file is the handoff for a new OpenCode chat. Read it together with:
+
+1. `docs/Reject-Proof-Checker-Project-Blueprint.md` — the source of truth.
+2. `docs/Papers-Ready-Step-Prompts.md` — the step-by-step build prompts.
+3. The current source files in `src/`.
+
+Do not rebuild the completed features listed in section 5. Continue from the pending work in section 12.
+
+---
+
+## 1. Original project objectives
+
+Papers Ready was built for **Rack It Up 2026**. The product is a free, mobile-first guidance tool for Indian government services.
+
+The core promise:
+
+> **DigiLocker stores your papers. We tell you if they will actually get accepted.**
+
+A user picks a service, answers 3–5 simple questions, and receives a personalised list of documents to carry. The app also shows why each document is needed, officially accepted alternatives, rejection risks, office/fee/processing information, and how recently the information was verified.
+
+The long-term goal in the blueprint is 8–10 services, starting with Passport. The current app covers **Passport only**.
+
+### Hackathon constraints
+
+- Build window: Friday 11 Dec 2026, 6 PM IST → Sunday 13 Dec 2026, 6 PM IST.
+- Submit on Unstop by **Sunday 2 PM IST**.
+- Keep the live link active until **Demo Day, 20 Dec 2026**.
+- Public GitHub repository.
+- First commit must be after Friday 6 PM IST.
+- No backend, no login, no heavy libraries.
+
+---
+
+## 2. Original requirements from the MD files
+
+### Stack and architecture
+
+- React + Vite, JavaScript/JSX.
+- Tailwind CSS v3.
+- React Router.
+- `lucide-react`.
+- JSON data in `src/data/tasks.json`.
+- `localStorage` for saved ticks.
+- No backend, no login, no database, no API keys.
+
+### UX and accessibility
+
+- Mobile-first.
+- Minimum 44px touch targets.
+- High contrast.
+- Keyboard friendly.
+- Visible focus states.
+- Simple, calm, trustworthy design.
+- Deep blue primary, saffron accent, green success, red risk, light grey background.
+- Inter/Poppins for English and Noto Sans Devanagari for Hindi.
+
+### Data rules
+
+- Use official government websites only.
+- Never guess documents, fees, processing times or rules.
+- If something cannot be verified, say “Check the official site” and link to it.
+- Every checklist needs a “Last verified” date and source link.
+- Show the disclaimer exactly:
+  > “This is a guidance tool. Always confirm with the official website before visiting.”
+- Add a privacy note:
+  > “We do not collect or store your personal documents or data. Everything stays in your browser.”
+
+### Required pages
+
+- `/` — Home.
+- `/task/:id` — Question flow.
+- `/task/:id/checklist` — Checklist.
+- `/about` — About.
+- `*` — 404 with a link home.
+
+### Required core features
+
+- Search and task selection.
+- 3–5 questions per task.
+- Personalised checklist driven by answers.
+- Tick-off tracker.
+- Readiness score and “Ready to go” at 100%.
+- Top 3 rejection risks with fixes.
+- Office info: where to apply, fee, processing time, official link.
+- “Last verified” date and source.
+
+### Standout features
+
+- English/Hindi toggle.
+- Share link that rebuilds the same checklist.
+- Print / Save as PDF.
+- Ticks survive refresh.
+- “What if I don’t have it?” tip under each document.
+
+### Submission requirements
+
+- Live link tested on phone and laptop.
+- Public repository and first commit after Friday 6 PM.
+- README with what it does, who it is for, tech used, how to run, data sources and a screenshot.
+- 3-minute demo video.
+- 10-slide PPT/PDF on the official template.
+- Unstop submission before the deadline.
+- Live link kept active until 20 Dec.
+
+### Working rules used in this conversation
+
+- Build one step at a time, then stop and ask permission.
+- After each step report: files changed, how to run, test checklist with expected results, suggested commit message, open risks.
+- Never claim something was tested if it was not run.
+- Push completed work to the GitHub repository.
+
+---
+
+## 3. Technology stack and architecture
+
+### Stack
+
+| Layer | Technology |
+|---|---|
+| UI | React 19 |
+| Build | Vite 8 |
+| Styling | Tailwind CSS 3.4 |
+| Routing | React Router 7 |
+| Icons | lucide-react |
+| Data | Static JSON |
+| Persistence | Browser `localStorage` |
+| Tests | Node.js scripts + smoke test |
+| Lint | oxlint |
+
+### Architecture
+
+```text
+tasks.json
+   │
+   ├── taskCatalog.js ── marks each service available/unavailable
+   │
+Home.jsx ── search + task cards
+   │
+Questions.jsx ── one question at a time, local React state
+   │
+   └── URL query string: ?applicationType=fresh&age=adult...
+          │
+Checklist.jsx
+   ├── buildChecklist(task, answers)      filters documents by showIf
+   ├── buildChecklistStorageKey(...)      stable key per task + answers
+   ├── calculateReadiness(ticks, docs)    rounded %, guards
+   ├── DocumentItem.jsx                   checkbox + why + alternatives + ifMissing
+   ├── RejectionTips.jsx                  top 3 risks + fixes + sources
+   ├── OfficeInfo.jsx                     where/fee/time/official link
+   ├── HelpPanel.jsx                       official help channels + common questions
+   └── TrustPanel.jsx                      last verified + sources + unverified + disclaimer
+```
+
+### Routes
+
+| Route | Component | State |
+|---|---|---|
+| `/` | `Home` | Working for all 10 cards; only Passport is clickable |
+| `/task/:id` | `Questions` | Working for Passport; unknown task state exists |
+| `/task/:id/checklist` | `Checklist` | Working for Passport; guards for no answers/no matches |
+| `/about` | `About` | Placeholder only; Step 10 |
+| `*` | `NotFound` | Working |
+
+### SPA deployment configuration
+
+- `vercel.json` rewrites all paths to `/index.html`.
+- `public/_redirects` is the Netlify equivalent.
+- The app is not deployed yet, so these have only been tested locally via the preview server.
+
+---
+
+## 4. Current features implemented
+
+### 4.1 Setup, routing and layout
+
+- Vite React app.
+- Tailwind v3 configured with brand colours and fonts.
+- React Router routes for Home, Questions, Checklist, About and 404.
+- Shared `Layout`, `Navbar` and `Footer`.
+- SPA rewrite files for Vercel and Netlify.
+- Google Fonts: Inter, Poppins, Noto Sans Devanagari.
+
+### 4.2 Home page
+
+- Hero headline and one-line pitch.
+- Search input with clear button.
+- 10 service cards with icons and descriptions.
+- “Coming soon” state on the 9 services without data.
+- Friendly empty search state.
+- 3-step “How it works” strip.
+- Tested at 360px, 768px and 1280px in Chromium.
+- Keyboard focus and 44px targets checked.
+
+### 4.3 Passport data
+
+Current `tasks.json` has one task: **Passport**.
+
+- 4 questions:
+  1. New/first passport or renewal.
+  2. Adult or minor.
+  3. Normal or Tatkaal.
+  4. Government/PSU/statutory body employee or not.
+- 9 documents:
+  - `dob` — Proof of Date of Birth (always).
+  - `identity` — Proof of Identity with photograph (always).
+  - `residence` — Proof of Residence (always).
+  - `nationality` — Proof of Nationality (always).
+  - `oldPassport` — existing passport (renewal only).
+  - `parentsPassport` — parents’ passport copies (minor only).
+  - `parentAddress` — parent’s address proof (minor only).
+  - `governmentNoc` — Annexure A/G/H (government employee only).
+  - `tatkaalDocuments` — Tatkaal supporting documents (Tatkaal only).
+- Each document has `why`, `alternatives`, `ifMissing`, `showIf` and an official `source`.
+- 3 rejection tips with fixes and sources.
+- Fee data with a 4-row table and official fee source.
+- Processing-time caveat: no fixed published number.
+- 9 official sources (6 original + 3 help sources added on 12 Dec 2026).
+- 3 explicit unverified notes.
+- `lastVerified`: `2026-12-11`.
+
+### 4.4 Checklist logic
+
+`src/utils/buildChecklist.js`
+
+- `buildChecklist(task, answers)`:
+  - Keeps a document only when every key in `showIf` matches the answers.
+  - Empty or missing `showIf` means always show.
+  - Supports an array of accepted values.
+  - Returns `[]` for an unknown task or missing documents.
+- `calculateReadiness(checkedIds, documents)`:
+  - `Math.round((checked / total) * 100)`.
+  - Empty checklist = `0%`, never `NaN` or `Infinity`.
+  - Stale ids and duplicate ids are ignored.
+  - `isReady` is only true when there is at least one document and all are ticked.
+
+Tested answer paths:
+
+| Path | Documents |
+|---|---|
+| Fresh · Adult · Normal · Other | 4 |
+| Renewal · Adult · Normal · Other | 5 |
+| Fresh · Minor · Normal · Other | 6 |
+| Renewal · Adult · Tatkaal · Government | 7 |
+| Fresh · Minor · Tatkaal · Government | 8 |
+
+Also tested: unknown task, missing answers, missing conditional documents, empty checklist, 0 ticks, half ticks, all ticks, duplicate/stale ids and bad input.
+
+### 4.5 Question flow
+
+`src/pages/Questions.jsx`
+
+- One question at a time.
+- Large option buttons.
+- “Question 2 of 4” progress and progress bar.
+- Back button that keeps earlier answers in React state.
+- Focus moves to the new question heading.
+- After the last answer, navigates to:
+  `/task/:id/checklist?<answers>`
+- Unknown task shows a friendly message.
+- Works for all tested Passport answer paths.
+
+Limitation: browser Back from the checklist or a refresh of the question page loses the earlier answers. This is still open.
+
+### 4.6 Checklist page
+
+`src/pages/Checklist.jsx`
+
+- Reads task id and answers from the URL.
+- Shows friendly states for:
+  - Unknown task.
+  - Missing answers (“Answer a few questions first”).
+  - No matching documents.
+- Readiness card:
+  - “X% ready”.
+  - “X of Y documents ticked”.
+  - Animated progress bar.
+  - Green bar and “Ready to go” badge at 100%.
+- Document cards:
+  - Large checkbox.
+  - Document name.
+  - “Why needed” line.
+  - “Alternatives” accordion.
+  - “What if I don’t have it?” amber help box.
+  - Official source link.
+- Ticks saved in `localStorage`.
+- “Start over” clears the current answer set’s ticks and returns to Question 1.
+- Blocked or corrupt storage shows a warning but the checklist still works in memory.
+- `ChecklistView` is keyed by the storage key so a new answer set remounts with its own ticks.
+
+### 4.7 Trust sections
+
+- **Alternatives** under every document.
+- **What if I don’t have it?** under every document.
+- **Rejection Risk** with 3 tips, fixes and source links.
+- **Office info** card:
+  - Where to apply.
+  - Fee summary and fee table.
+  - Processing time.
+  - Official website button.
+- **Last verified** date.
+- **Sources checked** accordion with 9 links and checked dates.
+- **Check this on the official site** box with 3 unverified notes.
+- Exact disclaimer.
+- Official website link.
+
+### 4.8 Help sections (new in `e6e15d1`)
+
+`src/components/HelpPanel.jsx`
+
+- “Need help?” section on the checklist page.
+- Official Passport Seva help channels:
+  - National Call Centre: `1800-258-1800` (toll-free).
+  - Citizen Service Executive support: 8 AM–10 PM.
+  - Automated IVRS: 24 hours.
+  - J&K/North East paid-number caveat.
+  - Official contact page.
+  - Call centre FAQs.
+- `tel:` call button with a 44px target.
+- “Common questions” accordion:
+  1. How do I use this checklist?
+  2. What if I don’t have a document?
+  3. Is my progress saved?
+  4. Can Papers Ready apply for me?
+  5. How current is this list?
+- Fallback for tasks without a `help` object: an official website link.
+- Help channel URLs are validated against `task.sources` by `npm run test:data`.
+
+### 4.9 Storage
+
+`src/utils/checklistStorage.js`
+
+Key format:
+
+```text
+papers-ready:checked:v1:<taskId>:<questionId>=<value>&...
+```
+
+Example:
+
+```text
+papers-ready:checked:v1:passport:applicationType=fresh&age=adult&serviceType=normal&employment=other
+```
+
+Important behaviour:
+
+- Question order comes from `tasks.json`, so query-parameter order does not change the key.
+- Extra query parameters are ignored for the key.
+- Different tasks or different answer sets never share ticks.
+- Stored value is a JSON array of document ids.
+- `sanitizeCheckedIds` drops duplicates, junk and stale ids.
+- Read/write/clear failures are caught and reported as `false`.
+- `getBrowserStorage` catches blocked `localStorage`.
+
+### 4.10 Automated tests
+
+| Command | What it checks | Current result |
+|---|---|---|
+| `npm run test:logic` | Checklist filtering + readiness | 14 checks pass |
+| `npm run test:storage` | Key stability, read/write/clear, broken storage | 13 checks pass |
+| `npm run test:data` | Sources, alternatives, tips, help channels, trust fields | 1 task passes |
+| `npm run build` | Production build | Passes |
+| `npm run lint` | oxlint | 0 warnings |
+| `npm run test:smoke` | 5 routes served by preview | Passes |
+
+`test:data` currently reports:
+
+```text
+PASS  Passport
+      questions: 4 · documents: 9 · tips: 3 · help: 3 · sources: 9 · unverified: 3
+```
+
+### 4.11 Browser checks actually run
+
+Chromium checks were run through the OpenCode browser at `http://127.0.0.1:5173`:
+
+- Home page search, empty state, keyboard and responsive widths.
+- Passport question flow and URL handoff.
+- Checklist 0%, 25%, 50% and 100% states.
+- Tick persistence after reload.
+- Separate answer sets do not mix.
+- Return to an answer set restores its ticks.
+- Start over clears the key and returns to Question 1.
+- Blocked `localStorage.setItem` shows a warning and still works in memory.
+- Invalid saved JSON shows a warning and does not crash.
+- Unknown task and missing-answers states.
+- Keyboard Space toggles checkboxes.
+- `<details>` summaries open with Enter.
+- Alternatives, rejection tips, fee table, sources, unverified notes and disclaimer.
+- Help section: 3 channels, 5 FAQs, `tel:` link, 44px targets.
+- Responsive 360 / 768 / 1280px with no horizontal overflow.
+- 0 console errors in the checks run.
+
+No physical phone test has been run. Responsive checks used Chromium viewports/iframes.
+
+### 4.12 Git and GitHub
+
+Completed commits:
+
+```text
+88c6a4f chore: scaffold Papers Ready with Vite, Tailwind and routed pages
+6d2b866 feat: add Passport task data and checklist builder with tests
+a1bcbec feat: build home page with searchable task cards and how-it-works
+9e81847 refactor: align data schema and folder names with blueprint
+5298487 feat: add one-question-at-a-time flow with back and answer URL
+7a663b9 feat: add checklist readiness with saved ticks and start over
+0b7ce97 feat: add trust details, sources and office info to checklist
+e6e15d1 feat: add official help channels and common questions
+```
+
+The repository is public and was verified. All commits are directly on `main`; no branches or pull requests were used.
+
+---
+
+## 5. Completed work vs pending work
+
+### Fully complete
+
+- Step 2 — Passport data and checklist logic.
+- Step 3 — Home page.
+- Step 4 — Question flow (for Passport).
+- Step 5 — Checklist and readiness.
+- Step 6 — Trust and help sections (for Passport).
+- 404 page.
+- SPA rewrite configuration.
+- Logic, storage and data tests.
+- GitHub repository and pushes.
+
+### Partially complete
+
+- **Step 1 — setup and deployment.** Code setup is complete. Live Vercel/Netlify deployment and phone test are missing. This is the biggest blocker.
+- **Step 4 — question flow.** Complete for Passport, but browser Back/refresh loses answers.
+- **Step 7 — task coverage.** 1 of 10 services has data. The other 9 show “Coming soon.”
+- **Step 9 — Hindi.** Hindi data fields exist in `tasks.json` (`nameHi`, `labelHi`), but there is no language toggle or translated static UI.
+- **Step 10 — final pages/quality.** 404 exists, title/description exist, some accessibility work is done. About content, privacy note, Open Graph, branded favicon, final SEO/a11y/phone audit are missing.
+- **Step 12 — submission.** README and repo exist. Screenshot, live link, PPT, video, 18-section audit and Unstop submission are missing.
+
+### Not started
+
+- Step 7 — 9 more tasks.
+- Step 8 — share link and print/PDF.
+- Step 9 — Hindi toggle.
+- Step 10 — remaining pages and quality.
+- Step 11 — optional bonus.
+- Step 12 — submission assets.
+
+---
+
+## 6. Complete project folder structure
+
+Generated folders (`.git/`, `node_modules/`, `dist/`) are not source files.
+
+```text
+papers-ready/
+├── .gitignore
+├── .oxlintrc.json
+├── index.html
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── tailwind.config.js
+├── vercel.json
+├── vite.config.js
+├── README.md
+├── PROJECT_HANDOFF.md
+│
+├── public/
+│   ├── _redirects
+│   └── favicon.svg
+│
+├── docs/
+│   ├── Reject-Proof-Checker-Project-Blueprint.md
+│   └── Papers-Ready-Step-Prompts.md
+│
+├── scripts/
+│   ├── smoke-test.mjs
+│   ├── test-build-checklist.mjs
+│   ├── test-checklist-storage.mjs
+│   └── test-task-sources.mjs
+│
+└── src/
+    ├── App.jsx
+    ├── main.jsx
+    ├── index.css
+    │
+    ├── components/
+    │   ├── DocumentItem.jsx
+    │   ├── Footer.jsx
+    │   ├── HelpPanel.jsx
+    │   ├── Layout.jsx
+    │   ├── Navbar.jsx
+    │   ├── OfficeInfo.jsx
+    │   ├── RejectionTips.jsx
+    │   ├── TaskCard.jsx
+    │   └── TrustPanel.jsx
+    │
+    ├── data/
+    │   ├── taskCatalog.js
+    │   └── tasks.json
+    │
+    ├── pages/
+    │   ├── About.jsx
+    │   ├── Checklist.jsx
+    │   ├── Home.jsx
+    │   ├── NotFound.jsx
+    │   └── Questions.jsx
+    │
+    └── utils/
+        ├── buildChecklist.js
+        └── checklistStorage.js
+```
+
+Notable blueprint folder differences:
+
+- `QuestionStep.jsx` and `ProgressBar.jsx` are not separate files; the question UI and progress bars are inline in `Questions.jsx` and `Checklist.jsx`.
+- `HelpPanel.jsx` and `TrustPanel.jsx` were added by this implementation; the blueprint did not name them.
+- `shareLink.js` does not exist yet.
+
+---
+
+## 7. Important implementation details
+
+### 7.1 Task data schema
+
+Each task in `src/data/tasks.json` currently has this shape:
+
+```json
+{
+  "id": "passport",
+  "name": "Passport",
+  "nameHi": "पासपोर्ट",
+  "icon": "BookUser",
+  "officialLink": "https://...",
+  "whereToApply": "...",
+  "fee": {
+    "summary": "...",
+    "rows": [{ "category": "...", "amount": "..." }],
+    "note": "...",
+    "source": "https://..."
+  },
+  "processingTime": {
+    "summary": "...",
+    "note": "...",
+    "source": "https://..."
+  },
+  "help": {
+    "intro": "...",
+    "channels": [
+      {
+        "label": "...",
+        "value": "...",
+        "detail": "...",
+        "url": "https://...",
+        "phone": "18002581800"
+      }
+    ],
+    "note": "..."
+  },
+  "lastVerified": "2026-12-11",
+  "questions": [
+    {
+      "id": "applicationType",
+      "label": "...",
+      "labelHi": "...",
+      "options": [
+        { "value": "fresh", "label": "...", "labelHi": "..." }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "dob",
+      "name": "...",
+      "nameHi": "...",
+      "why": "...",
+      "alternatives": ["..."],
+      "ifMissing": "...",
+      "showIf": {},
+      "source": "https://..."
+    }
+  ],
+  "rejectionTips": [
+    { "title": "...", "fix": "...", "source": "https://..." }
+  ],
+  "sources": [
+    { "label": "...", "url": "https://...", "checked": "2026-12-11" }
+  ],
+  "unverified": ["..."]
+}
+```
+
+Rules:
+
+- `showIf` is an object; every key must match.
+- An empty `showIf` means always show.
+- A `showIf` value can be a string or an array of strings.
+- Every `document.source`, `tip.source`, `fee.source`, `processingTime.source` and `help.channels[].url` must appear in `task.sources`.
+- `lastVerified` and every `source.checked` must be a valid `YYYY-MM-DD` date.
+- Do not put guessed data in the JSON. Add an `unverified` note instead.
+
+### 7.2 Passport answer values
+
+```text
+applicationType: fresh | renewal
+age: adult | minor
+serviceType: normal | tatkaal
+employment: government | other
+```
+
+The checklist URL is built with `URLSearchParams`, for example:
+
+```text
+/task/passport/checklist?applicationType=fresh&age=adult&serviceType=normal&employment=other
+```
+
+### 7.3 Storage key and tick data
+
+- Prefix: `papers-ready:checked:v1`.
+- One key per task + answer set.
+- Value: JSON array such as `["dob","identity"]`.
+- Extra query parameters do not change the key.
+- Different query-parameter order does not change the key.
+- Stale ids are removed on read.
+- If storage is blocked or corrupt, the UI shows a warning and keeps working in memory.
+
+### 7.4 Readiness
+
+- `percent = Math.round((checkedCount / totalCount) * 100)` when `totalCount > 0`.
+- `percent = 0` when `totalCount === 0`.
+- `isReady` requires `totalCount > 0`.
+- Only ids that exist in the current filtered document list count.
+
+### 7.5 Component responsibilities
+
+| Component | Responsibility |
+|---|---|
+| `Navbar` | Brand, Home and About links |
+| `Footer` | Guidance disclaimer |
+| `Layout` | Page shell |
+| `TaskCard` | One service card, available or “Coming soon” |
+| `DocumentItem` | Checkbox, why line, alternatives, ifMissing, source |
+| `RejectionTips` | Top 3 risks with fixes and sources |
+| `OfficeInfo` | Where, fee table, processing time, official link |
+| `HelpPanel` | Official help channels + common questions |
+| `TrustPanel` | Last verified, sources, unverified notes, disclaimer |
+
+### 7.6 Styling
+
+`tailwind.config.js` defines:
+
+- `primary` deep blue.
+- `accent` saffron.
+- `success` green.
+- `risk` red.
+- `background` light grey.
+- `min-h-touch` / `min-w-touch` as 44px.
+- Font families for Inter, Poppins and Noto Sans Devanagari.
+
+`src/index.css` defines `.btn`, `.btn-primary`, `.btn-accent`, `.card`, `.container-page` and a global `:focus-visible` outline.
+
+### 7.7 Known data caveats to preserve
+
+- Official fee page shows **₹2,500** for a 36-page adult normal passport.
+- An RPO advisory PDF reportedly showed **₹1,500**.
+- The app explicitly flags this discrepancy and tells users to confirm on the official Fee Calculator.
+- Processing time is **not** a fixed published number. The app says to check the official site.
+- Do not replace either caveat with a guessed number.
+
+---
+
+## 8. Database and API configurations
+
+There are none.
+
+- No database.
+- No backend server.
+- No REST API.
+- No GraphQL API.
+- No authentication.
+- No API keys.
+- No `.env` file.
+- No server-side storage.
+
+All task data is static JSON. All user progress is local to the browser.
+
+### External dependencies
+
+- Google Fonts (Inter, Poppins, Noto Sans Devanagari).
+- Official government websites opened in new tabs.
+- No analytics, no tracking, no uploads.
+
+### Deployment configuration
+
+`vercel.json`:
+
+- Rewrites all paths to `/index.html` so React Router deep links work.
+
+`public/_redirects`:
+
+- Netlify equivalent of the same SPA rewrite.
+
+### localStorage
+
+- Key prefix: `papers-ready:checked:v1`.
+- Data is only document ids, never personal documents or answers beyond the key.
+- The help note tells users not to share file numbers or personal documents with anyone claiming to represent Papers Ready.
+- The About/privacy note is still pending in Step 10.
+
+---
+
+## 9. Bugs and unresolved issues
+
+### Critical
+
+1. **No live deployment.**
+   - The app only runs locally.
+   - The Step 1 “blank live site opens on a phone” requirement is unmet.
+   - No Vercel/Netlify URL, no production phone test.
+
+### High
+
+2. **Only 1 of 10 services has data.**
+   - Passport is the only clickable card.
+   - Driving Licence, PAN, Aadhaar Update, Voter ID, Bank Account, Ration Card, Income Certificate, Caste Certificate and Scholarship show “Coming soon.”
+
+3. **Browser Back from the checklist loses question answers.**
+   - `Questions.jsx` stores answers only in React state.
+   - Going back or refreshing starts from Question 1 with no previous answers.
+   - Step 8 should restore answers from the URL or another safe mechanism.
+
+4. **Share and Print are missing.**
+   - No `shareLink.js`.
+   - No share button or copy-link fallback.
+   - No print CSS or one-page PDF layout.
+
+5. **Hindi toggle is missing.**
+   - Hindi data fields exist but are unused.
+   - No EN | हिंदी control, no static UI translation, no `lang` update, no language persistence.
+
+### Medium
+
+6. **Invalid option values are not validated.**
+   - A URL such as `applicationType=foo` does not show a friendly error.
+   - It can produce a misleading or incomplete checklist.
+
+7. **Direct links to coming-soon tasks show “We couldn’t find that service.”**
+   - `/task/pan` should ideally say “Coming soon” rather than “not found.”
+
+8. **Availability is derived only from `questions.length`.**
+   - `taskCatalog.js` marks a task available if it has questions.
+   - A task with questions but no documents would appear clickable. `test:data` helps catch this once data exists, but the runtime check should also verify documents.
+
+9. **About page is a placeholder.**
+   - It currently says the full mission, sources and disclaimer come in Step 10.
+
+10. **Privacy note is missing.**
+    - The exact required privacy text is not displayed anywhere yet.
+
+11. **Open Graph tags and preview image are missing.**
+    - WhatsApp/social previews will not be rich.
+
+12. **No physical phone test.**
+    - Chromium viewport/iframe checks were run, not a real phone.
+
+13. **Fee discrepancy and processing-time caveats must remain visible.**
+    - Do not remove the unverified notes.
+
+### Low
+
+14. **`public/favicon.svg` is still the default Vite artwork.**
+    - Purple lightning icon, not a Papers Ready brand mark.
+
+15. **`QuestionStep.jsx` and `ProgressBar.jsx` are not separate files.**
+    - The blueprint folder layout is only partially followed.
+    - Functionality is fine; this is a structure mismatch.
+
+16. **Option buttons use `aria-pressed`, not a radio group.**
+    - Accessible in practice, but not the strongest semantic pattern.
+
+17. **No automated browser/UI test suite.**
+    - Logic, storage, data and smoke tests exist.
+    - UI checks were manual browser checks.
+
+18. **All work is committed directly to `main`.**
+    - No branches or pull requests.
+    - The Step 1 instruction asked for branches/PRs and 3 collaborators; collaborator setup was not verified.
+
+19. **README has no screenshot and no live link.**
+    - Step 12 requirement.
+
+20. **Help channels are only populated for Passport.**
+    - The runtime fallback exists for tasks without `help`, but `test:data` requires every task in `tasks.json` to provide help channels. Add them with each new task.
+
+---
+
+## 10. Exact current development status
+
+### Step status
+
+| Step | Status | Notes |
+|---|---|---|
+| 1. Setup | **Partial** | App, routes, Tailwind, GitHub repo and SPA config done. Live deployment and phone test missing. |
+| 2. Data and logic | **Complete** | Passport data + `buildChecklist` + tests. |
+| 3. Home page | **Complete** | Search, cards, coming soon, how-it-works, responsive. |
+| 4. Question flow | **Complete for Passport** | One question at a time, Back, URL handoff. Back/refresh answer loss remains. |
+| 5. Checklist and readiness | **Complete** | Ticks, localStorage, readiness, badge, Start over, storage handling. |
+| 6. Trust and help | **Complete for Passport** | Alternatives, ifMissing, rejection risk, office info, last verified, sources, disclaimer, help channels, common questions. |
+| 7. More tasks | **Not started** | 1 of 10 services. |
+| 8. Share and print | **Not started** | No share link, no copy fallback, no print CSS. |
+| 9. Hindi toggle | **Not started** | Hindi data fields only. |
+| 10. Remaining pages/quality | **Partial** | 404/title/description/focus done. About, privacy, OG, favicon and final QA missing. |
+| 11. Bonus | **Not started** | Optional. |
+| 12. Submission | **Not started** | README/repo only; no screenshot, live link, video, PPT, audit or Unstop submission. |
+
+### Overall progress
+
+Roughly **45–50% of the full blueprint**, but the Passport journey itself is complete and polished.
+
+### Submission readiness
+
+| Requirement | Status |
+|---|---|
+| Live link | Missing |
+| Public repo | Done |
+| First commit after Friday 6 PM | Done |
+| README with what/who/tech/run/sources | Mostly done; no screenshot/live link |
+| 3-minute demo video | Missing |
+| 10-slide PPT/PDF | Missing |
+| Unstop submission | Missing |
+| Link live until 20 Dec | Cannot start until deployment |
+
+### Current environment
+
+- Working directory: `C:\Users\DELL\OneDrive\Desktop\code 1\papers-ready`
+- Platform: Windows, PowerShell.
+- Git executable: `C:\Program Files\Git\cmd\git.exe` (`git` is not on PATH).
+- Dev server URL used: `http://127.0.0.1:5173/` (use `127.0.0.1`, not `localhost`, if IPv6 resolution fails).
+- The dev server may not be running in a new chat. Start it with `npm run dev`.
+
+### Last verified test state
+
+```text
+npm run test:logic   14 checks pass
+npm run test:storage 13 checks pass
+npm run test:data    1 task passes
+npm run build        passes
+npm run lint         0 warnings
+npm run test:smoke   5 routes pass
+```
+
+No test result in this document should be read as a physical phone test or a live deployment test.
+
+---
+
+## 11. Do not rebuild
+
+These are completed. Only touch them for the specific fixes listed in section 12.
+
+- Vite, Tailwind, routing, SPA rewrites.
+- Navbar, Footer, Layout.
+- Home page, search, task cards, “How it works,” empty state.
+- Passport data and all existing source links.
+- `buildChecklist`, `calculateReadiness`.
+- Question flow and URL handoff.
+- Checklist readiness, ticks, storage, Start over.
+- Document cards, alternatives, ifMissing.
+- Rejection Risk, Office info, Last verified, Sources, Unverified notes, Disclaimer.
+- Help channels and Common questions.
+- Existing tests: `test:logic`, `test:storage`, `test:data`, `test:smoke`.
+- 404 page.
+
+Do not replace verified data with guessed values. Do not remove the unverified notes.
+
+---
+
+## 12. Next steps in the correct order
+
+### P0 — Submission blockers
+
+#### 1. Deploy the current app immediately
+
+- Connect the GitHub repo to Vercel or Netlify.
+- Build command: `npm run build`.
+- Output directory: `dist`.
+- Verify `/`, `/task/passport`, `/task/passport/checklist?...`, deep-link refresh, 404, phone and laptop.
+- Add the live URL to `README.md` and this handoff.
+- Redeploy after every remaining step.
+- **Done when:** a live URL works on a phone and desktop with no console errors.
+
+#### 2. Step 7A — add 4 more verified tasks
+
+Add, in this order:
+
+1. Driving Licence.
+2. PAN.
+3. Aadhaar Update.
+4. Voter ID.
+
+Each task needs:
+
+- Official source URLs with checked dates.
+- 3–5 questions.
+- 3 rejection tips with fixes and sources.
+- Documents with `why`, `alternatives`, `ifMissing`, `showIf`, `source`.
+- Fee, processing time and where to apply.
+- `help` channels (official help pages/phone numbers) and a `help.note`; `test:data` requires them for every task.
+- `lastVerified`.
+- `unverified` notes for anything that cannot be confirmed.
+- Passing `npm run test:data`.
+- Every answer path tested.
+
+**Done when:** 5 cards are clickable, every task passes trust checks, and no data is guessed.
+
+#### 3. Step 8 — share link and print/PDF
+
+- Create `src/utils/shareLink.js` to encode task id + answers into a URL.
+- Opening the link on another device must rebuild the same checklist.
+- No personal data in the URL.
+- Handle missing/invalid parameters with a friendly message.
+- Share button uses `navigator.share`, with copy-link fallback.
+- Print CSS: clean one A4 page with checklist, disclaimer, source and date; hide nav/buttons.
+- Use the same URL decoder to restore answers when the user presses browser Back or refreshes the question flow.
+- **Done when:** a private-window link rebuilds the same checklist and the longest checklist fits one A4 page.
+
+#### 4. Step 9 — Hindi toggle
+
+- Add EN | हिंदी.
+- Translate key headings, task names, questions, options, buttons, progress and badges.
+- Persist the choice in `localStorage`.
+- Set `document.documentElement.lang`.
+- Use Noto Sans Devanagari.
+- Fall back to English when a translation is missing.
+- Produce a Hindi proofreading list.
+- **Done when:** switching works on every page without layout breakage.
+
+#### 5. Step 10 — final pages and quality
+
+- About page: mission, data sources, “last verified” policy, disclaimer.
+- Privacy note with the exact required text.
+- Open Graph tags and a WhatsApp preview image.
+- Branded favicon.
+- Alt text, visible focus, contrast, keyboard navigation.
+- Friendly error and empty states.
+- Validate invalid task/answer parameters.
+- Show “Coming soon” for direct links to tasks without data.
+- Make availability require both questions and documents.
+- Final phone + laptop test on the live site.
+- **Done when:** the live site passes the final accessibility/SEO/error-state check.
+
+#### 6. Step 12 — submission
+
+- README screenshot and final live link.
+- 10-slide PPT on the official template.
+- 3-minute demo video.
+- Audit all 18 blueprint sections with Pass / Fail / Not verified, evidence, and fixes.
+- Verify live link, public repo, first-commit time, video, PPT and Unstop submission.
+- Submit by **Sunday 2 PM IST**.
+- Keep the link live until **20 Dec**.
+
+### P1 — Breadth if time remains
+
+#### 7. Step 7B — add the remaining 5 tasks
+
+- Bank Account.
+- Ration Card.
+- Income Certificate.
+- Caste Certificate.
+- Scholarship.
+
+Only after the core demo, share/print, Hindi and final pages are stable. Verify all state/bank/scheme variations officially. Never guess.
+
+### P2 — Optional
+
+#### 8. Step 11 — bonus feature
+
+Ask the user which one to build, one at a time:
+
+- Photo-size helper with officially verified sizes.
+- Calendar `.ics` reminder.
+- Dark mode.
+- “Was this list correct?” feedback button.
+
+Skip this if the submission is not already safe.
+
+### Cross-cutting fixes to fold into the steps above
+
+- Restore answers on browser Back/refresh — Step 8.
+- Validate invalid task/answer parameters — Step 8.
+- Change direct coming-soon URLs to “Coming soon” — Step 10.
+- Require both questions and documents before marking a task available — Step 7/test.
+- Replace the Vite favicon and add OG tags — Step 10.
+- Add README screenshot/live link — Step 12.
+- Run a real phone test after deployment — Step 10.
+- Update this handoff after every completed step.
+
+---
+
+## 13. Instructions for continuing in a NEW chat
+
+### First message to paste
+
+```text
+Read PROJECT_HANDOFF.md, docs/Reject-Proof-Checker-Project-Blueprint.md and
+docs/Papers-Ready-Step-Prompts.md first. Then inspect the current src files.
+
+Do not rebuild completed features. Continue from the pending work in the
+handoff. Build one step at a time, test it, report files changed + how to run +
+test results + risks, commit and push, then stop and ask permission.
+
+Never guess government documents, fees, times or rules. Use official sources
+only. If unverified, say "Check the official site" and link it.
+
+The repo is https://github.com/tejassankhe2007/papers-ready.
+```
+
+### Environment notes
+
+- Use `C:\Program Files\Git\cmd\git.exe` for Git; `git` is not on PATH.
+- Run `npm install` if `node_modules` is missing.
+- Start the dev server with `npm run dev`.
+- Use `http://127.0.0.1:5173/` if `localhost` resolves to IPv6.
+- Run the full verification before every commit:
+
+```bash
+npm run test:data
+npm run test:logic
+npm run test:storage
+npm run build
+npm run lint
+npm run test:smoke
+```
+
+### Rules for the next AI
+
+1. Read the blueprint and current code before changing anything.
+2. Do not recreate completed work.
+3. Do not guess official data.
+4. Add every new source to `task.sources` and validate it with `test:data`.
+5. Keep 44px touch targets, keyboard access and high contrast.
+6. Test on Chromium at 360, 768 and 1280px.
+7. Do not claim a physical phone test or live deployment unless it was actually done.
+8. Commit and push after each completed step.
+9. Stop and ask permission before the next step.
+10. Update `PROJECT_HANDOFF.md` with the new status, commit hash, tests and remaining work.
+
+### Recommended next action
+
+**Deploy the current app, then start Step 7A with Driving Licence.** Deployment is the only hard submission blocker that can be fixed independently of data work. Do not wait until the end.
+
+---
+
+## 14. Deadline reality
+
+The full remaining scope is large for the time left. If time gets tight, cut in this order:
+
+1. Cut Step 11 bonus.
+2. Cut Step 7B; keep 5 verified tasks.
+3. Keep: live deployment, Step 8 share/print, Step 10 About/privacy/OG/QA, Step 12 video/PPT/submission.
+4. Never ship guessed fees, documents, processing times or rules.
+
+Current bottom line: **the Passport product is complete for browse → questions → checklist → ticks → trust/help, but the project as a whole is about halfway through the blueprint. Deployment, 9 tasks, share/print, Hindi, final pages, and submission assets remain.**
