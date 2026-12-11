@@ -35,7 +35,7 @@ npm run build      # production build into dist/
 npm run lint       # oxlint
 npm run test:logic # buildChecklist + readiness test cases
 npm run test:storage # localStorage key, read, write and clear tests
-npm run test:data    # sources, alternatives, tips and trust fields
+npm run test:data    # sources, alternatives, tips, help channels and trust fields
 npm run test:smoke # boots the preview server and checks every route
 ```
 
@@ -44,7 +44,7 @@ npm run test:smoke # boots the preview server and checks every route
 ```
 src/
   components/   Navbar, Footer, Layout, TaskCard, DocumentItem,
-                RejectionTips, OfficeInfo, TrustPanel
+                RejectionTips, OfficeInfo, HelpPanel, TrustPanel
   pages/        Home, Questions, Checklist, About, NotFound
   data/         tasks.json, taskCatalog.js
   utils/        buildChecklist.js, checklistStorage.js
@@ -66,6 +66,12 @@ The Passport task was checked against these official pages on 11 Dec 2026:
 - https://www.passportindia.gov.in/psp/apply
 - https://www.passportindia.gov.in/psp/FeeCalculator
 - https://services1.passportindia.gov.in/psp/FaqServicesAvailable
+
+Official help channels were checked on 12 Dec 2026:
+
+- https://www.passportindia.gov.in/psp/CallCenter
+- https://www.passportindia.gov.in/psp/ContactUs
+- https://www.passportindia.gov.in/psp/FaqCallCentre
 
 Known caveats:
 

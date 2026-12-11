@@ -33,6 +33,7 @@ for (const task of tasks) {
   const questions = Array.isArray(task.questions) ? task.questions : []
   const documents = Array.isArray(task.documents) ? task.documents : []
   const tips = Array.isArray(task.rejectionTips) ? task.rejectionTips : []
+  const help = task.help && typeof task.help === 'object' ? task.help : null
 
   require(Boolean(task.id), 'task.id is missing')
   require(Boolean(task.name), 'task.name is missing')
@@ -111,6 +112,34 @@ for (const task of tasks) {
     )
   }
 
+  require(Boolean(help), 'task.help is missing')
+  if (help) {
+    require(Boolean(help.intro), 'help.intro is missing')
+    require(Boolean(help.note), 'help.note is missing')
+    require(
+      Array.isArray(help.channels) && help.channels.length > 0,
+      'help.channels must contain at least one official help channel',
+    )
+
+    for (const channel of help.channels ?? []) {
+      require(Boolean(channel.label), 'a help channel is missing a label')
+      require(
+        isHttps(channel.url),
+        `help channel ${channel.label ?? '?'} url must be https`,
+      )
+      require(
+        sourceUrls.has(channel.url),
+        `help channel ${channel.label ?? '?'} url is not in task.sources`,
+      )
+      if (channel.phone) {
+        require(
+          /^\d{10,15}$/.test(channel.phone),
+          `help channel ${channel.label ?? '?'} phone must contain 10–15 digits`,
+        )
+      }
+    }
+  }
+
   require(sources.length > 0, 'task has no sources')
   for (const source of sources) {
     require(Boolean(source.label), 'a source is missing a label')
@@ -124,7 +153,7 @@ for (const task of tasks) {
   const ok = problems.length === 0
   console.log(`${ok ? 'PASS' : 'FAIL'}  ${task.name ?? task.id}`)
   console.log(
-    `      questions: ${questions.length} · documents: ${documents.length} · tips: ${tips.length} · sources: ${sources.length} · unverified: ${(task.unverified ?? []).length}`,
+    `      questions: ${questions.length} · documents: ${documents.length} · tips: ${tips.length} · help: ${help?.channels?.length ?? 0} · sources: ${sources.length} · unverified: ${(task.unverified ?? []).length}`,
   )
   for (const problem of problems) {
     console.log(`      - ${problem}`)

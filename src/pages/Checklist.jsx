@@ -9,6 +9,7 @@ import {
   RotateCcw,
 } from 'lucide-react'
 import DocumentItem from '../components/DocumentItem.jsx'
+import HelpPanel from '../components/HelpPanel.jsx'
 import OfficeInfo from '../components/OfficeInfo.jsx'
 import RejectionTips from '../components/RejectionTips.jsx'
 import TrustPanel from '../components/TrustPanel.jsx'
@@ -256,6 +257,8 @@ function ChecklistView({ task, answers, documents, storageKey }) {
       />
 
       <OfficeInfo task={task} sourceLabelByUrl={sourceLabelByUrl} />
+
+      <HelpPanel task={task} />
 
       <TrustPanel task={task} />
 

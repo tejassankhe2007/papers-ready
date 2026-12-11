@@ -34,6 +34,29 @@
       "note": "Check the official Passport Seva site for current timelines before booking.",
       "source": "https://www.passportindia.gov.in/psp/GettingStarted"
     },
+    "help": {
+      "intro": "For questions about your own application, use Passport Seva's official help channels. Papers Ready cannot check your status or give personal advice.",
+      "channels": [
+        {
+          "label": "National Call Centre",
+          "value": "1800-258-1800 (toll-free)",
+          "detail": "Citizen Service Executive support: 8 AM to 10 PM. Automated IVRS: 24 hours. Jammu & Kashmir and North East residents should use the paid numbers listed on the official page.",
+          "url": "https://www.passportindia.gov.in/psp/CallCenter",
+          "phone": "18002581800"
+        },
+        {
+          "label": "Official contact page",
+          "detail": "Regional passport office, grievance and appellate contacts.",
+          "url": "https://www.passportindia.gov.in/psp/ContactUs"
+        },
+        {
+          "label": "Call centre FAQs",
+          "detail": "Official answers about status checks, grievances and helpdesk support.",
+          "url": "https://www.passportindia.gov.in/psp/FaqCallCentre"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to Passport Seva. Never share your file number or personal documents with anyone claiming to represent Papers Ready."
+    },
     "lastVerified": "2026-12-11",
     "questions": [
       {
@@ -280,6 +303,21 @@
         "label": "Passport Seva — Services and FAQs",
         "url": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable",
         "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — National Call Centre",
+        "url": "https://www.passportindia.gov.in/psp/CallCenter",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Passport Seva — Contact us",
+        "url": "https://www.passportindia.gov.in/psp/ContactUs",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Passport Seva — Call centre FAQs",
+        "url": "https://www.passportindia.gov.in/psp/FaqCallCentre",
+        "checked": "2026-12-12"
       }
     ],
     "unverified": [
