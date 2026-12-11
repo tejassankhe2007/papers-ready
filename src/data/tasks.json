@@ -1,0 +1,291 @@
+[
+  {
+    "id": "passport",
+    "name": "Passport",
+    "nameHi": "पासपोर्ट",
+    "icon": "BookUser",
+    "officialLink": "https://www.passportindia.gov.in/",
+    "whereToApply": "Apply online on Passport Seva, pay the fee and book an appointment. Then visit your chosen Passport Seva Kendra (PSK) or Post Office PSK (POPSK) with originals and one set of self-attested photocopies. Photographs and biometrics are taken at the PSK.",
+    "fee": {
+      "summary": "₹2,500 for a 36-page adult passport (normal) as listed on the official fee page; Tatkaal adds ₹2,500. Confirm the current amount on the official Fee Calculator before paying.",
+      "rows": [
+        {
+          "category": "Adult (18+), 36 pages, 10 years — normal",
+          "amount": "₹2,500"
+        },
+        {
+          "category": "Adult (18+), 60 pages, 10 years — normal",
+          "amount": "₹3,500"
+        },
+        {
+          "category": "Minor (below 18), 36 pages, 5 years or till 18 — normal",
+          "amount": "₹1,750"
+        },
+        {
+          "category": "Tatkaal additional fee (all categories)",
+          "amount": "₹2,500"
+        }
+      ],
+      "note": "Fees are non-refundable. A 10% rebate on the basic fee applies to fresh applications for children up to 8 years and seniors above 60 years.",
+      "source": "https://www.passportindia.gov.in/psp/onlineHtml/feeDocument"
+    },
+    "processingTime": {
+      "summary": "Not a fixed number. It depends on police verification and your Regional Passport Office. Tatkaal is faster, but no guaranteed number of days is published.",
+      "note": "Check the official Passport Seva site for current timelines before booking.",
+      "source": "https://www.passportindia.gov.in/psp/GettingStarted"
+    },
+    "lastVerified": "2026-12-11",
+    "questions": [
+      {
+        "id": "applicationType",
+        "question": "Are you applying for a new passport or renewing an existing one?",
+        "questionHi": "क्या आप नया पासपोर्ट बनवा रहे हैं या पुराना रिन्यू करा रहे हैं?",
+        "options": [
+          {
+            "value": "fresh",
+            "label": "New / first passport",
+            "labelHi": "नया / पहला पासपोर्ट"
+          },
+          {
+            "value": "reissue",
+            "label": "Renew / re-issue",
+            "labelHi": "रिन्यू / दोबारा जारी"
+          }
+        ]
+      },
+      {
+        "id": "ageGroup",
+        "question": "How old is the applicant?",
+        "questionHi": "आवेदक की उम्र कितनी है?",
+        "options": [
+          {
+            "value": "adult",
+            "label": "18 or older",
+            "labelHi": "18 वर्ष या अधिक"
+          },
+          {
+            "value": "minor",
+            "label": "Below 18",
+            "labelHi": "18 वर्ष से कम"
+          }
+        ]
+      },
+      {
+        "id": "serviceType",
+        "question": "Which service do you want?",
+        "questionHi": "आप कौन सी सेवा चाहते हैं?",
+        "options": [
+          {
+            "value": "normal",
+            "label": "Normal",
+            "labelHi": "सामान्य"
+          },
+          {
+            "value": "tatkaal",
+            "label": "Tatkaal (faster, extra fee)",
+            "labelHi": "तत्काल (तेज़, अतिरिक्त शुल्क)"
+          }
+        ]
+      },
+      {
+        "id": "employment",
+        "question": "Is the applicant a government, PSU or statutory body employee?",
+        "questionHi": "क्या आवेदक सरकारी, PSU या सांविधिक निकाय का कर्मचारी है?",
+        "options": [
+          {
+            "value": "government",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "other",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "dob",
+        "name": "Proof of Date of Birth",
+        "nameHi": "जन्म तिथि का प्रमाण",
+        "why": "Confirms the applicant's age and supports nationality.",
+        "alternatives": [
+          "Birth Certificate issued by a municipal authority",
+          "Class 10 or Class 12 certificate showing date of birth",
+          "PAN card with date of birth",
+          "School leaving or transfer certificate showing date of birth"
+        ],
+        "ifMissing": "Use another document from the official Document Advisor list. Date of birth proof is mandatory for every passport application.",
+        "showIf": {},
+        "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
+      },
+      {
+        "id": "identity",
+        "name": "Proof of Identity with photograph",
+        "nameHi": "फोटो के साथ पहचान का प्रमाण",
+        "why": "Lets the PSK verify who the applicant is.",
+        "alternatives": [
+          "Aadhaar card",
+          "PAN card",
+          "Voter ID card",
+          "Driving licence",
+          "Government-issued photo identity card"
+        ],
+        "ifMissing": "Carry another photo identity document from the official list. Identity is verified from the documents you submit.",
+        "showIf": {},
+        "source": "https://www.passportindia.gov.in/psp/GettingStarted"
+      },
+      {
+        "id": "residence",
+        "name": "Proof of Residence",
+        "nameHi": "निवास का प्रमाण",
+        "why": "Police verification is carried out at the address you give.",
+        "alternatives": [
+          "Aadhaar card",
+          "Recent electricity or water bill",
+          "Bank passbook or statement with address",
+          "Rent agreement with landlord details",
+          "Parent's address proof (for minors)"
+        ],
+        "ifMissing": "Provide another address proof from the official Document Advisor. The address on the form must match this document.",
+        "showIf": {},
+        "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
+      },
+      {
+        "id": "nationality",
+        "name": "Proof of Nationality",
+        "nameHi": "राष्ट्रीयता का प्रमाण",
+        "why": "Shows that the applicant is an Indian citizen. It is usually covered by the birth certificate and identity documents.",
+        "alternatives": [
+          "Birth Certificate",
+          "Existing Indian passport (for re-issue)"
+        ],
+        "ifMissing": "Check the official Document Advisor. Nationality is normally established by the birth certificate and identity proof.",
+        "showIf": {},
+        "source": "https://www.passportindia.gov.in/psp/GettingStarted"
+      },
+      {
+        "id": "oldPassport",
+        "name": "Existing passport (original)",
+        "nameHi": "मौजूदा पासपोर्ट (मूल)",
+        "why": "Needed to check the old details and decide the re-issue category.",
+        "alternatives": [
+          "Previous passport booklet",
+          "For a lost passport: police FIR and the official lost-passport documents"
+        ],
+        "ifMissing": "For a lost passport, follow the official lost-passport process and carry the FIR. Otherwise a re-issue cannot proceed.",
+        "showIf": { "applicationType": ["reissue"] },
+        "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
+      },
+      {
+        "id": "parentsPassport",
+        "name": "Parents' passport copies",
+        "nameHi": "माता-पिता के पासपोर्ट की कॉपी",
+        "why": "Official guidance asks minors to carry copies of parents' passports if the parents hold one.",
+        "alternatives": [
+          "Self-attested first and last pages of each parent's passport"
+        ],
+        "ifMissing": "If a parent does not hold a passport, carry that parent's identity and address proof instead. Confirm with your PSK.",
+        "showIf": { "ageGroup": ["minor"] },
+        "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
+      },
+      {
+        "id": "parentAddress",
+        "name": "Parent's address proof",
+        "nameHi": "माता-पिता का निवास प्रमाण",
+        "why": "A minor may use an address proof in a parent's name.",
+        "alternatives": [
+          "Parent's Aadhaar card",
+          "Parent's recent electricity bill",
+          "Parent's bank passbook with address"
+        ],
+        "ifMissing": "Use another parent address proof from the official list.",
+        "showIf": { "ageGroup": ["minor"] },
+        "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
+      },
+      {
+        "id": "governmentNoc",
+        "name": "Government / PSU Identity Certificate or NOC",
+        "nameHi": "सरकारी / PSU पहचान प्रमाण या एनओसी",
+        "why": "Government, PSU and statutory body employees must submit Annexure A (Identity Certificate), Annexure G (NOC) or Annexure H (Prior Intimation Letter).",
+        "alternatives": [
+          "Annexure A — Identity Certificate",
+          "Annexure G — No Objection Certificate",
+          "Annexure H — Prior Intimation Letter"
+        ],
+        "ifMissing": "Ask your employer for the correct annexure. Without it the application is incomplete.",
+        "showIf": { "employment": ["government"] },
+        "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
+      },
+      {
+        "id": "tatkaalDocuments",
+        "name": "Tatkaal supporting documents",
+        "nameHi": "तत्काल सहायक दस्तावेज़",
+        "why": "Tatkaal needs extra proof: adults submit 3 of the 13 acceptable documents, minors submit 2 of the 6.",
+        "alternatives": [
+          "Any 3 documents from the official Tatkaal list (adults)",
+          "Any 2 documents from the official Tatkaal list (minors)"
+        ],
+        "ifMissing": "Choose documents from the official Tatkaal list. Missing Tatkaal proof delays the application.",
+        "showIf": { "serviceType": ["tatkaal"] },
+        "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "reason": "The address on the application does not match the address proof.",
+        "fix": "Copy the address exactly as printed on your proof, and carry the original plus a self-attested copy.",
+        "source": "https://www.passportindia.gov.in/psp/GettingStarted"
+      },
+      {
+        "reason": "Originals or self-attested photocopies are missing at the PSK.",
+        "fix": "Carry every original document and one self-attested photocopy of each. Photographs are taken at the PSK.",
+        "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
+      },
+      {
+        "reason": "Incomplete Tatkaal supporting documents.",
+        "fix": "Adults need 3 of the 13 Tatkaal documents; minors need 2 of the 6. Check the official list before booking.",
+        "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Passport Seva — Fee structure",
+        "url": "https://www.passportindia.gov.in/psp/onlineHtml/feeDocument",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — Documents required for a fresh passport",
+        "url": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — Basic requirements",
+        "url": "https://www.passportindia.gov.in/psp/GettingStarted",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — How to apply",
+        "url": "https://www.passportindia.gov.in/psp/apply",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — Fee calculator",
+        "url": "https://www.passportindia.gov.in/psp/FeeCalculator",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — Services and FAQs",
+        "url": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable",
+        "checked": "2026-12-11"
+      }
+    ],
+    "unverified": [
+      "Exact processing time is not published as a fixed number on the official pages checked. Confirm the current timeline with your Regional Passport Office.",
+      "The full category-specific document matrix is generated by the official Document Advisor. Select Normal/Tatkaal and Minor/Adult/Senior there for your exact list.",
+      "An RPO Lucknow advisory PDF showed ₹1,500 for a 36-page passport while the official fee page shows ₹2,500. Confirm the current fee on the official Fee Calculator before paying."
+    ]
+  }
+]
