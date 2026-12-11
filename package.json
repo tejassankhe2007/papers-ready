@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test:smoke": "node scripts/smoke-test.mjs",
     "test:logic": "node scripts/test-build-checklist.mjs",
-    "test:storage": "node scripts/test-checklist-storage.mjs"
+    "test:storage": "node scripts/test-checklist-storage.mjs",
+    "test:data": "node scripts/test-task-sources.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.90.0",

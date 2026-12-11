@@ -35,6 +35,7 @@ npm run build      # production build into dist/
 npm run lint       # oxlint
 npm run test:logic # buildChecklist + readiness test cases
 npm run test:storage # localStorage key, read, write and clear tests
+npm run test:data    # sources, alternatives, tips and trust fields
 npm run test:smoke # boots the preview server and checks every route
 ```
 
@@ -42,7 +43,8 @@ npm run test:smoke # boots the preview server and checks every route
 
 ```
 src/
-  components/   Navbar, Footer, Layout, TaskCard
+  components/   Navbar, Footer, Layout, TaskCard, DocumentItem,
+                RejectionTips, OfficeInfo, TrustPanel
   pages/        Home, Questions, Checklist, About, NotFound
   data/         tasks.json, taskCatalog.js
   utils/        buildChecklist.js, checklistStorage.js

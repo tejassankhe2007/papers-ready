@@ -3,12 +3,15 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import {
   AlertTriangle,
   ArrowLeft,
-  Check,
   CheckCircle2,
   ClipboardList,
   FileQuestion,
   RotateCcw,
 } from 'lucide-react'
+import DocumentItem from '../components/DocumentItem.jsx'
+import OfficeInfo from '../components/OfficeInfo.jsx'
+import RejectionTips from '../components/RejectionTips.jsx'
+import TrustPanel from '../components/TrustPanel.jsx'
 import tasks from '../data/tasks.json'
 import { buildChecklist, calculateReadiness } from '../utils/buildChecklist.js'
 import {
@@ -91,6 +94,16 @@ function ChecklistView({ task, answers, documents, storageKey }) {
     documents,
   )
   const checkedSet = useMemo(() => new Set(checkedIds), [checkedIds])
+  const sourceLabelByUrl = useMemo(
+    () =>
+      new Map(
+        (Array.isArray(task.sources) ? task.sources : []).map((source) => [
+          source.url,
+          source.label,
+        ]),
+      ),
+    [task.sources],
+  )
 
   function toggleDocument(documentId) {
     const nextChecked = checkedSet.has(documentId)
@@ -223,58 +236,28 @@ function ChecklistView({ task, answers, documents, storageKey }) {
         </div>
 
         <ul className="mt-4 space-y-3">
-          {documents.map((document) => {
-            const isChecked = checkedSet.has(document.id)
-            const whyId = `document-why-${document.id}`
-
-            return (
-              <li key={document.id}>
-                <label
-                  className={`flex min-h-touch cursor-pointer items-start gap-4 rounded-2xl border-2 p-4 transition-colors focus-within:ring-2 focus-within:ring-primary/40 focus-within:ring-offset-2 ${
-                    isChecked
-                      ? 'border-success bg-success-light/40'
-                      : 'border-slate-200 bg-white hover:border-primary/50'
-                  }`}
-                >
-                  <input
-                    type="checkbox"
-                    checked={isChecked}
-                    onChange={() => toggleDocument(document.id)}
-                    aria-label={document.name}
-                    aria-describedby={whyId}
-                    className="sr-only"
-                  />
-                  <span
-                    aria-hidden="true"
-                    className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border-2 transition-colors ${
-                      isChecked
-                        ? 'border-success bg-success text-white'
-                        : 'border-slate-300 bg-white'
-                    }`}
-                  >
-                    {isChecked && <Check className="h-4 w-4" />}
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    <span
-                      className={`block text-base font-semibold ${
-                        isChecked ? 'text-success' : 'text-slate-900'
-                      }`}
-                    >
-                      {document.name}
-                    </span>
-                    <span
-                      id={whyId}
-                      className="mt-1 block text-sm leading-relaxed text-slate-600"
-                    >
-                      {document.why}
-                    </span>
-                  </span>
-                </label>
-              </li>
-            )
-          })}
+          {documents.map((document) => (
+            <DocumentItem
+              key={document.id}
+              document={document}
+              isChecked={checkedSet.has(document.id)}
+              onToggle={toggleDocument}
+              sourceLabelByUrl={sourceLabelByUrl}
+              officialLink={task.officialLink}
+            />
+          ))}
         </ul>
       </section>
+
+      <RejectionTips
+        tips={task.rejectionTips}
+        sourceLabelByUrl={sourceLabelByUrl}
+        officialLink={task.officialLink}
+      />
+
+      <OfficeInfo task={task} sourceLabelByUrl={sourceLabelByUrl} />
+
+      <TrustPanel task={task} />
 
       <div className="mt-8 flex flex-col gap-3 border-t border-slate-200 pt-6 sm:flex-row sm:items-center sm:justify-between">
         <button
