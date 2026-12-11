@@ -1,4 +1,4 @@
-// Tests for buildChecklist using the real Passport task data.
+// Tests for buildChecklist using the real task data.
 // Run with: npm run test:logic
 import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
@@ -9,9 +9,9 @@ const here = dirname(fileURLToPath(import.meta.url))
 const tasks = JSON.parse(
   readFileSync(join(here, '../src/data/tasks.json'), 'utf8'),
 )
-const passport = tasks.find((task) => task.id === 'passport')
+const tasksById = new Map(tasks.map((task) => [task.id, task]))
 
-const cases = [
+const passportCases = [
   {
     name: 'Fresh · Adult · Normal · Not a government employee',
     answers: {
@@ -88,32 +88,163 @@ const cases = [
   },
 ]
 
+const drivingLicenceCases = [
+  {
+    name: 'Learner · Private · Adult · Self-practice',
+    answers: {
+      applicationType: 'learner',
+      vehicleType: 'private',
+      age: 'adult',
+      training: 'other',
+    },
+    expected: ['ageAddressProof', 'form1', 'photograph'],
+  },
+  {
+    name: 'Learner · Private · 16–17 · Self-practice',
+    answers: {
+      applicationType: 'learner',
+      vehicleType: 'private',
+      age: 'minor',
+      training: 'other',
+    },
+    expected: ['ageAddressProof', 'form1', 'photograph', 'parentConsent'],
+  },
+  {
+    name: 'Learner · Transport · 40+ · Driving school',
+    answers: {
+      applicationType: 'learner',
+      vehicleType: 'transport',
+      age: 'fortyPlus',
+      training: 'school',
+    },
+    expected: ['ageAddressProof', 'form1', 'photograph', 'form1ATransport'],
+  },
+  {
+    name: 'Permanent · Private · Adult · Self-practice',
+    answers: {
+      applicationType: 'permanent',
+      vehicleType: 'private',
+      age: 'adult',
+      training: 'other',
+    },
+    expected: ['ageAddressProof', 'form1', 'photograph', 'learnerLicence'],
+  },
+  {
+    name: 'Permanent · Private · 40+ · Driving school',
+    answers: {
+      applicationType: 'permanent',
+      vehicleType: 'private',
+      age: 'fortyPlus',
+      training: 'school',
+    },
+    expected: [
+      'ageAddressProof',
+      'form1',
+      'photograph',
+      'learnerLicence',
+      'form1AAge',
+      'form5',
+    ],
+  },
+  {
+    name: 'Permanent · Transport · Adult · Self-practice',
+    answers: {
+      applicationType: 'permanent',
+      vehicleType: 'transport',
+      age: 'adult',
+      training: 'other',
+    },
+    expected: [
+      'ageAddressProof',
+      'form1',
+      'photograph',
+      'learnerLicence',
+      'form1ATransport',
+    ],
+  },
+  {
+    name: 'Permanent · Transport · 40+ · Driving school',
+    answers: {
+      applicationType: 'permanent',
+      vehicleType: 'transport',
+      age: 'fortyPlus',
+      training: 'school',
+    },
+    expected: [
+      'ageAddressProof',
+      'form1',
+      'photograph',
+      'learnerLicence',
+      'form1ATransport',
+      'form5',
+    ],
+  },
+  {
+    name: 'Permanent · Private · 16–17 · Driving school',
+    answers: {
+      applicationType: 'permanent',
+      vehicleType: 'private',
+      age: 'minor',
+      training: 'school',
+    },
+    expected: [
+      'ageAddressProof',
+      'form1',
+      'photograph',
+      'learnerLicence',
+      'form5',
+      'parentConsent',
+    ],
+  },
+]
+
+const casesByTask = [
+  { taskId: 'passport', cases: passportCases },
+  { taskId: 'driving-licence', cases: drivingLicenceCases },
+]
+
 let failures = 0
 
-for (const testCase of cases) {
-  const ids = buildChecklist(passport, testCase.answers).map((doc) => doc.id)
-  const passed =
-    ids.length === testCase.expected.length &&
-    ids.every((id, index) => id === testCase.expected[index])
+for (const group of casesByTask) {
+  const task = tasksById.get(group.taskId)
+  if (!task) {
+    failures += 1
+    console.log(`FAIL  Missing task data: ${group.taskId}`)
+    continue
+  }
 
-  if (!passed) failures += 1
+  for (const testCase of group.cases) {
+    const ids = buildChecklist(task, testCase.answers).map((doc) => doc.id)
+    const passed =
+      ids.length === testCase.expected.length &&
+      ids.every((id, index) => id === testCase.expected[index])
 
-  console.log(`${passed ? 'PASS' : 'FAIL'}  ${testCase.name}`)
-  console.log(`      got:      ${ids.join(', ')}`)
-  if (!passed) console.log(`      expected: ${testCase.expected.join(', ')}`)
+    if (!passed) failures += 1
+
+    console.log(`${passed ? 'PASS' : 'FAIL'}  ${task.name} — ${testCase.name}`)
+    console.log(`      got:      ${ids.join(', ')}`)
+    if (!passed) console.log(`      expected: ${testCase.expected.join(', ')}`)
+  }
 }
 
 // Guard rails: bad input must not throw.
 const unknownTask = buildChecklist({ id: 'nope' }, {})
-const emptyAnswers = buildChecklist(passport, undefined)
-const alwaysShown = emptyAnswers.every((doc) => !doc.showIf || Object.keys(doc.showIf).length === 0)
-
 console.log(`\n${unknownTask.length === 0 ? 'PASS' : 'FAIL'}  Unknown task returns an empty list`)
-console.log(`${emptyAnswers.length === 4 ? 'PASS' : 'FAIL'}  Missing answers keep only unconditional documents (${emptyAnswers.length})`)
-console.log(`${alwaysShown ? 'PASS' : 'FAIL'}  Missing answers never keep conditional documents`)
+if (unknownTask.length !== 0) failures += 1
 
-if (unknownTask.length !== 0 || emptyAnswers.length !== 4 || !alwaysShown) {
-  failures += 1
+for (const task of tasks) {
+  const unconditional = (task.documents ?? []).filter(
+    (doc) => !doc.showIf || Object.keys(doc.showIf).length === 0,
+  )
+  const missingAnswers = buildChecklist(task, undefined)
+  const onlyUnconditional =
+    missingAnswers.length === unconditional.length &&
+    missingAnswers.every((doc) => !doc.showIf || Object.keys(doc.showIf).length === 0)
+
+  console.log(
+    `${onlyUnconditional ? 'PASS' : 'FAIL'}  ${task.name} — missing answers keep only unconditional documents (${missingAnswers.length})`,
+  )
+  if (!onlyUnconditional) failures += 1
 }
 
 // Readiness must be safe at 0 documents and must ignore stale/duplicate ticks.
