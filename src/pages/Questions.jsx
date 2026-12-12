@@ -1,34 +1,46 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { ArrowLeft, Check, FileQuestion } from 'lucide-react'
-import tasks from '../data/tasks.json'
+import ComingSoon from './ComingSoon.jsx'
+import { getCatalogTask } from '../data/taskCatalog.js'
+import { getTaskData, isTaskComplete } from '../data/taskAvailability.js'
 import { buildChecklistPath } from '../utils/shareLink.js'
+import {
+  getDraftStorage,
+  readDraft,
+  writeDraft,
+} from '../utils/questionDraft.js'
+import { useLanguage } from '../i18n/useLanguage.js'
 
 function UnknownTask() {
+  const { t } = useLanguage()
+
   return (
     <div className="container-page flex flex-col items-center py-16 text-center">
       <FileQuestion aria-hidden="true" className="h-12 w-12 text-primary" />
       <h1 className="mt-4 font-display text-2xl font-bold text-primary sm:text-3xl">
-        We couldn&apos;t find that service
+        {t('errors.unknownServiceTitle')}
       </h1>
       <p className="mt-3 max-w-md text-slate-600">
-        The link may be wrong, or this service is not available yet.
+        {t('errors.unknownServiceBody')}
       </p>
       <Link to="/" className="btn-primary mt-6">
-        Back to home
+        {t('errors.backHome')}
       </Link>
     </div>
   )
 }
 
-function Questions() {
-  const { id } = useParams()
+function QuestionFlow({ task }) {
   const navigate = useNavigate()
-  const task = useMemo(() => tasks.find((item) => item.id === id), [id])
-  const questions = task?.questions ?? []
+  const { t, field } = useLanguage()
+  const questions = task.questions
 
-  const [currentIndex, setCurrentIndex] = useState(0)
-  const [answers, setAnswers] = useState({})
+  // Answers and the current position live in sessionStorage, so pressing Back
+  // from the checklist or refreshing this page keeps earlier answers. The flow
+  // is keyed by task id, so each service reads its own draft.
+  const [draft, setDraft] = useState(() => readDraft(getDraftStorage(), task))
+  const { answers, currentIndex } = draft
   const headingRef = useRef(null)
   const isFirstRender = useRef(true)
 
@@ -42,10 +54,6 @@ function Questions() {
     headingRef.current?.focus()
   }, [currentIndex])
 
-  if (!task || questions.length === 0) {
-    return <UnknownTask />
-  }
-
   const question = questions[currentIndex]
 
   if (!question) {
@@ -55,17 +63,31 @@ function Questions() {
   const selectedValue = answers[question.id]
   const isLastQuestion = currentIndex === questions.length - 1
   const progress = Math.round(((currentIndex + 1) / questions.length) * 100)
+  const taskName = field(task, 'name')
+  const questionLabel = field(question, 'label')
+
+  function saveDraft(nextAnswers, nextIndex) {
+    writeDraft(getDraftStorage(), task, {
+      answers: nextAnswers,
+      currentIndex: nextIndex,
+    })
+    setDraft({ answers: nextAnswers, currentIndex: nextIndex })
+  }
 
   function choose(value) {
     const nextAnswers = { ...answers, [question.id]: value }
-    setAnswers(nextAnswers)
 
     if (isLastQuestion) {
+      writeDraft(getDraftStorage(), task, {
+        answers: nextAnswers,
+        currentIndex,
+      })
+      setDraft({ answers: nextAnswers, currentIndex })
       navigate(buildChecklistPath(task, nextAnswers))
       return
     }
 
-    setCurrentIndex((index) => index + 1)
+    saveDraft(nextAnswers, currentIndex + 1)
   }
 
   function goBack() {
@@ -73,7 +95,7 @@ function Questions() {
       navigate('/')
       return
     }
-    setCurrentIndex((index) => index - 1)
+    saveDraft(answers, currentIndex - 1)
   }
 
   return (
@@ -84,15 +106,18 @@ function Questions() {
         className="inline-flex min-h-touch items-center gap-2 rounded-lg px-2 text-sm font-semibold text-slate-600 hover:bg-slate-100 hover:text-primary"
       >
         <ArrowLeft aria-hidden="true" className="h-4 w-4" />
-        {currentIndex === 0 ? 'Back to home' : 'Back'}
+        {currentIndex === 0 ? t('common.backHome') : t('questions.back')}
       </button>
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-2">
         <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-          {task.name}
+          {taskName}
         </p>
         <p className="text-sm font-semibold text-slate-600">
-          Question {currentIndex + 1} of {questions.length}
+          {t('questions.questionOf', {
+            current: currentIndex + 1,
+            total: questions.length,
+          })}
         </p>
       </div>
 
@@ -102,7 +127,10 @@ function Questions() {
         aria-valuemin={0}
         aria-valuemax={100}
         aria-valuenow={progress}
-        aria-label={`Question ${currentIndex + 1} of ${questions.length}`}
+        aria-label={t('questions.progressLabel', {
+          current: currentIndex + 1,
+          total: questions.length,
+        })}
       >
         <div
           className="h-full rounded-full bg-primary transition-all duration-300"
@@ -116,11 +144,9 @@ function Questions() {
         tabIndex={-1}
         className="mt-6 font-display text-2xl font-bold leading-tight text-primary focus:outline-none sm:text-3xl"
       >
-        {question.label}
+        {questionLabel}
       </h1>
-      <p className="mt-2 text-sm text-slate-500">
-        Choose the option that fits best.
-      </p>
+      <p className="mt-2 text-sm text-slate-500">{t('questions.chooseBest')}</p>
 
       <div
         className="mt-6 space-y-3"
@@ -141,7 +167,7 @@ function Questions() {
                   : 'border-slate-200 bg-white text-slate-800 hover:border-primary/60 hover:bg-primary-light/50'
               }`}
             >
-              <span className="flex-1">{option.label}</span>
+              <span className="flex-1">{field(option, 'label')}</span>
               <span
                 aria-hidden="true"
                 className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 ${
@@ -158,6 +184,23 @@ function Questions() {
       </div>
     </div>
   )
+}
+
+/**
+ * Route wrapper. It chooses between the question flow, the Coming soon page and
+ * the not-found state, and keys the flow by task id so switching services
+ * loads that service's own saved answers.
+ */
+function Questions() {
+  const { id } = useParams()
+  const task = useMemo(() => getTaskData(id), [id])
+  const catalogTask = useMemo(() => getCatalogTask(id), [id])
+
+  if (!task || !isTaskComplete(task)) {
+    return catalogTask ? <ComingSoon task={catalogTask} /> : <UnknownTask />
+  }
+
+  return <QuestionFlow key={task.id} task={task} />
 }
 
 export default Questions

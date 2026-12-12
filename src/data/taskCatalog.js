@@ -7,13 +7,15 @@ import {
   Landmark,
   Wheat,
   IndianRupee,
+  MapPinned,
   ScrollText,
   GraduationCap,
 } from 'lucide-react'
-import tasks from './tasks.json'
+import { getTaskData, isTaskComplete } from './taskAvailability.js'
 
-// Every service the app plans to cover. `available` is derived from
-// tasks.json, so a card becomes clickable as soon as its data exists.
+// Every service the app plans to cover. `available` is derived from the task
+// data and its completeness, so a card only becomes clickable when the whole
+// checklist can actually be built.
 const catalog = [
   {
     id: 'passport',
@@ -21,6 +23,7 @@ const catalog = [
     nameHi: 'पासपोर्ट',
     icon: BookUser,
     description: 'New passport or renewal — the exact documents to carry.',
+    descriptionHi: 'नया पासपोर्ट या नवीनीकरण — साथ ले जाने वाले सटीक दस्तावेज़।',
   },
   {
     id: 'driving-licence',
@@ -28,6 +31,7 @@ const catalog = [
     nameHi: 'ड्राइविंग लाइसेंस',
     icon: Car,
     description: "Learner's licence or permanent DL — forms, fees and documents.",
+    descriptionHi: 'लर्नर लाइसेंस या स्थायी DL — फ़ॉर्म, शुल्क और दस्तावेज़।',
   },
   {
     id: 'pan',
@@ -35,6 +39,7 @@ const catalog = [
     nameHi: 'पैन कार्ड',
     icon: CreditCard,
     description: 'Apply for a new PAN or correct your existing one.',
+    descriptionHi: 'नया PAN लें या अपने मौजूदा PAN में सुधार कराएँ।',
   },
   {
     id: 'aadhaar-update',
@@ -42,6 +47,7 @@ const catalog = [
     nameHi: 'आधार अपडेट',
     icon: Fingerprint,
     description: 'Change address, name, date of birth or mobile number.',
+    descriptionHi: 'पता, नाम, जन्मतिथि या मोबाइल नंबर बदलें।',
   },
   {
     id: 'voter-id',
@@ -49,6 +55,7 @@ const catalog = [
     nameHi: 'वोटर आईडी',
     icon: Vote,
     description: 'Register as a voter or correct your voter card details.',
+    descriptionHi: 'मतदाता के रूप में पंजीकरण करें या वोटर कार्ड का विवरण सुधारें।',
   },
   {
     id: 'bank-account',
@@ -56,20 +63,31 @@ const catalog = [
     nameHi: 'बैंक खाता',
     icon: Landmark,
     description: 'Open a savings account with the right KYC documents.',
+    descriptionHi: 'सही KYC दस्तावेज़ों के साथ बचत खाता खोलें।',
   },
   {
     id: 'ration-card',
-    name: 'Ration Card',
+    name: 'Ration Card (Maharashtra)',
     nameHi: 'राशन कार्ड',
     icon: Wheat,
-    description: 'New ration card or add/remove a family member.',
+    description: 'Maharashtra: new card, address change or add a child under 16.',
+    descriptionHi: 'महाराष्ट्र: नया कार्ड, पता बदलें या 16 वर्ष से कम आयु के बच्चे का नाम जोड़ें।',
   },
   {
     id: 'income-certificate',
-    name: 'Income Certificate',
+    name: 'Income Certificate (Maharashtra)',
     nameHi: 'आय प्रमाण पत्र',
     icon: IndianRupee,
     description: 'Income proof for scholarships, schemes and admissions.',
+    descriptionHi: 'छात्रवृत्ति, योजनाओं और प्रवेश के लिए आय प्रमाण।',
+  },
+  {
+    id: 'domicile-certificate',
+    name: 'Domicile Certificate (Maharashtra)',
+    nameHi: 'अधिवास प्रमाणपत्र (महाराष्ट्र)',
+    icon: MapPinned,
+    description: 'Maharashtra’s combined Age, Nationality and Domicile Certificate.',
+    descriptionHi: 'महाराष्ट्र का संयुक्त आयु, राष्ट्रीयता और अधिवास प्रमाणपत्र।',
   },
   {
     id: 'caste-certificate',
@@ -77,6 +95,7 @@ const catalog = [
     nameHi: 'जाति प्रमाण पत्र',
     icon: ScrollText,
     description: 'Category certificate for reservations and scheme benefits.',
+    descriptionHi: 'आरक्षण और योजना लाभों के लिए श्रेणी प्रमाण पत्र।',
   },
   {
     id: 'scholarship',
@@ -84,12 +103,18 @@ const catalog = [
     nameHi: 'छात्रवृत्ति',
     icon: GraduationCap,
     description: 'State and central scholarship document checklists.',
+    descriptionHi: 'राज्य और केंद्रीय छात्रवृत्ति के दस्तावेज़।',
   },
 ]
 
-const dataById = new Map(tasks.map((task) => [task.id, task]))
-
 export const taskCatalog = catalog.map((task) => ({
   ...task,
-  available: Boolean(dataById.get(task.id)?.questions?.length),
+  available: isTaskComplete(getTaskData(task.id)),
 }))
+
+/** The catalogue card for an id, even when the service has no data yet. */
+export function getCatalogTask(taskId) {
+  return taskCatalog.find((task) => task.id === taskId) ?? null
+}
+
+export default taskCatalog

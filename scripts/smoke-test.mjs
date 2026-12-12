@@ -10,7 +10,12 @@ const routes = [
   '/',
   '/about',
   '/task/passport',
-  '/task/passport/checklist',
+  '/task/passport/checklist?applicationType=fresh&age=adult&serviceType=normal&employment=other',
+  '/task/voter-id',
+  '/task/income-certificate',
+  '/task/ration-card',
+  '/task/domicile-certificate',
+  '/task/bank-account',
   '/does-not-exist',
 ]
 
@@ -27,6 +32,26 @@ for (const route of routes) {
   console.log(
     `${ok ? 'PASS' : 'FAIL'}  ${route} -> ${res.status} (${html.length} bytes)`,
   )
+  if (!ok) failed += 1
+}
+
+// The social preview and branding tags are generated at build time; check
+// they survived into the served HTML.
+const home = await fetch(`${base}/`)
+const homeHtml = await home.text()
+const seoChecks = [
+  ['<title>Papers Ready', 'page title'],
+  ['property="og:image"', 'og:image'],
+  ['property="og:title"', 'og:title'],
+  ['property="og:description"', 'og:description'],
+  ['name="twitter:card"', 'twitter:card'],
+  ['name="theme-color"', 'theme colour'],
+  ['rel="icon"', 'favicon'],
+]
+
+for (const [needle, label] of seoChecks) {
+  const ok = homeHtml.includes(needle)
+  console.log(`${ok ? 'PASS' : 'FAIL'}  metadata — ${label}`)
   if (!ok) failed += 1
 }
 

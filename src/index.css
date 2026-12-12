@@ -16,6 +16,17 @@
     margin: 0;
   }
 
+  /* Hindi mode uses the Devanagari face from index.html. */
+  html[lang='hi'] body {
+    @apply font-devanagari;
+    line-height: 1.65;
+  }
+
+  html[lang='hi'] .font-display {
+    font-family: 'Noto Sans Devanagari', 'Poppins', 'Inter', system-ui,
+      sans-serif;
+  }
+
   /* Visible keyboard focus on every background */
   :focus-visible {
     outline: 3px solid theme('colors.accent.DEFAULT');

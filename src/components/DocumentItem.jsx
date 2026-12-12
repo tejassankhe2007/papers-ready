@@ -1,4 +1,5 @@
 import { Check, ChevronDown, ExternalLink, Lightbulb } from 'lucide-react'
+import { useLanguage } from '../i18n/useLanguage.js'
 
 function DocumentItem({
   document,
@@ -7,14 +8,17 @@ function DocumentItem({
   sourceLabelByUrl,
   officialLink,
 }) {
+  const { t, field, isHindi } = useLanguage()
   const whyId = `document-why-${document.id}`
   const alternatives = Array.isArray(document.alternatives)
     ? document.alternatives
     : []
   const sourceHref = document.source ?? officialLink
   const sourceLabel = document.source
-    ? (sourceLabelByUrl?.get(document.source) ?? 'Official source')
-    : 'Official website'
+    ? (sourceLabelByUrl?.get(document.source) ?? t('common.officialSource'))
+    : t('common.officialWebsite')
+  const documentName = field(document, 'name')
+  const englishContentLang = isHindi ? 'en' : undefined
 
   return (
     <li
@@ -29,7 +33,7 @@ function DocumentItem({
           type="checkbox"
           checked={isChecked}
           onChange={() => onToggle(document.id)}
-          aria-label={document.name}
+          aria-label={documentName}
           aria-describedby={whyId}
           className="sr-only"
         />
@@ -49,10 +53,11 @@ function DocumentItem({
               isChecked ? 'text-success' : 'text-slate-900'
             }`}
           >
-            {document.name}
+            {documentName}
           </span>
           <span
             id={whyId}
+            lang={englishContentLang}
             className="mt-1 block text-sm leading-relaxed text-slate-600"
           >
             {document.why}
@@ -64,13 +69,15 @@ function DocumentItem({
         {alternatives.length > 0 && (
           <details className="group">
             <summary className="flex min-h-touch cursor-pointer list-none items-center justify-between gap-2 rounded-lg text-sm font-semibold text-primary hover:text-primary-dark [&::-webkit-details-marker]:hidden">
-              <span>Alternatives ({alternatives.length})</span>
+              <span>
+                {t('document.alternatives', { count: alternatives.length })}
+              </span>
               <ChevronDown
                 aria-hidden="true"
                 className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180"
               />
             </summary>
-            <ul className="mt-1 space-y-2 pb-1 pl-1">
+            <ul className="mt-1 space-y-2 pb-1 pl-1" lang={englishContentLang}>
               {alternatives.map((alternative) => (
                 <li
                   key={alternative}
@@ -85,7 +92,7 @@ function DocumentItem({
               ))}
             </ul>
             <p className="mt-1 pl-1 text-xs text-slate-500">
-              Only alternatives listed by the official source are shown.
+              {t('document.alternativesNote')}
             </p>
           </details>
         )}
@@ -93,11 +100,13 @@ function DocumentItem({
         <div className="mt-3 rounded-xl border border-amber-200 bg-amber-50 p-3">
           <p className="flex items-center gap-2 text-sm font-semibold text-amber-900">
             <Lightbulb aria-hidden="true" className="h-4 w-4 shrink-0" />
-            What if I don&apos;t have it?
+            {t('document.missingHeading')}
           </p>
-          <p className="mt-1 text-sm leading-relaxed text-amber-900">
-            {document.ifMissing ||
-              'Check the official site for accepted alternatives.'}
+          <p
+            lang={document.ifMissing ? englishContentLang : undefined}
+            className="mt-1 text-sm leading-relaxed text-amber-900"
+          >
+            {document.ifMissing || t('document.missingFallback')}
           </p>
           {sourceHref && (
             <a

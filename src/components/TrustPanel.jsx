@@ -4,22 +4,14 @@ import {
   ShieldAlert,
   ShieldCheck,
 } from 'lucide-react'
-
-function formatDate(value) {
-  if (!value) return null
-  const date = new Date(`${value}T00:00:00`)
-  if (Number.isNaN(date.getTime())) return value
-  return date.toLocaleDateString('en-IN', {
-    day: 'numeric',
-    month: 'short',
-    year: 'numeric',
-  })
-}
+import { useLanguage } from '../i18n/useLanguage.js'
 
 function TrustPanel({ task }) {
+  const { t, formatDate, isHindi } = useLanguage()
   const sources = Array.isArray(task.sources) ? task.sources : []
   const unverified = Array.isArray(task.unverified) ? task.unverified : []
   const verifiedDate = formatDate(task.lastVerified)
+  const englishContentLang = isHindi ? 'en' : undefined
 
   return (
     <section className="mt-8" aria-labelledby="trust-heading">
@@ -29,29 +21,29 @@ function TrustPanel({ task }) {
           className="flex items-center gap-2 font-display text-xl font-bold text-primary"
         >
           <ShieldCheck aria-hidden="true" className="h-5 w-5" />
-          Last verified
+          {t('trust.heading')}
         </h2>
         <p className="mt-2 text-sm leading-relaxed text-slate-600">
           {verifiedDate ? (
             <>
-              Checked against official sources on{' '}
+              {t('trust.verifiedPrefix')}
               <time
                 dateTime={task.lastVerified}
                 className="font-semibold text-slate-900"
               >
                 {verifiedDate}
               </time>
-              .
+              {t('trust.verifiedSuffix')}
             </>
           ) : (
-            'Check the official site for the latest rules.'
+            t('trust.verifiedFallback')
           )}
         </p>
 
         {sources.length > 0 && (
           <details className="group mt-3">
             <summary className="flex min-h-touch cursor-pointer list-none items-center justify-between gap-2 rounded-lg text-sm font-semibold text-primary hover:text-primary-dark [&::-webkit-details-marker]:hidden">
-              <span>Sources checked ({sources.length})</span>
+              <span>{t('trust.sources', { count: sources.length })}</span>
               <ChevronDown
                 aria-hidden="true"
                 className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180"
@@ -74,7 +66,9 @@ function TrustPanel({ task }) {
                   </a>
                   {source.checked && (
                     <span className="block text-xs text-slate-500">
-                      Checked {formatDate(source.checked)}
+                      {t('trust.checked', {
+                        date: formatDate(source.checked),
+                      })}
                     </span>
                   )}
                 </li>
@@ -87,9 +81,12 @@ function TrustPanel({ task }) {
           <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4">
             <p className="flex items-center gap-2 text-sm font-semibold text-amber-900">
               <ShieldAlert aria-hidden="true" className="h-4 w-4 shrink-0" />
-              Check these on the official site
+              {t('trust.unverifiedHeading')}
             </p>
-            <ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed text-amber-900">
+            <ul
+              lang={englishContentLang}
+              className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed text-amber-900"
+            >
               {unverified.map((item) => (
                 <li key={item}>{item}</li>
               ))}
@@ -98,9 +95,10 @@ function TrustPanel({ task }) {
         )}
 
         <p className="mt-4 rounded-xl bg-slate-50 p-4 text-sm leading-relaxed text-slate-700">
-          <span className="font-semibold text-slate-900">Disclaimer:</span> This
-          is a guidance tool. Always confirm with the official website before
-          visiting.
+          <span className="font-semibold text-slate-900">
+            {t('trust.disclaimerLabel')}
+          </span>{' '}
+          {t('trust.disclaimer')}
         </p>
 
         {task.officialLink && (
@@ -110,7 +108,7 @@ function TrustPanel({ task }) {
             rel="noreferrer"
             className="mt-3 inline-flex min-h-touch items-center gap-2 text-sm font-semibold text-primary underline underline-offset-2"
           >
-            Open the official website
+            {t('trust.openWebsite')}
             <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
           </a>
         )}

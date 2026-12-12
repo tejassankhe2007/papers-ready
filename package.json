@@ -12,7 +12,12 @@
     "test:logic": "node scripts/test-build-checklist.mjs",
     "test:storage": "node scripts/test-checklist-storage.mjs",
     "test:data": "node scripts/test-task-sources.mjs",
-    "test:share": "node scripts/test-share-link.mjs"
+    "test:share": "node scripts/test-share-link.mjs",
+    "test:i18n": "node scripts/test-i18n.mjs",
+    "test:availability": "node scripts/test-task-availability.mjs",
+    "test:draft": "node scripts/test-question-draft.mjs",
+    "test:visual": "node scripts/visual-check.mjs",
+    "docs:hindi": "node scripts/build-hindi-proofreading.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.90.0",

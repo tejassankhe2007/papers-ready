@@ -5,49 +5,25 @@ import {
   MessageCircleQuestion,
   Phone,
 } from 'lucide-react'
-
-function formatDate(value) {
-  if (!value) return null
-  const date = new Date(`${value}T00:00:00`)
-  if (Number.isNaN(date.getTime())) return value
-  return date.toLocaleDateString('en-IN', {
-    day: 'numeric',
-    month: 'short',
-    year: 'numeric',
-  })
-}
+import { useLanguage } from '../i18n/useLanguage.js'
 
 function HelpPanel({ task }) {
+  const { t, formatDate, isHindi } = useLanguage()
   const help = task.help && typeof task.help === 'object' ? task.help : {}
   const channels = Array.isArray(help.channels) ? help.channels : []
   const verifiedDate = formatDate(task.lastVerified)
+  const englishContentLang = isHindi ? 'en' : undefined
 
   const commonQuestions = [
+    { question: t('help.q1'), answer: t('help.a1') },
+    { question: t('help.q2'), answer: t('help.a2') },
+    { question: t('help.q3'), answer: t('help.a3') },
+    { question: t('help.q4'), answer: t('help.a4') },
     {
-      question: 'How do I use this checklist?',
-      answer:
-        'Tick each document you already have. The readiness bar updates as you go, and turns green with a "Ready to go" badge at 100%.',
-    },
-    {
-      question: "What if I don't have a document?",
-      answer:
-        "Open Alternatives under that document to see the options accepted by the official source. If you still can't find one, use the official help channel above.",
-    },
-    {
-      question: 'Is my progress saved?',
-      answer:
-        'Yes, in this browser only. Papers Ready does not collect or upload your documents or answers.',
-    },
-    {
-      question: 'Can Papers Ready apply for me?',
-      answer:
-        'No. Papers Ready is a guidance tool. Apply only through the official website.',
-    },
-    {
-      question: 'How current is this list?',
+      question: t('help.q5'),
       answer: verifiedDate
-        ? `Checked against official sources on ${verifiedDate}. Fees, documents, rules and timelines can change, so confirm on the official site before visiting.`
-        : 'Check the official site for the latest rules, fees and timelines before visiting.',
+        ? t('help.a5', { date: verifiedDate })
+        : t('help.a5Fallback'),
     },
   ]
 
@@ -62,16 +38,17 @@ function HelpPanel({ task }) {
             id="help-heading"
             className="font-display text-xl font-bold text-primary"
           >
-            Need help?
+            {t('help.heading')}
           </h2>
-          <p className="text-sm text-slate-600">
-            Official help channels for questions about your application.
-          </p>
+          <p className="text-sm text-slate-600">{t('help.subtitle')}</p>
         </div>
       </div>
 
       {help.intro && (
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-600">
+        <p
+          lang={englishContentLang}
+          className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-600"
+        >
           {help.intro}
         </p>
       )}
@@ -79,14 +56,22 @@ function HelpPanel({ task }) {
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         {channels.map((channel) => (
           <div key={channel.label} className="card">
-            <h3 className="font-semibold text-slate-900">{channel.label}</h3>
+            <h3
+              lang={englishContentLang}
+              className="font-semibold text-slate-900"
+            >
+              {channel.label}
+            </h3>
             {channel.value && (
               <p className="mt-1 font-display text-lg font-bold text-primary">
                 {channel.value}
               </p>
             )}
             {channel.detail && (
-              <p className="mt-2 text-sm leading-relaxed text-slate-600">
+              <p
+                lang={englishContentLang}
+                className="mt-2 text-sm leading-relaxed text-slate-600"
+              >
                 {channel.detail}
               </p>
             )}
@@ -95,10 +80,13 @@ function HelpPanel({ task }) {
                 <a
                   href={`tel:${channel.phone}`}
                   className="btn-primary px-4 text-sm"
-                  aria-label={`Call ${channel.label} at ${channel.value}`}
+                  aria-label={t('help.callAria', {
+                    label: channel.label,
+                    value: channel.value,
+                  })}
                 >
                   <Phone aria-hidden="true" className="h-4 w-4" />
-                  Call
+                  {t('help.call')}
                 </a>
               )}
               {channel.url && (
@@ -108,7 +96,7 @@ function HelpPanel({ task }) {
                   rel="noreferrer"
                   className="inline-flex min-h-touch items-center gap-1 rounded-lg px-2 text-sm font-semibold text-primary underline underline-offset-2 hover:text-primary-dark"
                 >
-                  Official page
+                  {t('help.officialPage')}
                   <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
                 </a>
               )}
@@ -119,7 +107,7 @@ function HelpPanel({ task }) {
         {channels.length === 0 && task.officialLink && (
           <div className="card sm:col-span-2">
             <p className="text-sm leading-relaxed text-slate-600">
-              Check the official site for help with your application.
+              {t('help.noChannels')}
             </p>
             <a
               href={task.officialLink}
@@ -127,7 +115,7 @@ function HelpPanel({ task }) {
               rel="noreferrer"
               className="btn-primary mt-3 w-full sm:w-auto"
             >
-              Open official website
+              {t('help.openWebsite')}
               <ExternalLink aria-hidden="true" className="h-4 w-4" />
             </a>
           </div>
@@ -135,7 +123,10 @@ function HelpPanel({ task }) {
       </div>
 
       {help.note && (
-        <p className="mt-3 rounded-xl bg-slate-50 p-4 text-sm leading-relaxed text-slate-600">
+        <p
+          lang={englishContentLang}
+          className="mt-3 rounded-xl bg-slate-50 p-4 text-sm leading-relaxed text-slate-600"
+        >
           {help.note}
         </p>
       )}
@@ -146,7 +137,7 @@ function HelpPanel({ task }) {
             aria-hidden="true"
             className="h-5 w-5 text-primary"
           />
-          Common questions
+          {t('help.commonQuestions')}
         </h3>
         <div className="mt-2 divide-y divide-slate-200">
           {commonQuestions.map((item) => (

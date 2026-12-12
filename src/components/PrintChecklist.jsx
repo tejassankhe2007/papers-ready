@@ -1,15 +1,5 @@
 import { Check } from 'lucide-react'
-
-function formatDate(value) {
-  if (!value) return null
-  const date = new Date(`${value}T00:00:00`)
-  if (Number.isNaN(date.getTime())) return value
-  return date.toLocaleDateString('en-IN', {
-    day: 'numeric',
-    month: 'short',
-    year: 'numeric',
-  })
-}
+import { useLanguage } from '../i18n/useLanguage.js'
 
 function summaryOf(value, fallback) {
   if (typeof value === 'string') return value
@@ -31,38 +21,52 @@ function PrintChecklist({
   totalCount,
   isReady,
 }) {
+  const { t, field, formatDate, isHindi } = useLanguage()
   const checkedSet = new Set(checkedIds)
+  const taskName = field(task, 'name')
   const answerLabels = task.questions
     .map(
       (question) =>
-        question.options.find((option) => option.value === answers[question.id])
-          ?.label,
+        field(
+          question.options.find(
+            (option) => option.value === answers[question.id],
+          ),
+          'label',
+        ) || null,
     )
     .filter(Boolean)
   const verifiedDate = formatDate(task.lastVerified)
-  const fee = summaryOf(task.fee, 'Check the official site for the fee.')
+  const fee = summaryOf(task.fee, t('office.feeFallback'))
   const processing = summaryOf(
     task.processingTime,
-    'Check the official site for processing time.',
+    t('office.processingFallback'),
   )
+  const englishContentLang = isHindi ? 'en' : undefined
 
   return (
     <div className="print-checklist hidden print:block">
       <header className="print-header">
         <p className="print-brand">Papers Ready</p>
-        <h1>{task.name} — document checklist</h1>
+        <h1>{t('print.title', { task: taskName })}</h1>
         {answerLabels.length > 0 && (
           <p className="print-answers">{answerLabels.join(' · ')}</p>
         )}
         <p className="print-progress">
-          <strong>{isReady ? 'Ready to go' : `${percent}% ready`}</strong>
+          <strong>
+            {isReady
+              ? t('checklist.readyToGo')
+              : t('checklist.percentReady', { percent })}
+          </strong>
           {' · '}
-          {checkedCount} of {totalCount} documents ticked
+          {t('checklist.documentsTicked', {
+            checked: checkedCount,
+            total: totalCount,
+          })}
         </p>
       </header>
 
       <section className="print-section">
-        <h2>Documents to carry</h2>
+        <h2>{t('print.documents')}</h2>
         <ul className="print-documents">
           {documents.map((document) => {
             const checked = checkedSet.has(document.id)
@@ -75,8 +79,15 @@ function PrintChecklist({
                   {checked && <Check />}
                 </span>
                 <span className="print-document-text">
-                  <span className="print-document-name">{document.name}</span>
-                  <span className="print-document-why">{document.why}</span>
+                  <span className="print-document-name">
+                    {field(document, 'name')}
+                  </span>
+                  <span
+                    lang={englishContentLang}
+                    className="print-document-why"
+                  >
+                    {document.why}
+                  </span>
                 </span>
               </li>
             )
@@ -85,18 +96,18 @@ function PrintChecklist({
       </section>
 
       <section className="print-section">
-        <h2>Office info</h2>
+        <h2>{t('print.office')}</h2>
         <dl className="print-office">
           <div>
-            <dt>Where to apply</dt>
-            <dd>{task.whereToApply || 'Check the official site.'}</dd>
+            <dt>{t('print.where')}</dt>
+            <dd>{task.whereToApply || t('office.whereFallback')}</dd>
           </div>
           <div>
-            <dt>Fee</dt>
+            <dt>{t('print.fee')}</dt>
             <dd>{fee}</dd>
           </div>
           <div>
-            <dt>Processing time</dt>
+            <dt>{t('print.processing')}</dt>
             <dd>{processing}</dd>
           </div>
         </dl>
@@ -104,22 +115,17 @@ function PrintChecklist({
 
       <footer className="print-footer">
         <p>
-          <strong>Disclaimer:</strong> This is a guidance tool. Always confirm
-          the latest documents, fee and rules on the official website before
-          visiting.
+          <strong>{t('trust.disclaimerLabel')}</strong>{' '}
+          {t('print.disclaimer')}
         </p>
         <p>
-          {verifiedDate ? (
-            <>
-              Last verified: <strong>{verifiedDate}</strong>
-            </>
-          ) : (
-            'Check the official site for the latest data.'
-          )}
+          {verifiedDate
+            ? t('print.lastVerified', { date: verifiedDate })
+            : t('print.lastVerifiedFallback')}
         </p>
         {task.officialLink && (
           <p className="print-source">
-            Official source: <span>{task.officialLink}</span>
+            {t('print.officialSource')} <span>{task.officialLink}</span>
           </p>
         )}
       </footer>

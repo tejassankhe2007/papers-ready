@@ -1,8 +1,15 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, Clock } from 'lucide-react'
+import { useLanguage } from '../i18n/useLanguage.js'
 
 function TaskCard({ task }) {
   const Icon = task.icon
+  const { t, field, isHindi } = useLanguage()
+  const taskName = field(task, 'name')
+  const taskDescription = field(task, 'description')
+  // Only mark the text as English when Hindi is active and this service has no
+  // Hindi description to show instead.
+  const descriptionLang = isHindi && !task.descriptionHi ? 'en' : undefined
 
   const content = (
     <>
@@ -18,15 +25,18 @@ function TaskCard({ task }) {
         ) : (
           <span className="inline-flex items-center gap-1 rounded-full bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-500">
             <Clock aria-hidden="true" className="h-3.5 w-3.5" />
-            Coming soon
+            {t('common.comingSoon')}
           </span>
         )}
       </div>
       <h3 className="mt-4 font-display text-lg font-semibold text-slate-900">
-        {task.name}
+        {taskName}
       </h3>
-      <p className="mt-1 text-sm leading-relaxed text-slate-600">
-        {task.description}
+      <p
+        lang={descriptionLang}
+        className="mt-1 text-sm leading-relaxed text-slate-600"
+      >
+        {taskDescription}
       </p>
     </>
   )

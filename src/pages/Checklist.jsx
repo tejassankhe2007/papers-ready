@@ -16,7 +16,6 @@ import OfficeInfo from '../components/OfficeInfo.jsx'
 import PrintChecklist from '../components/PrintChecklist.jsx'
 import RejectionTips from '../components/RejectionTips.jsx'
 import TrustPanel from '../components/TrustPanel.jsx'
-import tasks from '../data/tasks.json'
 import { buildChecklist, calculateReadiness } from '../utils/buildChecklist.js'
 import {
   buildChecklistStorageKey,
@@ -26,61 +25,70 @@ import {
   writeCheckedIds,
 } from '../utils/checklistStorage.js'
 import { buildShareUrl, validateAnswers } from '../utils/shareLink.js'
+import ComingSoon from './ComingSoon.jsx'
+import { getCatalogTask } from '../data/taskCatalog.js'
+import { getTaskData, isTaskComplete } from '../data/taskAvailability.js'
+import { clearDraft, getDraftStorage } from '../utils/questionDraft.js'
+import { useLanguage } from '../i18n/useLanguage.js'
 
 function UnknownTask() {
+  const { t } = useLanguage()
+
   return (
     <div className="container-page flex flex-col items-center py-16 text-center">
       <FileQuestion aria-hidden="true" className="h-12 w-12 text-primary" />
       <h1 className="mt-4 font-display text-2xl font-bold text-primary sm:text-3xl">
-        We couldn&apos;t find that service
+        {t('errors.unknownServiceTitle')}
       </h1>
       <p className="mt-3 max-w-md text-slate-600">
-        The link may be wrong, or this service is not available yet.
+        {t('errors.unknownServiceBody')}
       </p>
       <Link to="/" className="btn-primary mt-6">
-        Back to home
+        {t('errors.backHome')}
       </Link>
     </div>
   )
 }
 
 function NoAnswers({ task }) {
+  const { t, field } = useLanguage()
+  const taskName = field(task, 'name')
+
   return (
     <div className="container-page flex flex-col items-center py-16 text-center">
       <ClipboardList aria-hidden="true" className="h-12 w-12 text-primary" />
       <h1 className="mt-4 font-display text-2xl font-bold text-primary sm:text-3xl">
-        Answer a few questions first
+        {t('errors.noAnswersTitle')}
       </h1>
       <p className="mt-3 max-w-md text-slate-600">
-        We need your answers for {task.name} before we can build your checklist.
+        {t('errors.noAnswersBody', { task: taskName })}
       </p>
       <Link to={`/task/${task.id}`} className="btn-primary mt-6">
-        Start questions
+        {t('errors.startQuestions')}
       </Link>
     </div>
   )
 }
 
 function InvalidAnswers({ task, questionIds }) {
+  const { t, field } = useLanguage()
   const questionLabels = questionIds
     .map((questionId) => task.questions.find((item) => item.id === questionId))
     .filter(Boolean)
-    .map((question) => question.label)
+    .map((question) => field(question, 'label'))
 
   return (
     <div className="container-page flex flex-col items-center py-16 text-center">
       <AlertTriangle aria-hidden="true" className="h-12 w-12 text-accent-dark" />
       <h1 className="mt-4 font-display text-2xl font-bold text-primary sm:text-3xl">
-        This link has answers we can&apos;t use
+        {t('errors.invalidTitle')}
       </h1>
       <p className="mt-3 max-w-md text-slate-600">
-        Some answers are missing or are not one of the options for this service.
-        The link may be incomplete, or an option may have changed since it was
-        shared. Answer the questions again and we&apos;ll rebuild the checklist.
+        {t('errors.invalidBody')}
       </p>
       {questionLabels.length > 0 && (
         <div className="mt-4 max-w-md rounded-xl border border-amber-200 bg-amber-50 p-4 text-left text-sm text-amber-900">
-          <p className="font-semibold">Please check:</p>
+          <p className="font-semibold">{t('errors.pleaseCheck')}</p>
           <ul className="mt-1 list-disc space-y-1 pl-5">
             {questionLabels.map((label) => (
               <li key={label}>{label}</li>
@@ -89,25 +97,27 @@ function InvalidAnswers({ task, questionIds }) {
         </div>
       )}
       <Link to={`/task/${task.id}`} className="btn-primary mt-6">
-        Answer the questions
+        {t('errors.answerQuestions')}
       </Link>
     </div>
   )
 }
 
 function NoMatches({ task }) {
+  const { t, field } = useLanguage()
+  const taskName = field(task, 'name')
+
   return (
     <div className="container-page flex flex-col items-center py-16 text-center">
       <ClipboardList aria-hidden="true" className="h-12 w-12 text-primary" />
       <h1 className="mt-4 font-display text-2xl font-bold text-primary sm:text-3xl">
-        No documents matched those answers
+        {t('errors.noMatchesTitle')}
       </h1>
       <p className="mt-3 max-w-md text-slate-600">
-        Try changing your answers for {task.name} and we&apos;ll rebuild the
-        checklist.
+        {t('errors.noMatchesBody', { task: taskName })}
       </p>
       <Link to={`/task/${task.id}`} className="btn-primary mt-6">
-        Change answers
+        {t('errors.changeAnswers')}
       </Link>
     </div>
   )
@@ -115,6 +125,7 @@ function NoMatches({ task }) {
 
 function ChecklistView({ task, answers, documents, storageKey }) {
   const navigate = useNavigate()
+  const { t, field, isHindi } = useLanguage()
   const [state, setState] = useState(() => {
     const storage = getBrowserStorage()
 
@@ -157,6 +168,7 @@ function ChecklistView({ task, answers, documents, storageKey }) {
       ),
     [task, answers],
   )
+  const taskName = field(task, 'name')
 
   function toggleDocument(documentId) {
     const nextChecked = checkedSet.has(documentId)
@@ -169,6 +181,9 @@ function ChecklistView({ task, answers, documents, storageKey }) {
 
   function startOver() {
     clearCheckedIds(getBrowserStorage(), storageKey)
+    // Drop the saved answers too, so the next visit really starts from
+    // question 1 instead of restoring the old draft.
+    clearDraft(getDraftStorage(), task.id)
     navigate(`/task/${task.id}`)
   }
 
@@ -182,22 +197,22 @@ function ChecklistView({ task, answers, documents, storageKey }) {
       // The Clipboard API can be blocked; try the older fallback below.
     }
 
-    const field = document.createElement('textarea')
-    field.value = shareUrl
-    field.setAttribute('readonly', '')
-    field.style.position = 'fixed'
-    field.style.top = '0'
-    field.style.left = '-9999px'
+    const temporaryField = document.createElement('textarea')
+    temporaryField.value = shareUrl
+    temporaryField.setAttribute('readonly', '')
+    temporaryField.style.position = 'fixed'
+    temporaryField.style.top = '0'
+    temporaryField.style.left = '-9999px'
 
     try {
-      document.body.appendChild(field)
-      field.focus()
-      field.select()
+      document.body.appendChild(temporaryField)
+      temporaryField.focus()
+      temporaryField.select()
       return document.execCommand('copy')
     } catch {
       return false
     } finally {
-      field.remove()
+      temporaryField.remove()
     }
   }
 
@@ -205,12 +220,12 @@ function ChecklistView({ task, answers, documents, storageKey }) {
     setShareState(
       copied
         ? {
-            status: 'Link copied to clipboard. Ticks are not included.',
+            status: t('checklist.copiedStatus'),
             manualUrl: '',
             isError: false,
           }
         : {
-            status: 'Could not copy automatically. Copy the link below.',
+            status: t('checklist.copyFailedStatus'),
             manualUrl: shareUrl,
             isError: true,
           },
@@ -221,12 +236,12 @@ function ChecklistView({ task, answers, documents, storageKey }) {
     if (navigator.share) {
       try {
         await navigator.share({
-          title: `${task.name} checklist — Papers Ready`,
-          text: `${task.name} document checklist from Papers Ready.`,
+          title: t('checklist.shareTitle', { task: taskName }),
+          text: t('checklist.shareText', { task: taskName }),
           url: shareUrl,
         })
         setShareState({
-          status: 'Link shared. Ticks are not included.',
+          status: t('checklist.sharedStatus'),
           manualUrl: '',
           isError: false,
         })
@@ -247,23 +262,30 @@ function ChecklistView({ task, answers, documents, storageKey }) {
           className="inline-flex min-h-touch items-center gap-2 rounded-lg px-2 text-sm font-semibold text-slate-600 hover:bg-slate-100 hover:text-primary"
         >
           <ArrowLeft aria-hidden="true" className="h-4 w-4" />
-          Back to home
+          {t('common.backHome')}
         </Link>
 
         <div className="mt-6">
           <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-            {task.name}
+            {taskName}
           </p>
           <h1 className="mt-1 font-display text-2xl font-bold leading-tight text-primary sm:text-3xl">
-            Your document checklist
+            {t('checklist.title')}
           </h1>
           <p className="mt-2 max-w-2xl text-slate-600">
-            Tick each document you already have. Your ticks are saved only in this
-            browser.
+            {t('checklist.intro')}
           </p>
+          {isHindi && (
+            <p className="mt-2 text-sm text-amber-800">
+              {t('checklist.hindiNote')}
+            </p>
+          )}
         </div>
 
-        <ul className="mt-4 flex flex-wrap gap-2" aria-label="Your answers">
+        <ul
+          className="mt-4 flex flex-wrap gap-2"
+          aria-label={t('checklist.answersLabel')}
+        >
           {task.questions.map((question) => {
             const option = question.options.find(
               (item) => item.value === answers[question.id],
@@ -274,10 +296,10 @@ function ChecklistView({ task, answers, documents, storageKey }) {
             return (
               <li
                 key={question.id}
-                title={question.label}
+                title={field(question, 'label')}
                 className="rounded-full bg-white px-3 py-1 text-sm font-medium text-slate-600 ring-1 ring-slate-200"
               >
-                {option.label}
+                {field(option, 'label')}
               </li>
             )
           })}
@@ -290,21 +312,24 @@ function ChecklistView({ task, answers, documents, storageKey }) {
                 id="readiness-heading"
                 className="font-display text-lg font-bold text-primary"
               >
-                Your readiness
+                {t('checklist.readiness')}
               </h2>
               <p className="mt-1 text-sm text-slate-600">
                 <span aria-live="polite" className="font-semibold text-slate-900">
-                  {percent}% ready
+                  {t('checklist.percentReady', { percent })}
                 </span>
                 {' · '}
-                {checkedCount} of {totalCount} documents ticked
+                {t('checklist.documentsTicked', {
+                  checked: checkedCount,
+                  total: totalCount,
+                })}
               </p>
             </div>
 
             {isReady && (
               <span className="inline-flex min-h-touch items-center gap-2 rounded-full bg-success-light px-4 py-2 text-sm font-bold text-success">
                 <CheckCircle2 aria-hidden="true" className="h-5 w-5" />
-                Ready to go
+                {t('checklist.readyToGo')}
               </span>
             )}
           </div>
@@ -315,8 +340,8 @@ function ChecklistView({ task, answers, documents, storageKey }) {
             aria-valuemin={0}
             aria-valuemax={100}
             aria-valuenow={percent}
-            aria-valuetext={`${percent}% ready`}
-            aria-label="Checklist readiness"
+            aria-valuetext={t('checklist.percentReady', { percent })}
+            aria-label={t('checklist.readinessAria')}
           >
             <div
               className={`h-full rounded-full transition-all duration-500 motion-reduce:transition-none ${
@@ -336,10 +361,7 @@ function ChecklistView({ task, answers, documents, storageKey }) {
               aria-hidden="true"
               className="mt-0.5 h-5 w-5 shrink-0"
             />
-            <p>
-              We couldn&apos;t load or save your ticks in this browser. You can
-              still use the checklist, but progress may be lost when you refresh.
-            </p>
+            <p>{t('checklist.storageWarning')}</p>
           </div>
         )}
 
@@ -349,10 +371,13 @@ function ChecklistView({ task, answers, documents, storageKey }) {
               id="documents-heading"
               className="font-display text-xl font-bold text-primary"
             >
-              Documents to carry
+              {t('checklist.documentsHeading')}
             </h2>
             <p className="text-sm font-semibold text-slate-600">
-              {checkedCount} of {totalCount} ready
+              {t('checklist.readyCount', {
+                checked: checkedCount,
+                total: totalCount,
+              })}
             </p>
           </div>
 
@@ -390,7 +415,7 @@ function ChecklistView({ task, answers, documents, storageKey }) {
               className="btn-primary"
             >
               <Share2 aria-hidden="true" className="h-4 w-4" />
-              Share checklist
+              {t('checklist.share')}
             </button>
             <button
               type="button"
@@ -398,7 +423,7 @@ function ChecklistView({ task, answers, documents, storageKey }) {
               className="btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50"
             >
               <Printer aria-hidden="true" className="h-4 w-4" />
-              Print / Save as PDF
+              {t('checklist.print')}
             </button>
             <button
               type="button"
@@ -406,12 +431,11 @@ function ChecklistView({ task, answers, documents, storageKey }) {
               className="btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50"
             >
               <RotateCcw aria-hidden="true" className="h-4 w-4" />
-              Start over
+              {t('checklist.startOver')}
             </button>
           </div>
           <p className="mt-3 text-sm text-slate-500">
-            The link contains only your answers, never personal documents.
-            Ticks stay on this device.
+            {t('checklist.privacyNote')}
           </p>
           {shareState.status && (
             <p
@@ -430,7 +454,7 @@ function ChecklistView({ task, answers, documents, storageKey }) {
                 htmlFor="share-link"
                 className="text-sm font-semibold text-slate-700"
               >
-                Share link
+                {t('checklist.shareLinkLabel')}
               </label>
               <input
                 id="share-link"
@@ -461,47 +485,40 @@ function ChecklistView({ task, answers, documents, storageKey }) {
 function Checklist() {
   const { id } = useParams()
   const [searchParams] = useSearchParams()
-  const queryString = searchParams.toString()
-
-  const task = useMemo(() => tasks.find((item) => item.id === id), [id])
+  const task = useMemo(() => getTaskData(id), [id])
+  const catalogTask = useMemo(() => getCatalogTask(id), [id])
   const answers = useMemo(
-    () => Object.fromEntries(new URLSearchParams(queryString).entries()),
-    [queryString],
-  )
-  const documents = useMemo(
-    () => (task ? buildChecklist(task, answers) : []),
-    [task, answers],
-  )
-  const storageKey = useMemo(
-    () => (task ? buildChecklistStorageKey(task, answers) : ''),
-    [task, answers],
+    () => Object.fromEntries(searchParams.entries()),
+    [searchParams],
   )
 
-  if (!task || !Array.isArray(task.questions) || task.questions.length === 0) {
-    return <UnknownTask />
+  if (!task || !isTaskComplete(task)) {
+    return catalogTask ? <ComingSoon task={catalogTask} /> : <UnknownTask />
+  }
+
+  if (searchParams.size === 0) {
+    return <NoAnswers task={task} />
   }
 
   const validation = validateAnswers(task, answers)
 
-  if (validation.missing.length > 0 && validation.invalid.length === 0) {
+  // Unrecognised answers get the "link we can't use" explanation; a link that
+  // is simply incomplete gets the friendlier "answer a few questions first".
+  if (validation.invalid.length > 0) {
+    return <InvalidAnswers task={task} questionIds={validation.invalid} />
+  }
+
+  if (validation.missing.length > 0) {
     return <NoAnswers task={task} />
   }
 
-  if (!validation.isValid) {
-    return (
-      <InvalidAnswers
-        task={task}
-        questionIds={[...validation.missing, ...validation.invalid]}
-      />
-    )
-  }
+  const documents = buildChecklist(task, answers)
+  const storageKey = buildChecklistStorageKey(task, answers)
 
   if (documents.length === 0) {
     return <NoMatches task={task} />
   }
 
-  // A new answer set gets a fresh component, so its ticks load directly from
-  // its own localStorage key without mixing with another answer set.
   return (
     <ChecklistView
       key={storageKey}

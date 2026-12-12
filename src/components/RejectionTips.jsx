@@ -1,7 +1,11 @@
 import { AlertTriangle, ExternalLink } from 'lucide-react'
+import { useLanguage } from '../i18n/useLanguage.js'
 
 function RejectionTips({ tips, sourceLabelByUrl, officialLink }) {
+  const { t, isHindi } = useLanguage()
+
   if (!Array.isArray(tips) || tips.length === 0) return null
+  const englishContentLang = isHindi ? 'en' : undefined
 
   return (
     <section className="mt-8" aria-labelledby="rejection-heading">
@@ -14,11 +18,9 @@ function RejectionTips({ tips, sourceLabelByUrl, officialLink }) {
             id="rejection-heading"
             className="font-display text-xl font-bold text-primary"
           >
-            Rejection Risk
+            {t('rejection.heading')}
           </h2>
-          <p className="text-sm text-slate-600">
-            The top reasons applications get sent back — and how to avoid them.
-          </p>
+          <p className="text-sm text-slate-600">{t('rejection.subtitle')}</p>
         </div>
       </div>
 
@@ -26,8 +28,8 @@ function RejectionTips({ tips, sourceLabelByUrl, officialLink }) {
         {tips.map((tip, index) => {
           const sourceHref = tip.source ?? officialLink
           const sourceLabel = tip.source
-            ? (sourceLabelByUrl?.get(tip.source) ?? 'Official source')
-            : 'Official website'
+            ? (sourceLabelByUrl?.get(tip.source) ?? t('common.officialSource'))
+            : t('common.officialWebsite')
 
           return (
             <li
@@ -42,10 +44,17 @@ function RejectionTips({ tips, sourceLabelByUrl, officialLink }) {
                   {index + 1}
                 </span>
                 <div className="min-w-0 flex-1">
-                  <h3 className="font-semibold text-slate-900">{tip.title}</h3>
+                  <h3
+                    lang={englishContentLang}
+                    className="font-semibold text-slate-900"
+                  >
+                    {tip.title}
+                  </h3>
                   <p className="mt-1 text-sm leading-relaxed text-slate-600">
-                    <span className="font-semibold text-slate-800">Fix: </span>
-                    {tip.fix}
+                    <span className="font-semibold text-slate-800">
+                      {t('rejection.fix')}
+                    </span>
+                    <span lang={englishContentLang}>{tip.fix}</span>
                   </p>
                   {sourceHref && (
                     <a
