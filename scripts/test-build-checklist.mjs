@@ -276,10 +276,54 @@ const panCases = [
   },
 ]
 
+const aadhaarCases = [
+  {
+    name: 'Address · Online · Adult',
+    answers: { updateType: 'address', mode: 'online', age: 'adult' },
+    expected: ['aadhaarCopy', 'poa', 'registeredMobile'],
+  },
+  {
+    name: 'Address · Centre · Adult',
+    answers: { updateType: 'address', mode: 'centre', age: 'adult' },
+    expected: ['aadhaarCopy', 'poa'],
+  },
+  {
+    name: 'Address · Centre · Minor',
+    answers: { updateType: 'address', mode: 'centre', age: 'minor' },
+    expected: ['aadhaarCopy', 'poa', 'guardianConsent'],
+  },
+  {
+    name: 'Name · Centre · Adult',
+    answers: { updateType: 'name', mode: 'centre', age: 'adult' },
+    expected: ['aadhaarCopy', 'poiName'],
+  },
+  {
+    name: 'Name · Centre · Minor',
+    answers: { updateType: 'name', mode: 'centre', age: 'minor' },
+    expected: ['aadhaarCopy', 'poiName', 'guardianConsent'],
+  },
+  {
+    name: 'Date of birth · Centre · Adult',
+    answers: { updateType: 'dateOfBirth', mode: 'centre', age: 'adult' },
+    expected: ['aadhaarCopy', 'dobProof'],
+  },
+  {
+    name: 'Mobile or email · Centre · Adult',
+    answers: { updateType: 'mobileOrEmail', mode: 'centre', age: 'adult' },
+    expected: ['aadhaarCopy'],
+  },
+  {
+    name: 'Biometric · Centre · Adult',
+    answers: { updateType: 'biometric', mode: 'centre', age: 'adult' },
+    expected: ['aadhaarCopy'],
+  },
+]
+
 const casesByTask = [
   { taskId: 'passport', cases: passportCases },
   { taskId: 'driving-licence', cases: drivingLicenceCases },
   { taskId: 'pan', cases: panCases },
+  { taskId: 'aadhaar-update', cases: aadhaarCases },
 ]
 
 let failures = 0

@@ -1036,5 +1036,351 @@
       "The published processing time is 'normally two weeks'. It is not a guaranteed date, and postal delivery can take longer.",
       "The Income Tax Department now lists Form 93/94/95/96, while some Protean pages still use Form 49A/49AA. Use whichever form the official portal opens for you and confirm the current version at the centre."
     ]
+  },
+  {
+    "id": "aadhaar-update",
+    "name": "Aadhaar Update",
+    "nameHi": "आधार अपडेट",
+    "icon": "Fingerprint",
+    "officialLink": "https://uidai.gov.in/en/updating-data-on-aadhaar",
+    "whereToApply": "Update your address online on myAadhaar (myaadhaar.uidai.gov.in) if your mobile number is registered with Aadhaar. For a name, date of birth, mobile, email or biometric update, visit an Aadhaar Seva Kendra or enrolment centre with the original documents. The centre scans and returns your originals. You can book an appointment and find a centre on the UIDAI website.",
+    "fee": {
+      "summary": "At an Aadhaar centre, a separate demographic update costs ₹75, a biometric update costs ₹125 and a document update costs ₹75. Document update on myAadhaar is free until 14.06.2027. A demographic update done at the same time as a biometric update is free.",
+      "rows": [
+        {
+          "category": "Demographic update at an Aadhaar centre (name, gender, DOB, address, mobile or email), done separately",
+          "amount": "₹75"
+        },
+        {
+          "category": "Biometric update at an Aadhaar centre (fingerprints, iris or photo)",
+          "amount": "₹125"
+        },
+        {
+          "category": "Document update at an Aadhaar centre",
+          "amount": "₹75"
+        },
+        {
+          "category": "Document update on myAadhaar",
+          "amount": "Free until 14.06.2027"
+        },
+        {
+          "category": "Demographic update done at the same time as a biometric update",
+          "amount": "Free (biometric fee applies)"
+        },
+        {
+          "category": "Email update through the Aadhaar App",
+          "amount": "Free until 31.12.2026"
+        },
+        {
+          "category": "Mandatory biometric update at age 5–7 or 15–17",
+          "amount": "Free"
+        }
+      ],
+      "note": "UIDAI's Aadhaar Seva Kendra page (updated 10 Dec 2026) lists these amounts. Older regulations and FAQ pages still show ₹50 for demographic or document updates and ₹100 for biometric updates, and the myAadhaar FAQ says online address update is ₹50. Confirm the fee on the portal or at the centre before paying.",
+      "source": "https://uidai.gov.in/en/aadhaar-seva-kendra"
+    },
+    "processingTime": {
+      "summary": "Aadhaar updates typically take 30 to 90 days. UIDAI says 90% of update requests are completed within 30 days.",
+      "note": "The exact time depends on the update and verification. Track the request with the URN or SRN from your acknowledgement. If it is pending beyond 90 days, call 1947 or file a grievance.",
+      "source": "https://uidai.gov.in/en/enrolment-and-update"
+    },
+    "help": {
+      "intro": "For update, document, appointment or status problems, use UIDAI's official channels. Papers Ready cannot update Aadhaar or check your request.",
+      "channels": [
+        {
+          "label": "UIDAI helpline",
+          "value": "1947",
+          "detail": "Toll-free help for Aadhaar enrolment, update and grievance questions.",
+          "url": "https://uidai.gov.in/en/help"
+        },
+        {
+          "label": "UIDAI email",
+          "value": "help@uidai.gov.in",
+          "detail": "Email support for Aadhaar update and grievance issues.",
+          "url": "https://uidai.gov.in/en/help"
+        },
+        {
+          "label": "Check update status",
+          "detail": "Track an online or centre request with the URN or SRN.",
+          "url": "https://myaadhaar.uidai.gov.in/checkUpdateStatus"
+        },
+        {
+          "label": "Book an appointment or find a centre",
+          "detail": "Find an Aadhaar Seva Kendra or enrolment centre and book a slot.",
+          "url": "https://uidai.gov.in/en/aadhaar-seva-kendra"
+        },
+        {
+          "label": "myAadhaar grievance portal",
+          "detail": "File a complaint with your EID, URN or SRN if an update is delayed.",
+          "url": "https://myaadhaar.uidai.gov.in/grievance-feedback/en"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to UIDAI. Never share OTPs or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-12",
+    "questions": [
+      {
+        "id": "updateType",
+        "label": "What do you want to update in Aadhaar?",
+        "labelHi": "आप आधार में क्या अपडेट करना चाहते हैं?",
+        "options": [
+          {
+            "value": "address",
+            "label": "Address",
+            "labelHi": "पता"
+          },
+          {
+            "value": "name",
+            "label": "Name",
+            "labelHi": "नाम"
+          },
+          {
+            "value": "dateOfBirth",
+            "label": "Date of birth",
+            "labelHi": "जन्मतिथि"
+          },
+          {
+            "value": "mobileOrEmail",
+            "label": "Mobile number or email",
+            "labelHi": "मोबाइल नंबर या ईमेल"
+          },
+          {
+            "value": "biometric",
+            "label": "Biometric details (photo, fingerprints, iris)",
+            "labelHi": "बायोमेट्रिक जानकारी (फोटो, फिंगरप्रिंट, आईरिस)"
+          }
+        ]
+      },
+      {
+        "id": "mode",
+        "label": "How do you want to make the update?",
+        "labelHi": "आप अपडेट कैसे करना चाहते हैं?",
+        "options": [
+          {
+            "value": "online",
+            "label": "Online on myAadhaar",
+            "labelHi": "myAadhaar पर ऑनलाइन"
+          },
+          {
+            "value": "centre",
+            "label": "At an Aadhaar Seva Kendra or enrolment centre",
+            "labelHi": "आधार सेवा केंद्र या नामांकन केंद्र पर"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "label": "Is the applicant 18 or older?",
+        "labelHi": "क्या आवेदक 18 वर्ष या अधिक है?",
+        "options": [
+          {
+            "value": "adult",
+            "label": "18 or older",
+            "labelHi": "18 या अधिक"
+          },
+          {
+            "value": "minor",
+            "label": "Under 18",
+            "labelHi": "18 से कम"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaarCopy",
+        "name": "Aadhaar number or e-Aadhaar",
+        "nameHi": "आधार नंबर या ई-आधार",
+        "why": "Every update request is linked to the Aadhaar number. Carry the Aadhaar or a downloaded e-Aadhaar.",
+        "alternatives": [
+          "Aadhaar card",
+          "e-Aadhaar downloaded from myAadhaar",
+          "mAadhaar app",
+          "Aadhaar letter"
+        ],
+        "ifMissing": "Download e-Aadhaar from myAadhaar or open mAadhaar. The Aadhaar number is needed to place an update request.",
+        "showIf": {},
+        "source": "https://uidai.gov.in/en/updating-data-on-aadhaar"
+      },
+      {
+        "id": "poa",
+        "name": "Proof of address (POA)",
+        "nameHi": "पते का प्रमाण (POA)",
+        "why": "An address update needs a valid POA in the applicant's name, with an address that matches the request.",
+        "alternatives": [
+          "Indian passport",
+          "Bank passbook with name and photograph, signed and stamped by the bank",
+          "Bank, post office or credit card statement, not more than 3 months old",
+          "Ration card",
+          "Voter ID or e-Voter ID",
+          "Driving licence",
+          "Electricity, water, gas, landline or broadband bill, not more than 3 months old",
+          "Registered rent, lease or leave-and-licence agreement",
+          "Property tax receipt, not more than 1 year old",
+          "Certificate in the UIDAI standard format issued by an MP, MLA, Municipal Councillor, Tehsildar or Gazetted Officer",
+          "Self-declaration from the Head of Family, with the Head of Family's consent"
+        ],
+        "ifMissing": "Use another POA from UIDAI's list. If no document is in your name, use the Head of Family based address update with the family member's Aadhaar and consent, or get a certificate in the UIDAI standard format.",
+        "showIf": { "updateType": "address" },
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "id": "poiName",
+        "name": "Proof of identity for the name update",
+        "nameHi": "नाम अपडेट के लिए पहचान का प्रमाण",
+        "why": "A name update needs a POI with the applicant's name and photograph. A full or first-name change also needs a Gazette notification.",
+        "alternatives": [
+          "Gazette notification of the name change, plus an old POI with photograph (full or first-name change)",
+          "Marriage certificate with photograph, plus an old POI with photograph",
+          "Divorce decree, plus an old POI with photograph",
+          "Adoption certificate, plus an old POI with photograph",
+          "Indian passport",
+          "PAN or e-PAN",
+          "Voter ID or e-Voter ID",
+          "Driving licence",
+          "Ration card with photograph",
+          "Government or PSU photo identity card"
+        ],
+        "ifMissing": "Use a valid POI with a photograph and the new name. For a full or first-name change, get the Gazette notification and carry an old POI with your photograph.",
+        "showIf": { "updateType": "name" },
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "id": "dobProof",
+        "name": "Proof of date of birth (DOB)",
+        "nameHi": "जन्मतिथि का प्रमाण",
+        "why": "A date of birth update needs a DOB document in the applicant's name with the correct date.",
+        "alternatives": [
+          "Birth certificate",
+          "Indian passport",
+          "PAN or e-PAN",
+          "Marksheet or certificate issued by a recognised board or university",
+          "School leaving certificate, transfer certificate or school records with name and date of birth",
+          "Central or State pension payment order",
+          "CGHS, ECHS or Medi-Claim card with photo and date of birth",
+          "Certificate in the UIDAI standard format issued by a Gazetted Officer, EPFO officer or recognised educational institution"
+        ],
+        "ifMissing": "Use another DOB document from UIDAI's list that shows the applicant's name and correct date of birth. A date of birth can be updated only once; further changes need exception handling.",
+        "showIf": { "updateType": "dateOfBirth" },
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "id": "registeredMobile",
+        "name": "Mobile number registered with Aadhaar",
+        "nameHi": "आधार से जुड़ा मोबाइल नंबर",
+        "why": "An online address update needs an OTP on the mobile number registered with Aadhaar.",
+        "alternatives": [
+          "The mobile number registered with Aadhaar",
+          "If no mobile is registered, visit a centre to update it first"
+        ],
+        "ifMissing": "If your mobile number is not registered with Aadhaar, visit an Aadhaar Seva Kendra to update the mobile number first. Without the registered mobile, the online address update cannot be completed.",
+        "showIf": { "updateType": "address", "mode": "online" },
+        "source": "https://uidai.gov.in/en/updating-data-on-aadhaar"
+      },
+      {
+        "id": "guardianConsent",
+        "name": "Parent or guardian consent and relationship proof",
+        "nameHi": "माता-पिता या अभिभावक की सहमति और संबंध का प्रमाण",
+        "why": "For an applicant below 18, a parent or guardian must give consent and authenticate the update at the centre.",
+        "alternatives": [
+          "Parent's or guardian's Aadhaar and biometric authentication at the centre",
+          "Birth certificate showing the parent's name",
+          "Document proving legal guardianship issued by a court or government authority"
+        ],
+        "ifMissing": "A child below 18 needs a parent or guardian to give consent and authenticate at the centre. Carry the relationship proof and the parent's or guardian's Aadhaar.",
+        "showIf": { "age": "minor" },
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Choosing the online route for a name, date of birth, mobile or biometric update.",
+        "fix": "myAadhaar online only supports address and document updates. For a name, date of birth, mobile, email or biometric update, book a visit to an Aadhaar Seva Kendra or enrolment centre.",
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "title": "The address proof is not in the applicant's name, or the address does not match the request.",
+        "fix": "Use a valid POA in the applicant's name with the same address. If no document is in your name, use the Head of Family based address update with the family member's consent, or get a certificate in the UIDAI standard format.",
+        "source": "https://uidai.gov.in/en/aadhaar-online-services"
+      },
+      {
+        "title": "Uploading a blurred, black-and-white or photocopied document.",
+        "fix": "Upload a clear colour scan of the original. For a multi-page document, scan all relevant pages into one PDF before uploading.",
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "title": "Trying a name or date of birth update beyond the lifetime limit.",
+        "fix": "A name can be updated twice and a date of birth once. Further changes need exception handling through UIDAI's regional office; call 1947 or email help@uidai.gov.in for the process.",
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "title": "A minor's update without a parent or guardian.",
+        "fix": "For an applicant below 18, a parent or guardian must give consent and authenticate at the centre. Carry the relationship proof and the parent's or guardian's Aadhaar.",
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UIDAI — Updating data on Aadhaar",
+        "url": "https://uidai.gov.in/en/updating-data-on-aadhaar",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Enrolment and update FAQ",
+        "url": "https://uidai.gov.in/en/enrolment-and-update",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Aadhaar Seva Kendra charges",
+        "url": "https://uidai.gov.in/en/aadhaar-seva-kendra",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Aadhaar Enrolment and Update fee poster",
+        "url": "https://uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — List of acceptable documents for Aadhaar update",
+        "url": "https://backend.uidai.gov.in/get/files/media/document/2026-06/List_of_Supporting_Document_for_Aadhaar_Enrolment_and_Update.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — myAadhaar online update FAQ",
+        "url": "https://uidai.gov.in/en/aadhaar-online-services",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Your Aadhaar: update timeline",
+        "url": "https://uidai.gov.in/en/your-aadhaar",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Contact and support",
+        "url": "https://uidai.gov.in/en/help",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "myAadhaar — Check update status",
+        "url": "https://myaadhaar.uidai.gov.in/checkUpdateStatus",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "myAadhaar — Grievance feedback",
+        "url": "https://myaadhaar.uidai.gov.in/grievance-feedback/en",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Extension of free document update on myAadhaar until 14.06.2027",
+        "url": "https://backend.uidai.gov.in/get/files/media/document/2026-06/OM_dt_13_05_2026-Extn_of_relaxation_in_fee_myAadhaar_upto_14_6_27_1.pdf",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "UIDAI's current Aadhaar Seva Kendra page lists ₹75 for a demographic update, ₹125 for a biometric update and ₹75 for a document update at a centre. Older regulations and FAQ pages still show ₹50/₹100/₹50, and the myAadhaar FAQ says online address update is ₹50. Confirm the fee on the portal or at the centre.",
+      "Some older UIDAI handbook pages mention name and date of birth updates online, while the current FAQ says myAadhaar only supports address and document updates. Follow the current myAadhaar portal and visit a centre for the other changes.",
+      "The 2026 fee poster says biometric updates for ages 7–15 are free until 30.9.2027, while an older copy says 30.9.2026. Confirm the current concession at the centre.",
+      "The published timeline is 30 to 90 days, with 90% of requests completed within 30 days. It is not a guaranteed date, and a rejected request may need a fresh application."
+    ]
   }
 ]
