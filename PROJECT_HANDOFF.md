@@ -3,8 +3,8 @@
 **Last updated:** 12 Dec 2026<br>
 **Repository:** https://github.com/tejassankhe2007/papers-ready<br>
 **Branch:** `main`<br>
-**Latest feature commit:** `9aebba9` — `feat: add voter id document checklist`<br>
-**Remote status:** `main` is clean and pushed. Step 7A is complete; the newest feature commit adds the Voter ID checklist. This handoff update is a separate docs commit.<br>
+**Latest feature commit:** `5334aae` — `feat: add share links and printable checklist`<br>
+**Remote status:** `main` is clean and pushed. Step 8 is complete; the newest feature commit adds share links, invalid-answer handling and the one-page print view. This handoff update is a separate docs commit.<br>
 **Handoff commit:** run `git log -1 -- PROJECT_HANDOFF.md` to see the exact commit.
 
 This file is the handoff for a new OpenCode chat. Read it together with:
@@ -309,12 +309,12 @@ Guard rails: unknown task, missing answers, missing conditional documents, empty
 - “Question 2 of 4” progress and progress bar.
 - Back button that keeps earlier answers in React state.
 - Focus moves to the new question heading.
-- After the last answer, navigates to:
-  `/task/:id/checklist?<answers>`
+- After the last answer, `buildChecklistPath` navigates to
+  `/task/:id/checklist?<answers>` in question order.
 - Unknown task shows a friendly message.
-- Works for all tested Passport answer paths.
+- Works for all tested answer paths across the five services.
 
-Limitation: browser Back from the checklist or a refresh of the question page loses the earlier answers. This is still open.
+Limitation: browser Back from the checklist or a refresh of the question page loses the earlier answers. This is still open; it is separate from the share link.
 
 ### 4.6 Checklist page
 
@@ -324,6 +324,7 @@ Limitation: browser Back from the checklist or a refresh of the question page lo
 - Shows friendly states for:
   - Unknown task.
   - Missing answers (“Answer a few questions first”).
+  - Missing or unrecognised answers (“This link has answers we can’t use”).
   - No matching documents.
 - Readiness card:
   - “X% ready”.
@@ -380,7 +381,35 @@ Limitation: browser Back from the checklist or a refresh of the question page lo
 - Fallback for tasks without a `help` object: an official website link.
 - Help channel URLs are validated against `task.sources` by `npm run test:data`.
 
-### 4.9 Storage
+### 4.9 Share link and print (new in `5334aae`)
+
+`src/utils/shareLink.js`, `src/pages/Checklist.jsx`, `src/components/PrintChecklist.jsx`
+
+**Share link**
+
+- `buildChecklistPath(task, answers)` encodes only the task id and real answer values.
+- Answers are emitted in question order. Unknown query parameters are dropped.
+- `buildShareUrl(task, answers, origin)` creates the absolute URL used by the Share button.
+- `validateAnswers(task, answers)` returns `missing` and `invalid` question ids.
+- Missing answer links show “Answer a few questions first”. Invalid option links show a friendly error listing the affected questions, plus a button back to the questions.
+- No names, document numbers or ticks are included. The URL contains only option values.
+- Share button calls `navigator.share` where available. If sharing is unavailable, rejected or blocked, it copies the link. If copying also fails, a visible read-only link is shown.
+- Browser ticks are not transferred with the link; the new device rebuilds the checklist from the same answers.
+
+**Print / Save as PDF**
+
+- Print button calls the browser print dialog.
+- Screen content, navigation, help, buttons and the full source accordions are hidden in print.
+- Print-only view contains:
+  - Task name and selected answer labels.
+  - Readiness percentage and tick count.
+  - Every applicable document with its “why” line and a print checkbox.
+  - Where to apply, fee and processing time.
+  - Disclaimer, last-verified date and official source URL.
+- `@page { size: A4; margin: 12mm; }` and compact type keep the longest checklist on one page.
+- Verified longest path: Passport renewal, minor, Tatkaal, government employee = 9 documents. Generated PDF was 1 page and contained no navigation or buttons.
+
+### 4.10 Storage
 
 `src/utils/checklistStorage.js`
 
@@ -406,13 +435,14 @@ Important behaviour:
 - Read/write/clear failures are caught and reported as `false`.
 - `getBrowserStorage` catches blocked `localStorage`.
 
-### 4.10 Automated tests
+### 4.11 Automated tests
 
 | Command | What it checks | Current result |
 |---|---|---|
 | `npm run test:logic` | Checklist filtering + readiness | 51 checks pass |
 | `npm run test:storage` | Key stability, read/write/clear, broken storage | 13 checks pass |
 | `npm run test:data` | Sources, alternatives, tips, help channels, trust fields | 5 tasks pass |
+| `npm run test:share` | Share URL building, answer validation, privacy filtering | 13 checks pass |
 | `npm run build` | Production build | Passes |
 | `npm run lint` | oxlint | 0 warnings |
 | `npm run test:smoke` | 5 routes served by preview | Passes |
@@ -434,7 +464,7 @@ PASS  Voter ID
       questions: 3 · documents: 10 · tips: 6 · help: 6 · sources: 15 · unverified: 5
 ```
 
-### 4.11 Browser checks actually run
+### 4.12 Browser checks actually run
 
 Chromium checks were run through the OpenCode browser at `http://127.0.0.1:5173`:
 
@@ -458,12 +488,22 @@ Chromium checks were run through the OpenCode browser at `http://127.0.0.1:5173`
 - Voter ID: new/correction/replacement; online/office; 17-turning-18 path; fee table, sources, help and unverified notes.
 - Voter ID tick persisted at 20% after reload.
 - Voter ID at a 360px embedded viewport: no horizontal overflow, heading fits, document labels and Start over were 44px+ tall.
+- Share link: native `navigator.share` branch captured the correct title, text and URL.
+- Share fallback: with `navigator.share` unavailable, the clipboard branch copied the correct URL and showed a confirmation.
+- Manual fallback: with share and clipboard blocked, the read-only link field appeared and was 44px+ tall.
+- Junk query parameters (`name`, `phone`) were dropped from the generated share URL.
+- A valid link opened in a fresh Chrome profile with no saved storage and rebuilt the same Voter ID checklist (5 documents, 0 ticks).
+- Invalid option (`age=robot`) showed “This link has answers we can’t use” with the affected question.
+- Missing answers and unknown task showed their friendly states.
+- Print button called `window.print` once.
+- Longest checklist (`Passport` renewal, minor, Tatkaal, government) generated a one-page A4 PDF with 9 documents, office info, disclaimer, source and last-verified date, and no navigation/buttons.
+- 360px embedded viewport: Share / Print / Start over were 48–50px tall, full width and had no horizontal overflow.
 - Responsive 360 / 768 / 1280px with no horizontal overflow.
 - 0 console errors in the checks run.
 
 No physical phone test has been run. Responsive checks used Chromium viewports/iframes.
 
-### 4.12 Git and GitHub
+### 4.13 Git and GitHub
 
 Completed commits:
 
@@ -481,6 +521,8 @@ e6e15d1 feat: add official help channels and common questions
 a46306e feat: add PAN card document checklist
 5892e0b feat: add Aadhaar update document checklist
 9aebba9 feat: add voter id document checklist
+027d638 docs: update handoff and readme for step 7A
+5334aae feat: add share links and printable checklist
 ```
 
 The repository is public and was verified. All commits are directly on `main`; no branches or pull requests were used.
@@ -497,9 +539,10 @@ The repository is public and was verified. All commits are directly on `main`; n
 - Step 5 — Checklist and readiness.
 - Step 6 — Trust and help sections for all 5 available services.
 - Step 7A — Driving Licence, PAN Card, Aadhaar Update and Voter ID.
+- Step 8 — share links, copy fallback, invalid-link handling and one-page print/PDF.
 - 404 page.
 - SPA rewrite configuration.
-- Logic, storage and data tests.
+- Logic, storage, data and share tests.
 - GitHub repository and pushes.
 
 ### Partially complete
@@ -514,7 +557,6 @@ The repository is public and was verified. All commits are directly on `main`; n
 ### Not started
 
 - Step 7B — Bank Account, Ration Card, Income Certificate, Caste Certificate and Scholarship.
-- Step 8 — share link and print/PDF.
 - Step 9 — Hindi toggle.
 - Step 10 — remaining pages and quality.
 - Step 11 — optional bonus.
@@ -552,6 +594,7 @@ papers-ready/
 │   ├── smoke-test.mjs
 │   ├── test-build-checklist.mjs
 │   ├── test-checklist-storage.mjs
+│   ├── test-share-link.mjs
 │   └── test-task-sources.mjs
 │
 └── src/
@@ -566,6 +609,7 @@ papers-ready/
     │   ├── Layout.jsx
     │   ├── Navbar.jsx
     │   ├── OfficeInfo.jsx
+    │   ├── PrintChecklist.jsx
     │   ├── RejectionTips.jsx
     │   ├── TaskCard.jsx
     │   └── TrustPanel.jsx
@@ -583,14 +627,15 @@ papers-ready/
     │
     └── utils/
         ├── buildChecklist.js
-        └── checklistStorage.js
+        ├── checklistStorage.js
+        └── shareLink.js
 ```
 
 Notable blueprint folder differences:
 
 - `QuestionStep.jsx` and `ProgressBar.jsx` are not separate files; the question UI and progress bars are inline in `Questions.jsx` and `Checklist.jsx`.
-- `HelpPanel.jsx` and `TrustPanel.jsx` were added by this implementation; the blueprint did not name them.
-- `shareLink.js` does not exist yet.
+- `HelpPanel.jsx`, `TrustPanel.jsx` and `PrintChecklist.jsx` were added by this implementation; the blueprint did not name them.
+- `shareLink.js` now exists and is tested by `npm run test:share`.
 
 ---
 
@@ -830,67 +875,58 @@ All task data is static JSON. All user progress is local to the browser.
 3. **Browser Back from the checklist loses question answers.**
    - `Questions.jsx` stores answers only in React state.
    - Going back or refreshing starts from Question 1 with no previous answers.
-   - Step 8 should restore answers from the URL or another safe mechanism.
+   - Fix before submission; share links already preserve the answer set.
 
-4. **Share and Print are missing.**
-   - No `shareLink.js`.
-   - No share button or copy-link fallback.
-   - No print CSS or one-page PDF layout.
-
-5. **Hindi toggle is missing.**
+4. **Hindi toggle is missing.**
    - Hindi data fields exist for all 5 tasks but are unused.
    - No EN | हिंदी control, no static UI translation, no `lang` update, no language persistence.
 
 ### Medium
 
-6. **Invalid option values are not validated.**
-   - A URL such as `applicationType=foo` does not show a friendly error.
-   - It can produce a misleading or incomplete checklist.
-
-7. **Direct links to coming-soon tasks show “We couldn’t find that service.”**
+5. **Direct links to coming-soon tasks show “We couldn’t find that service.”**
    - `/task/bank-account` should ideally say “Coming soon” rather than “not found.”
 
-8. **Availability is derived only from `questions.length`.**
+6. **Availability is derived only from `questions.length`.**
    - `taskCatalog.js` marks a task available if it has questions.
    - A task with questions but no documents would appear clickable. `test:data` helps catch this once data exists, but the runtime check should also verify documents.
 
-9. **About page is a placeholder.**
+7. **About page is a placeholder.**
    - It currently says the full mission, sources and disclaimer come in Step 10.
 
-10. **Privacy note is missing.**
+8. **Privacy note is missing.**
     - The exact required privacy text is not displayed anywhere yet.
 
-11. **Open Graph tags and preview image are missing.**
+9. **Open Graph tags and preview image are missing.**
     - WhatsApp/social previews will not be rich.
 
-12. **No physical phone test.**
+10. **No physical phone test.**
     - Chromium viewport/iframe checks were run, not a real phone.
 
-13. **Fee and processing-time caveats must remain visible.**
+11. **Fee and processing-time caveats must remain visible.**
     - Passport, PAN, Aadhaar and Voter ID all carry source conflicts or timeline caveats.
     - Do not remove the unverified notes.
 
 ### Low
 
-14. **`public/favicon.svg` is still the default Vite artwork.**
+12. **`public/favicon.svg` is still the default Vite artwork.**
     - Purple lightning icon, not a Papers Ready brand mark.
 
-15. **`QuestionStep.jsx` and `ProgressBar.jsx` are not separate files.**
+13. **`QuestionStep.jsx` and `ProgressBar.jsx` are not separate files.**
     - The blueprint folder layout is only partially followed.
     - Functionality is fine; this is a structure mismatch.
 
-16. **Option buttons use `aria-pressed`, not a radio group.**
+14. **Option buttons use `aria-pressed`, not a radio group.**
     - Accessible in practice, but not the strongest semantic pattern.
 
-17. **No automated browser/UI test suite.**
-    - Logic, storage, data and smoke tests exist.
-    - UI checks were manual browser checks.
+15. **No automated browser/UI test suite.**
+    - Logic, storage, data, share and smoke tests exist.
+    - UI and print checks were manual browser/headless-Chrome checks.
 
-18. **All work is committed directly to `main`.**
+16. **All work is committed directly to `main`.**
     - No branches or pull requests.
     - The Step 1 instruction asked for branches/PRs and 3 collaborators; collaborator setup was not verified.
 
-19. **README has no screenshot and no live link.**
+17. **README has no screenshot and no live link.**
     - Step 12 requirement.
 
 ---
@@ -908,7 +944,7 @@ All task data is static JSON. All user progress is local to the browser.
 | 5. Checklist and readiness | **Complete** | Ticks, localStorage, readiness, badge, Start over, storage handling. |
 | 6. Trust and help | **Complete for 5 services** | Alternatives, ifMissing, rejection risk, office info, last verified, sources, disclaimer, help channels, common questions. |
 | 7. More tasks | **Partial** | Step 7A done (5 of 10 services). Step 7B pending. |
-| 8. Share and print | **Not started** | No share link, no copy fallback, no print CSS. |
+| 8. Share and print | **Complete** | Share/copy/manual-link fallback, invalid-answer states, one-page A4 print view. |
 | 9. Hindi toggle | **Not started** | Hindi data fields only. |
 | 10. Remaining pages/quality | **Partial** | 404/title/description/focus done. About, privacy, OG, favicon and final QA missing. |
 | 11. Bonus | **Not started** | Optional. |
@@ -916,7 +952,7 @@ All task data is static JSON. All user progress is local to the browser.
 
 ### Overall progress
 
-Roughly **60–65% of the full blueprint**. Five service journeys are complete and polished; deployment and submission assets are the main gaps.
+Roughly **65–70% of the full blueprint**. Five service journeys plus share/print are complete; deployment, Hindi and submission assets are the main gaps.
 
 ### Submission readiness
 
@@ -945,6 +981,7 @@ Roughly **60–65% of the full blueprint**. Five service journeys are complete a
 npm run test:logic   51 checks pass
 npm run test:storage 13 checks pass
 npm run test:data    5 tasks pass
+npm run test:share   13 checks pass
 npm run build        passes
 npm run lint         0 warnings
 npm run test:smoke   5 routes pass
@@ -968,7 +1005,8 @@ These are completed. Only touch them for the specific fixes listed in section 12
 - Document cards, alternatives, ifMissing.
 - Rejection Risk, Office info, Last verified, Sources, Unverified notes, Disclaimer.
 - Help channels and Common questions.
-- Existing tests: `test:logic`, `test:storage`, `test:data`, `test:smoke`.
+- Share link, copy/manual fallback, invalid-link states and the print/PDF view.
+- Existing tests: `test:logic`, `test:storage`, `test:data`, `test:share`, `test:smoke`.
 - 404 page.
 
 Do not replace verified data with guessed values. Do not remove the unverified notes.
@@ -979,37 +1017,17 @@ Do not replace verified data with guessed values. Do not remove the unverified n
 
 ### P0 — Submission blockers
 
-#### 1. Deploy the current app immediately
+Deployment is deliberately **last**, per the user’s 12 Dec 2026 decision. Finish Hindi, quality and optional breadth first, then deploy once and run the final live checks.
 
-- Connect the GitHub repo to Vercel or Netlify.
-- Build command: `npm run build`.
-- Output directory: `dist`.
-- Verify `/`, `/task/passport`, `/task/driving-licence`, `/task/pan`, `/task/aadhaar-update`, `/task/voter-id`, deep-link refresh, 404, phone and laptop.
-- Add the live URL to `README.md` and this handoff.
-- Redeploy after every remaining step.
-- **Done when:** a live URL works on a phone and desktop with no console errors.
+#### 1. Step 8 — completed (`5334aae`)
 
-#### 2. Step 7A — completed
+- `shareLink.js` encodes only task id + real answers; junk parameters are dropped.
+- Missing and invalid answers show friendly states.
+- Share uses `navigator.share`, then clipboard, then a visible link.
+- Print / Save as PDF produces a compact one-page A4 view.
+- Longest path (9 documents) was verified as one PDF page.
 
-- Driving Licence — `16e4bd2`.
-- PAN Card — `a46306e`.
-- Aadhaar Update — `5892e0b`.
-- Voter ID — `9aebba9`.
-- 5 cards are now clickable. All 5 tasks pass trust checks, the 39 task answer paths pass, and the source conflicts are explicit.
-- No data was guessed. Open questions remain in the `unverified` arrays.
-
-#### 3. Step 8 — share link and print/PDF
-
-- Create `src/utils/shareLink.js` to encode task id + answers into a URL.
-- Opening the link on another device must rebuild the same checklist.
-- No personal data in the URL.
-- Handle missing/invalid parameters with a friendly message.
-- Share button uses `navigator.share`, with copy-link fallback.
-- Print CSS: clean one A4 page with checklist, disclaimer, source and date; hide nav/buttons.
-- Use the same URL decoder to restore answers when the user presses browser Back or refreshes the question flow.
-- **Done when:** a private-window link rebuilds the same checklist and the longest checklist fits one A4 page.
-
-#### 4. Step 9 — Hindi toggle
+#### 2. Step 9 — Hindi toggle (next)
 
 - Add EN | हिंदी.
 - Translate key headings, task names, questions, options, buttons, progress and badges.
@@ -1020,7 +1038,7 @@ Do not replace verified data with guessed values. Do not remove the unverified n
 - Produce a Hindi proofreading list.
 - **Done when:** switching works on every page without layout breakage.
 
-#### 5. Step 10 — final pages and quality
+#### 3. Step 10 — final pages and quality
 
 - About page: mission, data sources, “last verified” policy, disclaimer.
 - Privacy note with the exact required text.
@@ -1028,13 +1046,23 @@ Do not replace verified data with guessed values. Do not remove the unverified n
 - Branded favicon.
 - Alt text, visible focus, contrast, keyboard navigation.
 - Friendly error and empty states.
-- Validate invalid task/answer parameters.
 - Show “Coming soon” for direct links to tasks without data.
 - Make availability require both questions and documents.
-- Final phone + laptop test on the live site.
-- **Done when:** the live site passes the final accessibility/SEO/error-state check.
+- Restore answers on browser Back/refresh in the question flow.
+- Final pre-deployment accessibility/SEO/error-state check.
+- **Done when:** local checks pass and the remaining UX issues are resolved or explicitly documented.
 
-#### 6. Step 12 — submission
+#### 4. Deploy — last technical step
+
+- Connect the GitHub repo to Vercel or Netlify.
+- Build command: `npm run build`.
+- Output directory: `dist`.
+- Verify `/`, `/task/passport`, `/task/driving-licence`, `/task/pan`, `/task/aadhaar-update`, `/task/voter-id`, deep-link refresh, 404, phone and laptop.
+- Add the live URL to `README.md` and this handoff.
+- Run a real phone test on the live URL.
+- **Done when:** a live URL works on a phone and desktop with no console errors.
+
+#### 5. Step 12 — submission
 
 - README screenshot and final live link.
 - 10-slide PPT on the official template.
@@ -1046,7 +1074,7 @@ Do not replace verified data with guessed values. Do not remove the unverified n
 
 ### P1 — Breadth if time remains
 
-#### 7. Step 7B — add the remaining 5 tasks
+#### 6. Step 7B — add the remaining 5 tasks (optional breadth)
 
 - Bank Account.
 - Ration Card.
@@ -1054,11 +1082,11 @@ Do not replace verified data with guessed values. Do not remove the unverified n
 - Caste Certificate.
 - Scholarship.
 
-Only after the core demo, share/print, Hindi and final pages are stable. Verify all state/bank/scheme variations officially. Never guess.
+Only after Hindi and final pages are stable, and only if there is time before deployment. Verify all state/bank/scheme variations officially. Never guess.
 
 ### P2 — Optional
 
-#### 8. Step 11 — bonus feature
+#### 7. Step 11 — bonus feature
 
 Ask the user which one to build, one at a time:
 
@@ -1071,13 +1099,13 @@ Skip this if the submission is not already safe.
 
 ### Cross-cutting fixes to fold into the steps above
 
-- Restore answers on browser Back/refresh — Step 8.
-- Validate invalid task/answer parameters — Step 8.
+- Restore answers on browser Back/refresh — Step 10.
 - Change direct coming-soon URLs to “Coming soon” — Step 10.
 - Require both questions and documents before marking a task available — Step 7/test.
 - Replace the Vite favicon and add OG tags — Step 10.
 - Add README screenshot/live link — Step 12.
-- Run a real phone test after deployment — Step 10.
+- Deploy once, after Hindi and quality, per the user’s decision.
+- Run a real phone test after deployment — Step 12.
 - Update this handoff after every completed step.
 
 ---
@@ -1112,6 +1140,7 @@ The repo is https://github.com/tejassankhe2007/papers-ready.
 npm run test:data
 npm run test:logic
 npm run test:storage
+npm run test:share
 npm run build
 npm run lint
 npm run test:smoke
@@ -1132,7 +1161,7 @@ npm run test:smoke
 
 ### Recommended next action
 
-**Deploy the current app now.** Step 7A is complete, so deployment is the hard submission blocker. After the live URL and phone test work, move to Step 8 (share link and print/PDF).
+**Start Step 9 (Hindi toggle).** Step 8 is complete. Deployment is deliberately deferred to the end, after Hindi, quality and optional breadth, per the user’s 12 Dec 2026 decision. Do not lose the live-deployment requirement: it must still happen before Step 12 submission.
 
 ---
 
@@ -1142,7 +1171,7 @@ The full remaining scope is large for the time left. If time gets tight, cut in 
 
 1. Cut Step 11 bonus.
 2. Cut Step 7B; keep 5 verified tasks.
-3. Keep: live deployment, Step 8 share/print, Step 10 About/privacy/OG/QA, Step 12 video/PPT/submission.
+3. Keep: Step 9 Hindi, Step 10 About/privacy/OG/QA, live deployment, Step 12 video/PPT/submission.
 4. Never ship guessed fees, documents, processing times or rules.
 
-Current bottom line: **five services — Passport, Driving Licence, PAN, Aadhaar and Voter ID — are complete for browse → questions → checklist → ticks → trust/help. Deployment, five more services (P1), share/print, Hindi, final pages and submission assets remain.**
+Current bottom line: **five services — Passport, Driving Licence, PAN, Aadhaar and Voter ID — are complete for browse → questions → checklist → ticks → trust/help, with share links and a one-page print view. Hindi, final pages, deployment, optional breadth and submission assets remain.**
