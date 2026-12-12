@@ -198,9 +198,88 @@ const drivingLicenceCases = [
   },
 ]
 
+const panCases = [
+  {
+    name: 'New · Adult · In India',
+    answers: { applicationType: 'new', age: 'adult', residence: 'india' },
+    expected: ['poi', 'poa', 'podb', 'photographs', 'signature'],
+  },
+  {
+    name: 'New · Minor · In India',
+    answers: { applicationType: 'new', age: 'minor', residence: 'india' },
+    expected: [
+      'poi',
+      'poa',
+      'podb',
+      'photographs',
+      'signature',
+      'guardianDocs',
+    ],
+  },
+  {
+    name: 'New · Adult · Abroad',
+    answers: { applicationType: 'new', age: 'adult', residence: 'abroad' },
+    expected: [
+      'poi',
+      'podb',
+      'photographs',
+      'signature',
+      'nriAddressProof',
+    ],
+  },
+  {
+    name: 'New · Minor · Abroad',
+    answers: { applicationType: 'new', age: 'minor', residence: 'abroad' },
+    expected: [
+      'poi',
+      'podb',
+      'photographs',
+      'signature',
+      'guardianDocs',
+      'nriAddressProof',
+    ],
+  },
+  {
+    name: 'Correction · Adult · In India',
+    answers: {
+      applicationType: 'correction',
+      age: 'adult',
+      residence: 'india',
+    },
+    expected: [
+      'poi',
+      'poa',
+      'podb',
+      'photographs',
+      'signature',
+      'existingPan',
+      'correctionProof',
+    ],
+  },
+  {
+    name: 'Correction · Minor · Abroad',
+    answers: {
+      applicationType: 'correction',
+      age: 'minor',
+      residence: 'abroad',
+    },
+    expected: [
+      'poi',
+      'podb',
+      'photographs',
+      'signature',
+      'existingPan',
+      'correctionProof',
+      'guardianDocs',
+      'nriAddressProof',
+    ],
+  },
+]
+
 const casesByTask = [
   { taskId: 'passport', cases: passportCases },
   { taskId: 'driving-licence', cases: drivingLicenceCases },
+  { taskId: 'pan', cases: panCases },
 ]
 
 let failures = 0

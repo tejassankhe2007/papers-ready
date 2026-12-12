@@ -660,5 +660,381 @@
       "Form 1A is shown for transport vehicles and applicants aged 40 or older. Some RTO pages describe the age rule differently; confirm with your RTO.",
       "Parivahan says an applicant under 18 may get a learner's licence for a motorcycle without gear with a guardian's consent. Vehicle-class rules for 16–17 year-olds can vary by state; confirm on Sarathi."
     ]
+  },
+  {
+    "id": "pan",
+    "name": "PAN Card",
+    "nameHi": "पैन कार्ड",
+    "icon": "CreditCard",
+    "officialLink": "https://tinpan.proteantech.in/services/pan/pan-index.html",
+    "whereToApply": "Apply online on Protean (tinpan.proteantech.in) or UTIITSL, or visit a Protean TIN-Facilitation Centre or PAN Centre. Choose the paperless e-KYC and e-Sign route if you want to avoid posting papers. With the physical mode, post the signed acknowledgement, photographs and documents to Protean so they reach within 15 days. A correction or reprint uses the same online route.",
+    "fee": {
+      "summary": "A physical PAN card costs ₹107 at a centre or by physical mode, or ₹101 with paperless e-KYC and e-Sign. An e-PAN only costs ₹72, or ₹66 paperless. Sending a physical card outside India costs ₹1,017, or ₹1,011 paperless. e-Sign adds ₹5.90.",
+      "rows": [
+        {
+          "category": "Physical PAN card, Indian address",
+          "amount": "₹107 (₹91 + taxes)"
+        },
+        {
+          "category": "Physical PAN card, Indian address, paperless e-KYC / e-Sign",
+          "amount": "₹101 (₹86 + taxes)"
+        },
+        {
+          "category": "Physical PAN card, foreign address",
+          "amount": "₹1,017 (₹862 + taxes)"
+        },
+        {
+          "category": "Physical PAN card, foreign address, paperless",
+          "amount": "₹1,011 (₹857 + taxes)"
+        },
+        {
+          "category": "e-PAN only, Indian or foreign address",
+          "amount": "₹72 (₹61 + taxes)"
+        },
+        {
+          "category": "e-PAN only, paperless",
+          "amount": "₹66 (₹56 + taxes)"
+        },
+        {
+          "category": "e-Sign add-on, if selected",
+          "amount": "₹5.90"
+        }
+      ],
+      "note": "These are Protean's tax-inclusive charges. The Income Tax Department page shows ₹91 plus GST and an older ₹105 figure for an Indian address. Confirm the total on the payment page before paying.",
+      "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html"
+    },
+    "processingTime": {
+      "summary": "Normally about two weeks to process the application and dispatch the PAN card, if the application is in order.",
+      "note": "Track the application after 3 days with the 15-digit acknowledgement number. The e-PAN may reach your email before the physical card, and postal delivery can take longer.",
+      "source": "https://tinpan.proteantech.in/services/pan/pan-introduction.html"
+    },
+    "help": {
+      "intro": "For application, payment, document or status problems, use Protean's official channels. Papers Ready cannot apply for PAN, correct your data or check your status.",
+      "channels": [
+        {
+          "label": "Protean PAN call centre",
+          "value": "08069708080",
+          "detail": "IVR support and application status. Some older Protean pages still show 020-27218080.",
+          "url": "https://tinpan.proteantech.in/customer-care.html"
+        },
+        {
+          "label": "Protean WhatsApp",
+          "value": "8096078080",
+          "detail": "Real-time status updates on WhatsApp.",
+          "url": "https://tinpan.proteantech.in/customer-care.html"
+        },
+        {
+          "label": "Track PAN status",
+          "detail": "Use the 15-digit acknowledgement number after 3 days.",
+          "url": "https://tin.tin.proteantech.in/pantan/StatusTrack.html"
+        },
+        {
+          "label": "Find a PAN centre",
+          "detail": "Locate a Protean TIN-Facilitation Centre or PAN Centre for in-person help.",
+          "url": "https://tinpan.proteantech.in/tin-pan-center.html"
+        },
+        {
+          "label": "Income Tax PAN services",
+          "detail": "Official overview and links to apply or track a PAN application.",
+          "url": "https://www.incometaxindia.gov.in/pan"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to Protean or the Income Tax Department. Never share OTPs or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-12",
+    "questions": [
+      {
+        "id": "applicationType",
+        "label": "Are you applying for a new PAN or correcting an existing PAN?",
+        "labelHi": "क्या आप नया पैन बना रहे हैं या मौजूदा पैन में सुधार कर रहे हैं?",
+        "options": [
+          {
+            "value": "new",
+            "label": "New PAN",
+            "labelHi": "नया पैन"
+          },
+          {
+            "value": "correction",
+            "label": "Correction or reprint of an existing PAN",
+            "labelHi": "मौजूदा पैन में सुधार या दोबारा कार्ड"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "label": "How old is the applicant?",
+        "labelHi": "आवेदक की उम्र कितनी है?",
+        "options": [
+          {
+            "value": "adult",
+            "label": "18 or older",
+            "labelHi": "18 या अधिक"
+          },
+          {
+            "value": "minor",
+            "label": "Under 18",
+            "labelHi": "18 से कम"
+          }
+        ]
+      },
+      {
+        "id": "residence",
+        "label": "Where does the applicant live?",
+        "labelHi": "आवेदक कहाँ रहता है?",
+        "options": [
+          {
+            "value": "india",
+            "label": "In India",
+            "labelHi": "भारत में"
+          },
+          {
+            "value": "abroad",
+            "label": "Outside India (Indian citizen)",
+            "labelHi": "भारत के बाहर (भारतीय नागरिक)"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "poi",
+        "name": "Proof of identity (POI)",
+        "nameHi": "पहचान का प्रमाण (POI)",
+        "why": "The application needs a copy of a document that bears the applicant's name exactly as it is written on the form.",
+        "alternatives": [
+          "Aadhaar card",
+          "Indian passport",
+          "Voter photo identity card",
+          "Driving licence",
+          "Ration card with the applicant's photograph",
+          "Photo identity card issued by the Central Government, a State Government or a PSU",
+          "Pensioner card with photograph",
+          "CGHS or ECHS photo card",
+          "Identity certificate in the prescribed format signed by an MP, MLA, Municipal Councillor or Gazetted Officer (original)"
+        ],
+        "ifMissing": "Use another document from the official Form 93 list, or get the identity certificate in the prescribed format signed by an MP, MLA, Municipal Councillor or Gazetted Officer. The name must match the application.",
+        "showIf": {},
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "id": "poa",
+        "name": "Proof of address (POA)",
+        "nameHi": "पते का प्रमाण (POA)",
+        "why": "The address on the application must be supported by a document in the applicant's name.",
+        "alternatives": [
+          "Aadhaar card",
+          "Indian passport",
+          "Voter photo identity card",
+          "Driving licence",
+          "Spouse's Indian passport",
+          "Post office passbook with the applicant's address",
+          "Latest property tax assessment order",
+          "Domicile certificate issued by the Government",
+          "Allotment letter of accommodation issued by the Central or State Government, not more than 3 years old",
+          "Property registration document",
+          "Electricity, landline, broadband, water or piped gas bill, not more than 3 months old",
+          "Bank, depository or credit card statement, not more than 3 months old",
+          "Employer certificate in the prescribed format (original)",
+          "Address certificate in the prescribed format signed by an MP, MLA, Municipal Councillor or Gazetted Officer (original)"
+        ],
+        "ifMissing": "Use another document from the official POA list, and make sure it shows the address written on the application. If none is available, get the address certificate in the prescribed format from an MP, MLA, Municipal Councillor or Gazetted Officer.",
+        "showIf": { "residence": "india" },
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "id": "podb",
+        "name": "Proof of date of birth (PODB)",
+        "nameHi": "जन्मतिथि का प्रमाण (PODB)",
+        "why": "An individual application must show the applicant's name and full date of birth.",
+        "alternatives": [
+          "Birth certificate issued by the municipal authority or Registrar of Births and Deaths",
+          "Matriculation certificate or mark sheet of a recognised board",
+          "Indian passport",
+          "Driving licence",
+          "Voter photo identity card",
+          "Domicile certificate issued by the Government",
+          "Government or PSU photo identity card",
+          "CGHS or ECHS photo card",
+          "Pension payment order",
+          "Marriage certificate issued by the Registrar of Marriages",
+          "Original affidavit sworn before a magistrate stating the date of birth"
+        ],
+        "ifMissing": "Use another document from the official list that shows the applicant's name and full date of birth. For a birth on or after 01.10.2023, a municipal birth certificate is mandatory. An original affidavit sworn before a magistrate is also listed as an option.",
+        "showIf": {},
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "id": "photographs",
+        "name": "Two recent colour photographs",
+        "nameHi": "दो हालिया रंगीन फोटो",
+        "why": "Individual applicants must affix two recent 3.5 cm × 2.5 cm colour photographs with a white background in the space on the form.",
+        "alternatives": [
+          "Two recent colour photographs, 3.5 cm × 2.5 cm, white background",
+          "A digital photograph for the online paperless route, if the portal asks for one"
+        ],
+        "ifMissing": "Get two recent colour passport-style photographs with a white background. Do not staple or clip them. Affix them to the form and sign across the left photograph so the signature touches both the photo and the form.",
+        "showIf": {},
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html"
+      },
+      {
+        "id": "signature",
+        "name": "Signature on the form",
+        "nameHi": "फॉर्म पर हस्ताक्षर",
+        "why": "The application must be signed by the applicant. A left thumb impression is allowed only with the prescribed attestation if the applicant cannot sign.",
+        "alternatives": [
+          "Signature in the space provided on the form or acknowledgement",
+          "Left thumb impression attested by a Magistrate, Notary Public or Gazetted Officer, if the applicant cannot sign"
+        ],
+        "ifMissing": "Do not leave the signature space blank. If the applicant cannot sign, use a left thumb impression in black ink and get it attested by a Magistrate, Notary Public or Gazetted Officer.",
+        "showIf": {},
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html"
+      },
+      {
+        "id": "existingPan",
+        "name": "Existing PAN card or allotment letter",
+        "nameHi": "मौजूदा पैन कार्ड या आवंटन पत्र",
+        "why": "A correction or reprint application needs proof of the PAN already held.",
+        "alternatives": [
+          "Copy of the PAN card",
+          "Copy of the PAN allotment letter"
+        ],
+        "ifMissing": "Only the PAN card or the PAN allotment letter is accepted as proof of PAN. If neither is available, the application may be accepted on a good-effort basis; confirm with the PAN centre.",
+        "showIf": { "applicationType": "correction" },
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html"
+      },
+      {
+        "id": "correctionProof",
+        "name": "Proof supporting the correction",
+        "nameHi": "सुधार का सहायक प्रमाण",
+        "why": "A change in name, date of birth, parent's name or another field needs a specific supporting document.",
+        "alternatives": [
+          "Marriage certificate, marriage invitation card, gazette notification or passport showing the spouse's name (name change after marriage)",
+          "Gazette notification or gazetted officer certificate (name change for other reasons)",
+          "Correct proof of identity showing the correct date of birth (date of birth change)",
+          "Gazette notification (change in father's or mother's name)"
+        ],
+        "ifMissing": "Attach the specific proof for the field being corrected. Without it, the correction can be rejected. Check the official correction table for the exact document for your change.",
+        "showIf": { "applicationType": "correction" },
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html"
+      },
+      {
+        "id": "guardianDocs",
+        "name": "Parent or guardian's identity and address proof",
+        "nameHi": "माता-पिता या अभिभावक के पहचान और पते के दस्तावेज",
+        "why": "For a minor, a parent's or guardian's proof of identity and address is accepted along with the minor's own documents.",
+        "alternatives": [
+          "Parent's or guardian's Aadhaar card",
+          "Parent's or guardian's Indian passport",
+          "Parent's or guardian's voter ID or driving licence",
+          "Any other POI and POA from the official list in the parent's or guardian's name"
+        ],
+        "ifMissing": "A minor's application needs a parent's or guardian's POI and POA. Carry the originals and copies, and make sure the names match the minor's application.",
+        "showIf": { "age": "minor" },
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "id": "nriAddressProof",
+        "name": "Proof of address outside India",
+        "nameHi": "विदेश में पते का प्रमाण",
+        "why": "An Indian citizen living outside India must give a bank statement from the country of residence or an NRE bank account statement, not more than three months old.",
+        "alternatives": [
+          "Bank account statement in the country of residence, not more than 3 months old",
+          "NRE bank account statement, not more than 3 months old"
+        ],
+        "ifMissing": "Use a recent bank statement from the country of residence or an NRE account statement. The address must match the address in the application.",
+        "showIf": { "residence": "abroad" },
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "The name, address or date of birth on the documents does not match the application.",
+        "fix": "Use documents that show the same spelling and details as the form. If a detail has changed, apply for the correction and attach the specific proof for that change.",
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "title": "Photographs are stapled or clipped instead of affixed, or are not signed across.",
+        "fix": "Affix two recent 3.5 cm × 2.5 cm colour photographs with a white background. Sign across the left photograph so part of the signature is on the photo and part on the form.",
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html"
+      },
+      {
+        "title": "Posting the physical documents after the 15-day window.",
+        "fix": "If you choose the physical mode, send the signed acknowledgement, photographs and POI, POA and PODB so they reach Protean within 15 days of the online application. The paperless e-KYC and e-Sign route avoids posting.",
+        "source": "https://tinpan.proteantech.in/services/pan/form-form_93-form_94.html"
+      },
+      {
+        "title": "A minor's application without the parent's or guardian's documents.",
+        "fix": "Attach the parent's or guardian's POI and POA along with the minor's Aadhaar and other documents. Make sure the names match across the papers.",
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "title": "A correction application without proof of the change.",
+        "fix": "Attach the specific proof for the field being corrected, such as a marriage certificate, gazette notification or correct date-of-birth proof. A correction without supporting proof can be rejected.",
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Protean — PAN introduction: process, fees and two-week timeline",
+        "url": "https://tinpan.proteantech.in/services/pan/pan-introduction.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Documents for Form 93/94 (POI, POA, PODB)",
+        "url": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — New PAN FAQ: forms, fees, photos and status",
+        "url": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Correction and reprint FAQ",
+        "url": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Steps for online PAN application and 15-day document deadline",
+        "url": "https://tinpan.proteantech.in/services/pan/form-form_93-form_94.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Apply for PAN",
+        "url": "https://tinpan.proteantech.in/services/pan/pan-index.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Find a PAN centre",
+        "url": "https://tinpan.proteantech.in/tin-pan-center.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Customer care",
+        "url": "https://tinpan.proteantech.in/customer-care.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Income Tax Department — Apply for PAN",
+        "url": "https://www.incometaxindia.gov.in/tax-services/apply-for-pan",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Income Tax Department — PAN",
+        "url": "https://www.incometaxindia.gov.in/pan",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Track PAN status",
+        "url": "https://tin.tin.proteantech.in/pantan/StatusTrack.html",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "Protean's current fee table says ₹107 inclusive of taxes for a physical PAN card with an Indian address. The Income Tax Department page shows ₹91 plus GST, and another page shows an older ₹105 figure. Confirm the total on the payment page.",
+      "Protean's FAQ accepts Aadhaar as proof of date of birth, but the Form 93 document table marks Aadhaar as not accepted for date of birth. Carry a birth certificate, matriculation certificate or another listed PODB and confirm with the centre.",
+      "The published processing time is 'normally two weeks'. It is not a guaranteed date, and postal delivery can take longer.",
+      "The Income Tax Department now lists Form 93/94/95/96, while some Protean pages still use Form 49A/49AA. Use whichever form the official portal opens for you and confirm the current version at the centre."
+    ]
   }
 ]
