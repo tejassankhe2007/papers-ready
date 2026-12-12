@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { ArrowLeft, Check, FileQuestion } from 'lucide-react'
 import tasks from '../data/tasks.json'
+import { buildChecklistPath } from '../utils/shareLink.js'
 
 function UnknownTask() {
   return (
@@ -60,8 +61,7 @@ function Questions() {
     setAnswers(nextAnswers)
 
     if (isLastQuestion) {
-      const query = new URLSearchParams(nextAnswers).toString()
-      navigate(`/task/${task.id}/checklist?${query}`)
+      navigate(buildChecklistPath(task, nextAnswers))
       return
     }
 

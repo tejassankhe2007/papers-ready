@@ -5,7 +5,8 @@
 Papers Ready is a mobile-first guidance tool for Indian government services.
 Pick a task (passport, driving licence, PAN, Aadhaar and more), answer a few
 simple questions, and get the exact document checklist for your situation —
-with official sources and the top reasons people get rejected.
+with official sources, the top reasons people get rejected, a shareable link
+and a printable one-page checklist.
 
 > This is a guidance tool. Always confirm details on the official website
 > before visiting an office.
@@ -33,10 +34,11 @@ resolves to IPv6 on Windows, use `http://127.0.0.1:5173`.
 ```bash
 npm run build      # production build into dist/
 npm run lint       # oxlint
-npm run test:logic # buildChecklist + readiness test cases
+npm run test:logic   # buildChecklist + readiness test cases
 npm run test:storage # localStorage key, read, write and clear tests
 npm run test:data    # sources, alternatives, tips, help channels and trust fields
-npm run test:smoke # boots the preview server and checks every route
+npm run test:share   # share URL building and invalid-answer handling
+npm run test:smoke   # boots the preview server and checks every route
 ```
 
 ## Project structure
@@ -44,17 +46,31 @@ npm run test:smoke # boots the preview server and checks every route
 ```
 src/
   components/   Navbar, Footer, Layout, TaskCard, DocumentItem,
-                RejectionTips, OfficeInfo, HelpPanel, TrustPanel
+                RejectionTips, OfficeInfo, HelpPanel, TrustPanel,
+                PrintChecklist
   pages/        Home, Questions, Checklist, About, NotFound
   data/         tasks.json, taskCatalog.js
-  utils/        buildChecklist.js, checklistStorage.js
-  index.css     Tailwind entry + design tokens
+  utils/        buildChecklist.js, checklistStorage.js, shareLink.js
+  index.css     Tailwind entry, design tokens and print styles
 tailwind.config.js   Brand colours and fonts
 vercel.json          SPA rewrite so deep links work on refresh
 public/_redirects    Netlify equivalent
 docs/                Blueprint and step prompts
-scripts/             Logic + smoke tests
+scripts/             Logic, storage, data, share and smoke tests
 ```
+
+## Share and print
+
+- **Share checklist** opens the phone's share menu where the browser supports
+  it. Otherwise it copies the link, with a visible link as a second fallback.
+- A share link contains only the task id and the selected option values — never
+  names, document numbers or ticks. Opening it rebuilds the same checklist
+  without a database.
+- **Print / Save as PDF** uses a compact print-only view with the documents,
+  office info, disclaimer, official source and last-verified date. Navigation,
+  buttons and help sections are left out.
+- Missing or unrecognised answers show a friendly message with a link back to
+  the questions instead of an empty checklist.
 
 ## Data sources
 

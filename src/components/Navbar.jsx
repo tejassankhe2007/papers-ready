@@ -6,7 +6,7 @@ const linkBase =
 
 function Navbar() {
   return (
-    <header className="border-b border-slate-200 bg-white">
+    <header className="border-b border-slate-200 bg-white print:hidden">
       <nav
         aria-label="Main navigation"
         className="container-page flex min-h-touch items-center justify-between gap-2 py-2"

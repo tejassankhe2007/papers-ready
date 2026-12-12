@@ -11,7 +11,8 @@
     "test:smoke": "node scripts/smoke-test.mjs",
     "test:logic": "node scripts/test-build-checklist.mjs",
     "test:storage": "node scripts/test-checklist-storage.mjs",
-    "test:data": "node scripts/test-task-sources.mjs"
+    "test:data": "node scripts/test-task-sources.mjs",
+    "test:share": "node scripts/test-share-link.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.90.0",

@@ -1,0 +1,168 @@
+// Tests for shareLink helpers. Run with: npm run test:share
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+import { dirname, join } from 'node:path'
+import {
+  buildChecklistPath,
+  buildShareUrl,
+  normalizeAnswers,
+  validateAnswers,
+} from '../src/utils/shareLink.js'
+
+const here = dirname(fileURLToPath(import.meta.url))
+const tasks = JSON.parse(
+  readFileSync(join(here, '../src/data/tasks.json'), 'utf8'),
+)
+const passport = tasks.find((task) => task.id === 'passport')
+const voterId = tasks.find((task) => task.id === 'voter-id')
+
+const passportAnswers = {
+  employment: 'other',
+  applicationType: 'fresh',
+  serviceType: 'normal',
+  age: 'adult',
+}
+
+const voterAnswers = {
+  mode: 'online',
+  applicationType: 'new',
+  age: 'adult',
+}
+
+let failures = 0
+
+function run(name, callback) {
+  try {
+    callback()
+    console.log(`PASS  ${name}`)
+  } catch (error) {
+    failures += 1
+    console.log(`FAIL  ${name}`)
+    console.log(`      ${error.message}`)
+  }
+}
+
+run('Builds a checklist path in question order', () => {
+  assert.equal(
+    buildChecklistPath(passport, passportAnswers),
+    '/task/passport/checklist?applicationType=fresh&age=adult&serviceType=normal&employment=other',
+  )
+})
+
+run('Builds a Voter ID path from the same task data', () => {
+  assert.equal(
+    buildChecklistPath(voterId, voterAnswers),
+    '/task/voter-id/checklist?applicationType=new&age=adult&mode=online',
+  )
+})
+
+run('Drops query parameters the task did not ask for', () => {
+  const path = buildChecklistPath(passport, {
+    ...passportAnswers,
+    name: 'Asha',
+    aadhaar: '1234 5678 9012',
+    utm_source: 'whatsapp',
+  })
+  assert.equal(path.includes('Asha'), false)
+  assert.equal(path.includes('1234'), false)
+  assert.equal(path.includes('utm_source'), false)
+  assert.equal(path.includes('applicationType=fresh'), true)
+})
+
+run('Normalizes answers to the task question order', () => {
+  const normalized = normalizeAnswers(passport, passportAnswers)
+  assert.deepEqual(Object.keys(normalized), [
+    'applicationType',
+    'age',
+    'serviceType',
+    'employment',
+  ])
+})
+
+run('Builds an absolute share URL', () => {
+  assert.equal(
+    buildShareUrl(passport, passportAnswers, 'https://papers.example'),
+    'https://papers.example/task/passport/checklist?applicationType=fresh&age=adult&serviceType=normal&employment=other',
+  )
+})
+
+run('Trims a trailing slash from the origin', () => {
+  assert.equal(
+    buildShareUrl(voterId, voterAnswers, 'https://papers.example/'),
+    'https://papers.example/task/voter-id/checklist?applicationType=new&age=adult&mode=online',
+  )
+})
+
+run('Returns an in-app path when no origin is given', () => {
+  assert.equal(
+    buildShareUrl(voterId, voterAnswers),
+    '/task/voter-id/checklist?applicationType=new&age=adult&mode=online',
+  )
+})
+
+run('Accepts a complete, valid answer set', () => {
+  assert.deepEqual(validateAnswers(passport, passportAnswers), {
+    isValid: true,
+    missing: [],
+    invalid: [],
+  })
+})
+
+run('Reports missing answers', () => {
+  assert.deepEqual(validateAnswers(passport, { applicationType: 'fresh' }), {
+    isValid: false,
+    missing: ['age', 'serviceType', 'employment'],
+    invalid: [],
+  })
+})
+
+run('Reports answers that are not real options', () => {
+  assert.deepEqual(
+    validateAnswers(passport, {
+      ...passportAnswers,
+      age: 'robot',
+      employment: '',
+    }),
+    {
+      isValid: false,
+      missing: ['employment'],
+      invalid: ['age'],
+    },
+  )
+})
+
+run('Handles an unknown task safely', () => {
+  assert.deepEqual(validateAnswers({ id: 'nope' }, {}), {
+    isValid: false,
+    missing: [],
+    invalid: [],
+  })
+  assert.equal(buildChecklistPath({ id: 'nope' }, {}), '/task/nope/checklist')
+})
+
+run('Handles null answers safely', () => {
+  assert.deepEqual(normalizeAnswers(passport, null), {})
+  assert.equal(validateAnswers(passport, null).isValid, false)
+  assert.equal(
+    buildChecklistPath(passport, null),
+    '/task/passport/checklist',
+  )
+})
+
+run('Does not leak extra values into a share URL', () => {
+  const shareUrl = buildShareUrl(
+    voterId,
+    { ...voterAnswers, phone: '9999999999' },
+    'https://papers.example',
+  )
+  assert.equal(shareUrl.includes('phone'), false)
+  assert.equal(shareUrl.includes('9999999999'), false)
+})
+
+if (failures) {
+  console.error(`\n${failures} share-link test(s) failed`)
+  process.exit(1)
+}
+
+console.log('\nAll share-link tests passed.')
