@@ -319,11 +319,99 @@ const aadhaarCases = [
   },
 ]
 
+const voterIdCases = [
+  {
+    name: 'New · 18+ · Online',
+    answers: { applicationType: 'new', age: 'adult', mode: 'online' },
+    expected: [
+      'form6Declaration',
+      'photo',
+      'ageProof',
+      'addressProof',
+      'onlineUploads',
+    ],
+  },
+  {
+    name: 'New · 18+ · Office',
+    answers: { applicationType: 'new', age: 'adult', mode: 'office' },
+    expected: [
+      'form6Declaration',
+      'photo',
+      'ageProof',
+      'addressProof',
+      'offlineCopies',
+    ],
+  },
+  {
+    name: 'New · 17 turning 18 · Online',
+    answers: { applicationType: 'new', age: 'young', mode: 'online' },
+    expected: [
+      'form6Declaration',
+      'photo',
+      'ageProof',
+      'addressProof',
+      'onlineUploads',
+    ],
+  },
+  {
+    name: 'New · 17 turning 18 · Office',
+    answers: { applicationType: 'new', age: 'young', mode: 'office' },
+    expected: [
+      'form6Declaration',
+      'photo',
+      'ageProof',
+      'addressProof',
+      'offlineCopies',
+    ],
+  },
+  {
+    name: 'Correction · 18+ · Online',
+    answers: { applicationType: 'correction', age: 'adult', mode: 'online' },
+    expected: ['form8', 'existingEpic', 'correctionProof', 'onlineUploads'],
+  },
+  {
+    name: 'Correction · 18+ · Office',
+    answers: { applicationType: 'correction', age: 'adult', mode: 'office' },
+    expected: ['form8', 'existingEpic', 'correctionProof', 'offlineCopies'],
+  },
+  {
+    name: 'Correction · 17 turning 18 · Online',
+    answers: { applicationType: 'correction', age: 'young', mode: 'online' },
+    expected: ['form8', 'existingEpic', 'correctionProof', 'onlineUploads'],
+  },
+  {
+    name: 'Correction · 17 turning 18 · Office',
+    answers: { applicationType: 'correction', age: 'young', mode: 'office' },
+    expected: ['form8', 'existingEpic', 'correctionProof', 'offlineCopies'],
+  },
+  {
+    name: 'Replacement · 18+ · Online',
+    answers: { applicationType: 'replacement', age: 'adult', mode: 'online' },
+    expected: ['form8', 'existingEpic', 'replacementProof', 'onlineUploads'],
+  },
+  {
+    name: 'Replacement · 18+ · Office',
+    answers: { applicationType: 'replacement', age: 'adult', mode: 'office' },
+    expected: ['form8', 'existingEpic', 'replacementProof', 'offlineCopies'],
+  },
+  {
+    name: 'Replacement · 17 turning 18 · Online',
+    answers: { applicationType: 'replacement', age: 'young', mode: 'online' },
+    expected: ['form8', 'existingEpic', 'replacementProof', 'onlineUploads'],
+  },
+  {
+    name: 'Replacement · 17 turning 18 · Office',
+    answers: { applicationType: 'replacement', age: 'young', mode: 'office' },
+    expected: ['form8', 'existingEpic', 'replacementProof', 'offlineCopies'],
+  },
+]
+
 const casesByTask = [
   { taskId: 'passport', cases: passportCases },
   { taskId: 'driving-licence', cases: drivingLicenceCases },
   { taskId: 'pan', cases: panCases },
   { taskId: 'aadhaar-update', cases: aadhaarCases },
+  { taskId: 'voter-id', cases: voterIdCases },
 ]
 
 let failures = 0

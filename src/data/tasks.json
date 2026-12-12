@@ -1382,5 +1382,438 @@
       "The 2026 fee poster says biometric updates for ages 7–15 are free until 30.9.2027, while an older copy says 30.9.2026. Confirm the current concession at the centre.",
       "The published timeline is 30 to 90 days, with 90% of requests completed within 30 days. It is not a guaranteed date, and a rejected request may need a fresh application."
     ]
+  },
+  {
+    "id": "voter-id",
+    "name": "Voter ID",
+    "nameHi": "वोटर आईडी",
+    "icon": "Vote",
+    "officialLink": "https://voters.eci.gov.in/",
+    "whereToApply": "Apply online at voters.eci.gov.in or on the Voter Helpline app. You can also submit Form 6 or Form 8 in person or by post to the Electoral Registration Officer (ERO) or Assistant ERO, or hand it to your Booth Level Officer (BLO). Forms are free at these offices. For a new voter, file Form 6 with the 2026 Declaration Form. For a correction or replacement, file Form 8. If you are 17 and will turn 18 on 1 January, 1 April, 1 July or 1 October, you can file Form 6 in advance; the ERO takes it up in the relevant quarter.",
+    "fee": {
+      "summary": "ECI does not list a fee for a new Form 6 or a Form 8 correction, and the forms are free. A replacement EPIC for a lost card is ₹25 under ECI's Resident Electors FAQ. There is no fee if the card was lost in a flood, fire or other natural disaster. Confirm the amount at the ERO/BLO and insist on a receipt.",
+      "rows": [
+        {
+          "category": "New voter registration (Form 6)",
+          "amount": "No fee listed; form is free"
+        },
+        {
+          "category": "Correction in the electoral roll (Form 8)",
+          "amount": "No fee listed; form is free"
+        },
+        {
+          "category": "Replacement EPIC for a lost card",
+          "amount": "₹25, plus FIR or police complaint"
+        },
+        {
+          "category": "Replacement EPIC lost in flood, fire or natural disaster",
+          "amount": "No fee"
+        },
+        {
+          "category": "e-EPIC download",
+          "amount": "Free"
+        }
+      ],
+      "note": "ECI's Resident Electors FAQ says ₹25 for a lost EPIC and also mentions ₹25 for an EPIC with a changed address. The Citizen Service Portal FAQ describes the lost-card replacement with Form 8 and an FIR but does not mention a fee. ECI does not list a fee for a new Form 6 or a correction. Confirm before paying.",
+      "source": "https://www.eci.gov.in/faq/2/12"
+    },
+    "processingTime": {
+      "summary": "ECI does not publish one fixed processing time. After Form 6 or Form 8 is filed, the BLO verifies your address and the ERO decides. An advance claim for a later qualifying date is taken up in that quarter.",
+      "note": "A physical EPIC is posted after approval, and e-EPIC can be downloaded once the application is approved. The 2026 Special Intensive Revision (SIR) can change local timelines. Track the application with the reference number from your acknowledgement.",
+      "source": "https://voters.eci.gov.in/HomePageFaq"
+    },
+    "help": {
+      "intro": "For registration, EPIC, correction or status problems, use ECI's official channels. Papers Ready cannot submit a form or check your application.",
+      "channels": [
+        {
+          "label": "Voter Helpline",
+          "value": "1950",
+          "detail": "Toll-free ECI helpline for registration, EPIC and status questions.",
+          "url": "https://eci.gov.in/contact-us"
+        },
+        {
+          "label": "Voters' Services Portal FAQs",
+          "detail": "Answers on forms, documents, qualifying dates and tracking.",
+          "url": "https://voters.eci.gov.in/HomePageFaq"
+        },
+        {
+          "label": "Track application status",
+          "detail": "Use the reference number from your Form 6 or Form 8 acknowledgement.",
+          "url": "https://voters.eci.gov.in/home/track"
+        },
+        {
+          "label": "Search the electoral roll",
+          "detail": "Check whether your name is already on the roll or find your EPIC details.",
+          "url": "https://electoralsearch.eci.gov.in/"
+        },
+        {
+          "label": "National Grievance Services Portal",
+          "detail": "File a grievance if an application or EPIC is delayed.",
+          "url": "https://eci.gov.in/contact-us/ngsp"
+        },
+        {
+          "label": "Voter Helpline app",
+          "detail": "Official app for forms, e-EPIC and application status.",
+          "url": "https://www.eci.gov.in/voter-helpline-app"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to ECI. Never share OTPs or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-12",
+    "questions": [
+      {
+        "id": "applicationType",
+        "label": "What do you need for your voter ID?",
+        "labelHi": "आपको वोटर आईडी के लिए क्या करना है?",
+        "options": [
+          {
+            "value": "new",
+            "label": "New voter registration (first time)",
+            "labelHi": "नया मतदाता पंजीकरण (पहली बार)"
+          },
+          {
+            "value": "correction",
+            "label": "Correction in my existing voter ID",
+            "labelHi": "मौजूदा वोटर आईडी में सुधार"
+          },
+          {
+            "value": "replacement",
+            "label": "Replacement voter ID (lost or damaged)",
+            "labelHi": "वोटर आईडी की नई प्रति (खोई या खराब)"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "label": "Is the applicant 18 or older?",
+        "labelHi": "क्या आवेदक 18 वर्ष या अधिक है?",
+        "options": [
+          {
+            "value": "adult",
+            "label": "18 or older",
+            "labelHi": "18 या अधिक"
+          },
+          {
+            "value": "young",
+            "label": "17, turning 18 on 1 Jan, 1 Apr, 1 Jul or 1 Oct",
+            "labelHi": "17, 1 जनवरी, 1 अप्रैल, 1 जुलाई या 1 अक्टूबर को 18 हो रहे हैं"
+          }
+        ]
+      },
+      {
+        "id": "mode",
+        "label": "How do you want to apply?",
+        "labelHi": "आप आवेदन कैसे करना चाहते हैं?",
+        "options": [
+          {
+            "value": "online",
+            "label": "Online on voters.eci.gov.in",
+            "labelHi": "voters.eci.gov.in पर ऑनलाइन"
+          },
+          {
+            "value": "office",
+            "label": "At the ERO/AERO/BLO office",
+            "labelHi": "ERO/AERO/BLO कार्यालय पर"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "form6Declaration",
+        "name": "Form 6 and the 2026 Declaration Form",
+        "nameHi": "फॉर्म 6 और 2026 घोषणा पत्र",
+        "why": "Form 6 is the application to get a new voter's name on the electoral roll. ECI's 2026 Special Intensive Revision also requires the 2026 Declaration Form with Form 6.",
+        "alternatives": [
+          "Online Form 6 and Declaration Form on voters.eci.gov.in",
+          "Printed Form 6 and Declaration Form downloaded from voters.eci.gov.in",
+          "Parents' birth or identity documents listed in the declaration, if your birth date requires them"
+        ],
+        "ifMissing": "Download the current Form 6 and Declaration Form from voters.eci.gov.in. The declaration asks for your parents' details and may ask for their birth or identity documents. Get the exact list from the form before submitting; do not guess.",
+        "showIf": {
+          "applicationType": "new"
+        },
+        "source": "https://voters.eci.gov.in/formspdf/Declaration_Form_English.pdf"
+      },
+      {
+        "id": "form8",
+        "name": "Form 8",
+        "nameHi": "फॉर्म 8",
+        "why": "Form 8 is used to correct entries in the electoral roll or to get a replacement EPIC. It can be submitted online, by post or at the ERO/AERO/BLO.",
+        "alternatives": [
+          "Online Form 8 on voters.eci.gov.in",
+          "Printed Form 8 from the ERO/AERO/BLO office",
+          "Form 8 in the Voter Helpline app"
+        ],
+        "ifMissing": "Download Form 8 from voters.eci.gov.in or get it free from the ERO/AERO/BLO. The same form covers correction and replacement of an EPIC.",
+        "showIf": {
+          "applicationType": [
+            "correction",
+            "replacement"
+          ]
+        },
+        "source": "https://voters.eci.gov.in/formspdf/Form_8_English.pdf"
+      },
+      {
+        "id": "photo",
+        "name": "One recent passport-size colour photograph",
+        "nameHi": "एक हालिया पासपोर्ट साइज़ रंगीन फोटो",
+        "why": "Form 6 needs an unsigned colour photo, 4.5 cm × 3.5 cm, with a white background. Eyes must be open and both edges of the face should be visible.",
+        "alternatives": [
+          "Recent passport-size colour photo with a white background",
+          "Studio print in the ECI size, 4.5 cm × 3.5 cm",
+          "For online Form 6, a clear digital copy of the same photo"
+        ],
+        "ifMissing": "Get a new 4.5 cm × 3.5 cm colour photo with a white background. Do not sign it. A casual smartphone photo can be rejected; use a proper passport photo.",
+        "showIf": {
+          "applicationType": "new"
+        },
+        "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf"
+      },
+      {
+        "id": "ageProof",
+        "name": "Proof of age or date of birth",
+        "nameHi": "उम्र या जन्मतिथि का प्रमाण",
+        "why": "Form 6 needs a self-attested copy of a document that shows the applicant's date of birth.",
+        "alternatives": [
+          "Birth certificate from a local body, municipal authority or Registrar of Births and Deaths",
+          "Aadhaar card",
+          "PAN card",
+          "Driving licence",
+          "Class 10 or Class 12 certificate from CBSE, ICSE or a state education board, if it shows date of birth",
+          "Indian passport",
+          "Another document with date of birth; ECI may call you for personal verification"
+        ],
+        "ifMissing": "Use any one document from ECI's list. If you have none, attach another document that shows your date of birth and be ready to appear before the ERO for verification.",
+        "showIf": {
+          "applicationType": "new"
+        },
+        "source": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf"
+      },
+      {
+        "id": "addressProof",
+        "name": "Proof of ordinary residence",
+        "nameHi": "सामान्य निवास का प्रमाण",
+        "why": "Form 6 needs a self-attested copy of an address document in the applicant's name, or in the name of a parent, spouse or adult child already enrolled at the same address.",
+        "alternatives": [
+          "Water, electricity or gas bill for the address, at least 1 year old",
+          "Aadhaar card",
+          "Current bank or post office passbook",
+          "Indian passport",
+          "Revenue Department land ownership record, including Kisan Bahi",
+          "Registered rent or lease deed, for a tenant",
+          "Registered sale deed, for an owned house",
+          "Another address document; ECI may do field verification"
+        ],
+        "ifMissing": "Use another document from ECI's list. If nothing is in your name, use a parent's, spouse's or adult child's document and their EPIC at the same address. Homeless applicants can be verified by the BLO without a document.",
+        "showIf": {
+          "applicationType": "new"
+        },
+        "source": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf"
+      },
+      {
+        "id": "existingEpic",
+        "name": "Existing EPIC number or e-EPIC",
+        "nameHi": "मौजूदा EPIC नंबर या ई-EPIC",
+        "why": "Form 8 needs the existing EPIC number so the ERO can find the record. An e-EPIC downloaded from the official portal is accepted.",
+        "alternatives": [
+          "EPIC card",
+          "e-EPIC PDF from voters.eci.gov.in",
+          "EPIC number from the electoral roll",
+          "EPIC details in the Voter Helpline app"
+        ],
+        "ifMissing": "Download e-EPIC from voters.eci.gov.in or search the electoral roll. If you cannot find the EPIC number, search with your name, date of birth and address, or ask the ERO/BLO.",
+        "showIf": {
+          "applicationType": [
+            "correction",
+            "replacement"
+          ]
+        },
+        "source": "https://voters.eci.gov.in/download-e-epic"
+      },
+      {
+        "id": "correctionProof",
+        "name": "Document supporting the correction",
+        "nameHi": "सुधार का समर्थन करने वाला दस्तावेज",
+        "why": "Form 8 needs a self-attested document that proves the corrected name, address, date of birth, photo or other entry. Up to 4 entries can be corrected in one form.",
+        "alternatives": [
+          "Birth certificate or passport for a date of birth correction",
+          "Marriage certificate, gazette notification or divorce decree for a name change",
+          "Aadhaar, passport, driving licence or utility bill for an address correction",
+          "A recent 4.5 cm × 3.5 cm white-background photo, if only the photo is being changed",
+          "Another official document that proves the correct entry"
+        ],
+        "ifMissing": "Use an official document that shows the correct detail. If you are changing only your photo, carry a new 4.5 cm × 3.5 cm white-background photo. Ask the ERO/BLO if your proof is not on ECI's list.",
+        "showIf": {
+          "applicationType": "correction"
+        },
+        "source": "https://voters.eci.gov.in/guidelines/Form-8_en.pdf"
+      },
+      {
+        "id": "replacementProof",
+        "name": "FIR/police report for a lost EPIC, or the damaged EPIC",
+        "nameHi": "खोए EPIC के लिए FIR/पुलिस रिपोर्ट, या खराब EPIC",
+        "why": "For a replacement EPIC, ECI asks for a copy of the FIR or police complaint if the card is lost. If it is damaged, return the old EPIC. For loss in a natural disaster, a declaration is used.",
+        "alternatives": [
+          "Copy of FIR or police complaint for a lost EPIC",
+          "Mutilated or damaged original EPIC",
+          "Declaration for loss due to flood, fire or another natural disaster",
+          "e-EPIC copy, if available"
+        ],
+        "ifMissing": "For a lost card, file a police complaint and attach a copy. For a damaged card, carry the old card. If the loss was due to a natural disaster, ask the ERO/BLO which declaration they need.",
+        "showIf": {
+          "applicationType": "replacement"
+        },
+        "source": "https://voters.eci.gov.in/guidelines/Form-8_en.pdf"
+      },
+      {
+        "id": "onlineUploads",
+        "name": "Clear scanned copies to upload",
+        "nameHi": "अपलोड करने के लिए साफ स्कैन",
+        "why": "Online Form 6 or Form 8 needs a legible self-attested copy of each document. Blurred, cropped or black-and-white copies can delay verification.",
+        "alternatives": [
+          "Clear colour scan or photo of each page",
+          "One PDF with all pages of a multi-page document",
+          "Self-attested copy, as the portal asks"
+        ],
+        "ifMissing": "Scan or photograph each original in good light. Check that the text, photo and seal are readable before uploading. Keep the file size within the portal's limit.",
+        "showIf": {
+          "mode": "online"
+        },
+        "source": "https://voters.eci.gov.in/HomePageFaq"
+      },
+      {
+        "id": "offlineCopies",
+        "name": "Self-attested photocopies for the office",
+        "nameHi": "कार्यालय के लिए स्व-सत्यापित फोटोकॉपी",
+        "why": "At the ERO/AERO/BLO, attach self-attested copies to Form 6 or Form 8. The BLO may visit your address for verification.",
+        "alternatives": [
+          "Photocopy of each document with your signature",
+          "Printout of an e-document with self-attestation",
+          "Originals for verification if the officer asks"
+        ],
+        "ifMissing": "Carry photocopies and the originals. The BLO can verify your address; ask the ERO/AERO/BLO which copies they need.",
+        "showIf": {
+          "mode": "office"
+        },
+        "source": "https://voters.eci.gov.in/HomePageFaq"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Filing Form 6 when your name is already on the electoral roll.",
+        "fix": "Check the electoral roll first. Form 6 is for a first-time inclusion. Use Form 8 for a correction or replacement. Being enrolled twice can lead to deletion.",
+        "source": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf"
+      },
+      {
+        "title": "The address proof is not in the applicant's name and no family link is shown.",
+        "fix": "Use a document in your own name, or in the name of a parent, spouse or adult child already enrolled at the same address, and attach their EPIC details. If none is available, ask the ERO/BLO about field verification.",
+        "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf"
+      },
+      {
+        "title": "A lost EPIC replacement without an FIR or police complaint.",
+        "fix": "Attach a copy of the FIR or police complaint with Form 8. For a damaged card, return the old EPIC. For loss in a natural disaster, ask for the declaration the ERO/BLO needs.",
+        "source": "https://voters.eci.gov.in/guidelines/Form-8_en.pdf"
+      },
+      {
+        "title": "A correction application without proof, or trying to correct more than four entries.",
+        "fix": "Attach a self-attested document supporting each corrected entry. Form 8 allows a maximum of 4 entries or particulars in one application. Use a second form if needed.",
+        "source": "https://voters.eci.gov.in/formspdf/Form_8_English.pdf"
+      },
+      {
+        "title": "Missing the 2026 Declaration Form or making a false declaration.",
+        "fix": "Download and submit the Declaration Form with Form 6. Check the parent documents required for your birth date. A false declaration is punishable under Section 31 of the Representation of the People Act, 1950.",
+        "source": "https://voters.eci.gov.in/formspdf/Declaration_Form_English.pdf"
+      },
+      {
+        "title": "Assuming Aadhaar is mandatory for voter registration.",
+        "fix": "Aadhaar details are voluntary in Form 6, and non-submission is not a ground for rejection. Use another accepted age or address document if you do not have Aadhaar.",
+        "source": "https://www.eci.gov.in/faq/2/12"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ECI — Voters' Services Portal",
+        "url": "https://voters.eci.gov.in/",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Form 6, application for new voter registration",
+        "url": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Guidelines for Form 6",
+        "url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Form 8, correction or replacement of EPIC",
+        "url": "https://voters.eci.gov.in/formspdf/Form_8_English.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Guidelines for Form 8",
+        "url": "https://voters.eci.gov.in/guidelines/Form-8_en.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — 2026 Declaration Form for Form 6/Form 8",
+        "url": "https://voters.eci.gov.in/formspdf/Declaration_Form_English.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Resident Electors FAQ: qualifying dates, forms and fees",
+        "url": "https://www.eci.gov.in/faq/2/12",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Citizen Service Portal FAQ: forms, documents and verification",
+        "url": "https://voters.eci.gov.in/HomePageFaq",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Track application status",
+        "url": "https://voters.eci.gov.in/home/track",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Electoral roll search",
+        "url": "https://electoralsearch.eci.gov.in/",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Download e-EPIC",
+        "url": "https://voters.eci.gov.in/download-e-epic",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Contact us and Voter Helpline 1950",
+        "url": "https://eci.gov.in/contact-us",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — National Grievance Services Portal",
+        "url": "https://eci.gov.in/contact-us/ngsp",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Voter Helpline app",
+        "url": "https://www.eci.gov.in/voter-helpline-app",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — How to register to vote",
+        "url": "https://eci.gov.in/faq/en/how-to-register",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "ECI's Resident Electors FAQ says ₹25 for a replacement EPIC when the card is lost and ₹25 for an EPIC with a changed address. The Citizen Service Portal FAQ describes the lost-card replacement with Form 8 and an FIR but does not mention a fee. ECI does not list a fee for a new Form 6 or a correction. Confirm at the ERO/BLO or on the portal.",
+      "ECI does not publish one fixed processing time. BLO verification and the 2026 Special Intensive Revision can change local timelines. Track the application with the reference number; do not treat any date as guaranteed.",
+      "The 2026 SIR Declaration Form asks for parents' birth or identity documents based on the applicant's birth date. The exact requirement and form version can change. Follow the current PDF and ask the ERO/BLO if a family document is missing.",
+      "A physical EPIC is posted after approval, but ECI does not publish a fixed delivery date for every case. e-EPIC may be available earlier once the application is approved.",
+      "Form 8 asks for a document that supports the correction but does not publish one fixed list for every correction. The examples in this checklist are common proofs; confirm with the ERO/BLO that your document will be accepted."
+    ]
   }
 ]
