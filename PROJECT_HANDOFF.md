@@ -3,8 +3,8 @@
 **Last updated:** 12 Dec 2026<br>
 **Repository:** https://github.com/tejassankhe2007/papers-ready<br>
 **Branch:** `main`<br>
-**Latest feature commit:** `e6e15d1` — `feat: add official help channels and common questions`<br>
-**Remote status:** `main` is clean and pushed. The newest commit is the one that added this handoff file.<br>
+**Latest feature commit:** `9aebba9` — `feat: add voter id document checklist`<br>
+**Remote status:** `main` is clean and pushed. Step 7A is complete; the newest feature commit adds the Voter ID checklist. This handoff update is a separate docs commit.<br>
 **Handoff commit:** run `git log -1 -- PROJECT_HANDOFF.md` to see the exact commit.
 
 This file is the handoff for a new OpenCode chat. Read it together with:
@@ -27,7 +27,7 @@ The core promise:
 
 A user picks a service, answers 3–5 simple questions, and receives a personalised list of documents to carry. The app also shows why each document is needed, officially accepted alternatives, rejection risks, office/fee/processing information, and how recently the information was verified.
 
-The long-term goal in the blueprint is 8–10 services, starting with Passport. The current app covers **Passport only**.
+The long-term goal in the blueprint is 8–10 services, starting with Passport. The current app covers **five services**: Passport, Driving Licence, PAN Card, Aadhaar Update and Voter ID.
 
 ### Hackathon constraints
 
@@ -164,9 +164,9 @@ Checklist.jsx
 
 | Route | Component | State |
 |---|---|---|
-| `/` | `Home` | Working for all 10 cards; only Passport is clickable |
-| `/task/:id` | `Questions` | Working for Passport; unknown task state exists |
-| `/task/:id/checklist` | `Checklist` | Working for Passport; guards for no answers/no matches |
+| `/` | `Home` | Working for all 10 cards; 5 are clickable |
+| `/task/:id` | `Questions` | Working for 5 services; unknown task state exists |
+| `/task/:id/checklist` | `Checklist` | Working for 5 services; guards for no answers/no matches |
 | `/about` | `About` | Placeholder only; Step 10 |
 | `*` | `NotFound` | Working |
 
@@ -194,15 +194,17 @@ Checklist.jsx
 - Hero headline and one-line pitch.
 - Search input with clear button.
 - 10 service cards with icons and descriptions.
-- “Coming soon” state on the 9 services without data.
+- “Coming soon” state on the 5 services without data.
 - Friendly empty search state.
 - 3-step “How it works” strip.
 - Tested at 360px, 768px and 1280px in Chromium.
 - Keyboard focus and 44px targets checked.
 
-### 4.3 Passport data
+### 4.3 Task data
 
-Current `tasks.json` has one task: **Passport**.
+Current `tasks.json` has five tasks: **Passport, Driving Licence, PAN Card, Aadhaar Update and Voter ID**.
+
+#### Passport
 
 - 4 questions:
   1. New/first passport or renewal.
@@ -226,6 +228,48 @@ Current `tasks.json` has one task: **Passport**.
 - 9 official sources (6 original + 3 help sources added on 12 Dec 2026).
 - 3 explicit unverified notes.
 - `lastVerified`: `2026-12-11`.
+
+#### Driving Licence (`16e4bd2`)
+
+- 4 questions: learner or permanent; private or transport; 16–17, adult or 40+; driving school or other training.
+- 8 documents, including Form 1, Form 1A, Form 5, learner’s licence, photo and parent consent where needed.
+- 5 rejection tips, 3 help channels, 10 sources and 4 unverified notes.
+- 8 answer paths tested.
+- Transport vehicles require age 20+; a 16–17 applicant is restricted to a learner’s licence for a private vehicle.
+- Browser-checked: permanent/transport/40+/school showed 6 documents; learner/private/minor/self-practice showed 4 including parent consent.
+
+#### PAN Card (`a46306e`)
+
+- 3 questions: new or correction; adult or minor; India or abroad.
+- 9 documents, including POI, POA, PODB, photographs, signature, existing PAN and guardian or NRI address proof.
+- 5 rejection tips, 5 help channels, 11 sources and 4 unverified notes.
+- 6 answer paths tested.
+- Fee table covers physical PAN ₹107 / paperless ₹101, e-PAN ₹72 / ₹66, foreign dispatch ₹1,017 / ₹1,011 and e-Sign ₹5.90.
+- Paperless e-KYC/e-Sign is the main low-friction route. Physical mode requires documents to reach Protean within 15 days.
+- Aadhaar-as-PODB conflict and the older ₹105 figure are flagged, not hidden.
+
+#### Aadhaar Update (`5892e0b`)
+
+- 3 questions: address, name, date of birth, mobile/email or biometric; online or centre; adult or minor.
+- 6 documents, including Aadhaar copy, POA, name proof, DOB proof, registered mobile and guardian consent.
+- 5 rejection tips, 5 help channels, 11 sources and 4 unverified notes.
+- 8 answer paths tested.
+- Fee conflict is visible: current Aadhaar Seva Kendra poster/FAQ figures are ₹75 demographic, ₹125 biometric and ₹75 document update, while older regulations and FAQ pages show ₹50/₹100/₹50.
+- Document update on myAadhaar is free until 14.06.2027; email update in the Aadhaar App is free until 31.12.2026.
+- Browser-checked address/online/adult, address/centre/minor, name/centre/minor and fee/help/unverified sections.
+
+#### Voter ID (`9aebba9`)
+
+- 3 questions: new registration, correction or replacement; 18+ or 17 turning 18 on a qualifying date; online or ERO/AERO/BLO office.
+- 10 documents, including Form 6 + 2026 Declaration, Form 8, photo, age proof, residence proof, EPIC/e-EPIC, correction proof, lost/damaged EPIC proof and mode-specific upload/photocopy guidance.
+- 6 rejection tips, 6 help channels, 15 sources and 5 unverified notes.
+- 12 answer paths tested.
+- Fee conflict is visible: ECI’s Resident Electors FAQ says ₹25 for a lost replacement EPIC and for an address-change EPIC, while the Citizen Service Portal FAQ describes Form 8 + FIR without a fee. New Form 6 and corrections have no listed fee.
+- ECI does not publish one fixed processing time; BLO verification and SIR 2026 can change local timelines.
+- The 2026 SIR Declaration Form and its parent-document requirements are included, with a caveat that the form version can change.
+- Browser-checked: new/18+/online = 5 documents; correction/office = 4; replacement/online = 4; fee table, sources, help and unverified notes; one tick gave 20%, persisted after reload; 360px embedded viewport had no horizontal overflow and 44px+ targets.
+
+All five tasks have `why`, `alternatives`, `ifMissing`, `showIf`, `source`, fee, processing time, where-to-apply, help channels, `lastVerified`, unverified notes and Hindi question/document labels.
 
 ### 4.4 Checklist logic
 
@@ -252,7 +296,9 @@ Tested answer paths:
 | Renewal · Adult · Tatkaal · Government | 7 |
 | Fresh · Minor · Tatkaal · Government | 8 |
 
-Also tested: unknown task, missing answers, missing conditional documents, empty checklist, 0 ticks, half ticks, all ticks, duplicate/stale ids and bad input.
+Also tested: Driving Licence (8 paths), PAN (6), Aadhaar Update (8) and Voter ID (12). See `scripts/test-build-checklist.mjs`.
+
+Guard rails: unknown task, missing answers, missing conditional documents, empty checklist, 0 ticks, half ticks, all ticks, duplicate/stale ids and bad input.
 
 ### 4.5 Question flow
 
@@ -364,18 +410,28 @@ Important behaviour:
 
 | Command | What it checks | Current result |
 |---|---|---|
-| `npm run test:logic` | Checklist filtering + readiness | 14 checks pass |
+| `npm run test:logic` | Checklist filtering + readiness | 51 checks pass |
 | `npm run test:storage` | Key stability, read/write/clear, broken storage | 13 checks pass |
-| `npm run test:data` | Sources, alternatives, tips, help channels, trust fields | 1 task passes |
+| `npm run test:data` | Sources, alternatives, tips, help channels, trust fields | 5 tasks pass |
 | `npm run build` | Production build | Passes |
 | `npm run lint` | oxlint | 0 warnings |
 | `npm run test:smoke` | 5 routes served by preview | Passes |
+
+`test:logic` is 39 task answer-path checks plus 12 safety/readiness checks.
 
 `test:data` currently reports:
 
 ```text
 PASS  Passport
       questions: 4 · documents: 9 · tips: 3 · help: 3 · sources: 9 · unverified: 3
+PASS  Driving Licence
+      questions: 4 · documents: 8 · tips: 5 · help: 3 · sources: 10 · unverified: 4
+PASS  PAN Card
+      questions: 3 · documents: 9 · tips: 5 · help: 5 · sources: 11 · unverified: 4
+PASS  Aadhaar Update
+      questions: 3 · documents: 6 · tips: 5 · help: 5 · sources: 11 · unverified: 4
+PASS  Voter ID
+      questions: 3 · documents: 10 · tips: 6 · help: 6 · sources: 15 · unverified: 5
 ```
 
 ### 4.11 Browser checks actually run
@@ -395,7 +451,13 @@ Chromium checks were run through the OpenCode browser at `http://127.0.0.1:5173`
 - Keyboard Space toggles checkboxes.
 - `<details>` summaries open with Enter.
 - Alternatives, rejection tips, fee table, sources, unverified notes and disclaimer.
-- Help section: 3 channels, 5 FAQs, `tel:` link, 44px targets.
+- Help section: 3–6 channels, 5 FAQs, `tel:` link, 44px targets.
+- Driving Licence: permanent/transport/40+/school, learner/private/minor/self-practice and the parent-consent path.
+- PAN: new/correction, adult/minor, India/abroad; fee conflict, help and unverified notes.
+- Aadhaar Update: address/online, address/centre, name/centre, minor consent; fee conflict and help.
+- Voter ID: new/correction/replacement; online/office; 17-turning-18 path; fee table, sources, help and unverified notes.
+- Voter ID tick persisted at 20% after reload.
+- Voter ID at a 360px embedded viewport: no horizontal overflow, heading fits, document labels and Start over were 44px+ tall.
 - Responsive 360 / 768 / 1280px with no horizontal overflow.
 - 0 console errors in the checks run.
 
@@ -414,6 +476,11 @@ a1bcbec feat: build home page with searchable task cards and how-it-works
 7a663b9 feat: add checklist readiness with saved ticks and start over
 0b7ce97 feat: add trust details, sources and office info to checklist
 e6e15d1 feat: add official help channels and common questions
+1cc194f docs: add project handoff for new chat
+16e4bd2 feat: add driving licence document checklist
+a46306e feat: add PAN card document checklist
+5892e0b feat: add Aadhaar update document checklist
+9aebba9 feat: add voter id document checklist
 ```
 
 The repository is public and was verified. All commits are directly on `main`; no branches or pull requests were used.
@@ -426,9 +493,10 @@ The repository is public and was verified. All commits are directly on `main`; n
 
 - Step 2 — Passport data and checklist logic.
 - Step 3 — Home page.
-- Step 4 — Question flow (for Passport).
+- Step 4 — Question flow for all 5 available services.
 - Step 5 — Checklist and readiness.
-- Step 6 — Trust and help sections (for Passport).
+- Step 6 — Trust and help sections for all 5 available services.
+- Step 7A — Driving Licence, PAN Card, Aadhaar Update and Voter ID.
 - 404 page.
 - SPA rewrite configuration.
 - Logic, storage and data tests.
@@ -437,15 +505,15 @@ The repository is public and was verified. All commits are directly on `main`; n
 ### Partially complete
 
 - **Step 1 — setup and deployment.** Code setup is complete. Live Vercel/Netlify deployment and phone test are missing. This is the biggest blocker.
-- **Step 4 — question flow.** Complete for Passport, but browser Back/refresh loses answers.
-- **Step 7 — task coverage.** 1 of 10 services has data. The other 9 show “Coming soon.”
+- **Step 4 — question flow.** Complete for 5 services, but browser Back/refresh loses answers.
+- **Step 7 — task coverage.** 5 of 10 services have data. Bank Account, Ration Card, Income Certificate, Caste Certificate and Scholarship still show “Coming soon.”
 - **Step 9 — Hindi.** Hindi data fields exist in `tasks.json` (`nameHi`, `labelHi`), but there is no language toggle or translated static UI.
 - **Step 10 — final pages/quality.** 404 exists, title/description exist, some accessibility work is done. About content, privacy note, Open Graph, branded favicon, final SEO/a11y/phone audit are missing.
 - **Step 12 — submission.** README and repo exist. Screenshot, live link, PPT, video, 18-section audit and Unstop submission are missing.
 
 ### Not started
 
-- Step 7 — 9 more tasks.
+- Step 7B — Bank Account, Ration Card, Income Certificate, Caste Certificate and Scholarship.
 - Step 8 — share link and print/PDF.
 - Step 9 — Hindi toggle.
 - Step 10 — remaining pages and quality.
@@ -606,19 +674,42 @@ Rules:
 - `lastVerified` and every `source.checked` must be a valid `YYYY-MM-DD` date.
 - Do not put guessed data in the JSON. Add an `unverified` note instead.
 
-### 7.2 Passport answer values
+### 7.2 Answer values
 
 ```text
-applicationType: fresh | renewal
-age: adult | minor
-serviceType: normal | tatkaal
-employment: government | other
+Passport
+  applicationType: fresh | renewal
+  age: adult | minor
+  serviceType: normal | tatkaal
+  employment: government | other
+
+Driving Licence
+  applicationType: learner | permanent
+  vehicleType: private | transport
+  age: minor | adult | fortyPlus
+  training: school | other
+
+PAN Card
+  applicationType: new | correction
+  age: adult | minor
+  residence: india | abroad
+
+Aadhaar Update
+  updateType: address | name | dateOfBirth | mobileOrEmail | biometric
+  mode: online | centre
+  age: adult | minor
+
+Voter ID
+  applicationType: new | correction | replacement
+  age: adult | young
+  mode: online | office
 ```
 
 The checklist URL is built with `URLSearchParams`, for example:
 
 ```text
 /task/passport/checklist?applicationType=fresh&age=adult&serviceType=normal&employment=other
+/task/voter-id/checklist?applicationType=new&age=adult&mode=online
 ```
 
 ### 7.3 Storage key and tick data
@@ -668,11 +759,16 @@ The checklist URL is built with `URLSearchParams`, for example:
 
 ### 7.7 Known data caveats to preserve
 
-- Official fee page shows **₹2,500** for a 36-page adult normal passport.
-- An RPO advisory PDF reportedly showed **₹1,500**.
-- The app explicitly flags this discrepancy and tells users to confirm on the official Fee Calculator.
-- Processing time is **not** a fixed published number. The app says to check the official site.
-- Do not replace either caveat with a guessed number.
+- Passport: the official fee page shows **₹2,500** for a 36-page adult normal passport. An RPO advisory PDF reportedly showed **₹1,500**. The app flags both and tells users to confirm on the official Fee Calculator.
+- Passport processing time is **not** a fixed published number. The app says to check the official site.
+- PAN: Protean’s current fee page shows ₹107 physical / ₹101 paperless, while the Income Tax Department page shows ₹91 + GST and an older ₹105 figure.
+- PAN: Protean’s FAQ accepts Aadhaar as PODB, but Form 93’s document table says Aadhaar is not accepted for date of birth. Both are flagged.
+- Aadhaar: current Aadhaar Seva Kendra figures are ₹75 demographic, ₹125 biometric and ₹75 document update. Older regulations and FAQ pages show ₹50/₹100/₹50. The myAadhaar FAQ says online address update is ₹50. The conflict is visible, with a note to confirm.
+- Aadhaar: the 2026 poster says biometric updates for ages 7–15 are free until 30.9.2027; an older copy says 30.9.2026. Keep the caveat.
+- Voter ID: ECI’s Resident Electors FAQ says ₹25 for a lost replacement EPIC and for an address-change EPIC. The Citizen Service Portal FAQ describes Form 8 + FIR without mentioning a fee. The conflict is visible.
+- Voter ID: ECI does not publish one fixed processing time. BLO verification and SIR 2026 can change local timelines.
+- Voter ID: the 2026 SIR Declaration Form asks for parents’ birth or identity documents based on the applicant’s birth date. The form version can change; users are told to follow the current PDF and ask the ERO/BLO.
+- Do not replace any of these caveats with a guessed number.
 
 ---
 
@@ -727,9 +823,9 @@ All task data is static JSON. All user progress is local to the browser.
 
 ### High
 
-2. **Only 1 of 10 services has data.**
-   - Passport is the only clickable card.
-   - Driving Licence, PAN, Aadhaar Update, Voter ID, Bank Account, Ration Card, Income Certificate, Caste Certificate and Scholarship show “Coming soon.”
+2. **Only 5 of 10 services have data.**
+   - Passport, Driving Licence, PAN Card, Aadhaar Update and Voter ID are clickable.
+   - Bank Account, Ration Card, Income Certificate, Caste Certificate and Scholarship show “Coming soon.”
 
 3. **Browser Back from the checklist loses question answers.**
    - `Questions.jsx` stores answers only in React state.
@@ -742,7 +838,7 @@ All task data is static JSON. All user progress is local to the browser.
    - No print CSS or one-page PDF layout.
 
 5. **Hindi toggle is missing.**
-   - Hindi data fields exist but are unused.
+   - Hindi data fields exist for all 5 tasks but are unused.
    - No EN | हिंदी control, no static UI translation, no `lang` update, no language persistence.
 
 ### Medium
@@ -752,7 +848,7 @@ All task data is static JSON. All user progress is local to the browser.
    - It can produce a misleading or incomplete checklist.
 
 7. **Direct links to coming-soon tasks show “We couldn’t find that service.”**
-   - `/task/pan` should ideally say “Coming soon” rather than “not found.”
+   - `/task/bank-account` should ideally say “Coming soon” rather than “not found.”
 
 8. **Availability is derived only from `questions.length`.**
    - `taskCatalog.js` marks a task available if it has questions.
@@ -770,7 +866,8 @@ All task data is static JSON. All user progress is local to the browser.
 12. **No physical phone test.**
     - Chromium viewport/iframe checks were run, not a real phone.
 
-13. **Fee discrepancy and processing-time caveats must remain visible.**
+13. **Fee and processing-time caveats must remain visible.**
+    - Passport, PAN, Aadhaar and Voter ID all carry source conflicts or timeline caveats.
     - Do not remove the unverified notes.
 
 ### Low
@@ -796,9 +893,6 @@ All task data is static JSON. All user progress is local to the browser.
 19. **README has no screenshot and no live link.**
     - Step 12 requirement.
 
-20. **Help channels are only populated for Passport.**
-    - The runtime fallback exists for tasks without `help`, but `test:data` requires every task in `tasks.json` to provide help channels. Add them with each new task.
-
 ---
 
 ## 10. Exact current development status
@@ -808,12 +902,12 @@ All task data is static JSON. All user progress is local to the browser.
 | Step | Status | Notes |
 |---|---|---|
 | 1. Setup | **Partial** | App, routes, Tailwind, GitHub repo and SPA config done. Live deployment and phone test missing. |
-| 2. Data and logic | **Complete** | Passport data + `buildChecklist` + tests. |
+| 2. Data and logic | **Complete for 5 services** | 5 tasks + `buildChecklist` + tests. |
 | 3. Home page | **Complete** | Search, cards, coming soon, how-it-works, responsive. |
-| 4. Question flow | **Complete for Passport** | One question at a time, Back, URL handoff. Back/refresh answer loss remains. |
+| 4. Question flow | **Complete for 5 services** | One question at a time, Back, URL handoff. Back/refresh answer loss remains. |
 | 5. Checklist and readiness | **Complete** | Ticks, localStorage, readiness, badge, Start over, storage handling. |
-| 6. Trust and help | **Complete for Passport** | Alternatives, ifMissing, rejection risk, office info, last verified, sources, disclaimer, help channels, common questions. |
-| 7. More tasks | **Not started** | 1 of 10 services. |
+| 6. Trust and help | **Complete for 5 services** | Alternatives, ifMissing, rejection risk, office info, last verified, sources, disclaimer, help channels, common questions. |
+| 7. More tasks | **Partial** | Step 7A done (5 of 10 services). Step 7B pending. |
 | 8. Share and print | **Not started** | No share link, no copy fallback, no print CSS. |
 | 9. Hindi toggle | **Not started** | Hindi data fields only. |
 | 10. Remaining pages/quality | **Partial** | 404/title/description/focus done. About, privacy, OG, favicon and final QA missing. |
@@ -822,7 +916,7 @@ All task data is static JSON. All user progress is local to the browser.
 
 ### Overall progress
 
-Roughly **45–50% of the full blueprint**, but the Passport journey itself is complete and polished.
+Roughly **60–65% of the full blueprint**. Five service journeys are complete and polished; deployment and submission assets are the main gaps.
 
 ### Submission readiness
 
@@ -848,9 +942,9 @@ Roughly **45–50% of the full blueprint**, but the Passport journey itself is c
 ### Last verified test state
 
 ```text
-npm run test:logic   14 checks pass
+npm run test:logic   51 checks pass
 npm run test:storage 13 checks pass
-npm run test:data    1 task passes
+npm run test:data    5 tasks pass
 npm run build        passes
 npm run lint         0 warnings
 npm run test:smoke   5 routes pass
@@ -867,7 +961,7 @@ These are completed. Only touch them for the specific fixes listed in section 12
 - Vite, Tailwind, routing, SPA rewrites.
 - Navbar, Footer, Layout.
 - Home page, search, task cards, “How it works,” empty state.
-- Passport data and all existing source links.
+- Passport, Driving Licence, PAN Card, Aadhaar Update and Voter ID data and all existing source links.
 - `buildChecklist`, `calculateReadiness`.
 - Question flow and URL handoff.
 - Checklist readiness, ticks, storage, Start over.
@@ -890,34 +984,19 @@ Do not replace verified data with guessed values. Do not remove the unverified n
 - Connect the GitHub repo to Vercel or Netlify.
 - Build command: `npm run build`.
 - Output directory: `dist`.
-- Verify `/`, `/task/passport`, `/task/passport/checklist?...`, deep-link refresh, 404, phone and laptop.
+- Verify `/`, `/task/passport`, `/task/driving-licence`, `/task/pan`, `/task/aadhaar-update`, `/task/voter-id`, deep-link refresh, 404, phone and laptop.
 - Add the live URL to `README.md` and this handoff.
 - Redeploy after every remaining step.
 - **Done when:** a live URL works on a phone and desktop with no console errors.
 
-#### 2. Step 7A — add 4 more verified tasks
+#### 2. Step 7A — completed
 
-Add, in this order:
-
-1. Driving Licence.
-2. PAN.
-3. Aadhaar Update.
-4. Voter ID.
-
-Each task needs:
-
-- Official source URLs with checked dates.
-- 3–5 questions.
-- 3 rejection tips with fixes and sources.
-- Documents with `why`, `alternatives`, `ifMissing`, `showIf`, `source`.
-- Fee, processing time and where to apply.
-- `help` channels (official help pages/phone numbers) and a `help.note`; `test:data` requires them for every task.
-- `lastVerified`.
-- `unverified` notes for anything that cannot be confirmed.
-- Passing `npm run test:data`.
-- Every answer path tested.
-
-**Done when:** 5 cards are clickable, every task passes trust checks, and no data is guessed.
+- Driving Licence — `16e4bd2`.
+- PAN Card — `a46306e`.
+- Aadhaar Update — `5892e0b`.
+- Voter ID — `9aebba9`.
+- 5 cards are now clickable. All 5 tasks pass trust checks, the 39 task answer paths pass, and the source conflicts are explicit.
+- No data was guessed. Open questions remain in the `unverified` arrays.
 
 #### 3. Step 8 — share link and print/PDF
 
@@ -1053,7 +1132,7 @@ npm run test:smoke
 
 ### Recommended next action
 
-**Deploy the current app, then start Step 7A with Driving Licence.** Deployment is the only hard submission blocker that can be fixed independently of data work. Do not wait until the end.
+**Deploy the current app now.** Step 7A is complete, so deployment is the hard submission blocker. After the live URL and phone test work, move to Step 8 (share link and print/PDF).
 
 ---
 
@@ -1066,4 +1145,4 @@ The full remaining scope is large for the time left. If time gets tight, cut in 
 3. Keep: live deployment, Step 8 share/print, Step 10 About/privacy/OG/QA, Step 12 video/PPT/submission.
 4. Never ship guessed fees, documents, processing times or rules.
 
-Current bottom line: **the Passport product is complete for browse → questions → checklist → ticks → trust/help, but the project as a whole is about halfway through the blueprint. Deployment, 9 tasks, share/print, Hindi, final pages, and submission assets remain.**
+Current bottom line: **five services — Passport, Driving Licence, PAN, Aadhaar and Voter ID — are complete for browse → questions → checklist → ticks → trust/help. Deployment, five more services (P1), share/print, Hindi, final pages and submission assets remain.**

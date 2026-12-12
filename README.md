@@ -58,7 +58,11 @@ scripts/             Logic + smoke tests
 
 ## Data sources
 
-The Passport task was checked against these official pages on 11 Dec 2026:
+The app currently covers five services. Every task shows its full source list
+inside the checklist under “Sources checked”, with the date each page was
+checked. Primary official sources are:
+
+**Passport** — checked 11–12 Dec 2026:
 
 - https://www.passportindia.gov.in/psp/onlineHtml/feeDocument
 - https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp
@@ -66,20 +70,52 @@ The Passport task was checked against these official pages on 11 Dec 2026:
 - https://www.passportindia.gov.in/psp/apply
 - https://www.passportindia.gov.in/psp/FeeCalculator
 - https://services1.passportindia.gov.in/psp/FaqServicesAvailable
-
-Official help channels were checked on 12 Dec 2026:
-
 - https://www.passportindia.gov.in/psp/CallCenter
 - https://www.passportindia.gov.in/psp/ContactUs
-- https://www.passportindia.gov.in/psp/FaqCallCentre
+
+**Driving Licence** — checked 12 Dec 2026:
+
+- https://parivahan.gov.in/en/content/learners-license
+- https://parivahan.gov.in/en/content/permanent-license
+- https://parivahan.gov.in/en/content/licensing-related-fees-charges
+- https://parivahan.gov.in/en/forms-all?field_form_category_target_id=14
+- https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do
+
+**PAN Card** — checked 12 Dec 2026:
+
+- https://tinpan.proteantech.in/services/pan/pan-introduction.html
+- https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html
+- https://www.incometaxindia.gov.in/tax-services/apply-for-pan
+- https://www.incometaxindia.gov.in/pan
+
+**Aadhaar Update** — checked 12 Dec 2026:
+
+- https://uidai.gov.in/en/updating-data-on-aadhaar
+- https://uidai.gov.in/en/enrolment-and-update
+- https://uidai.gov.in/en/aadhaar-seva-kendra
+- https://uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf
+- https://uidai.gov.in/en/aadhaar-online-services
+
+**Voter ID** — checked 12 Dec 2026:
+
+- https://voters.eci.gov.in/
+- https://voters.eci.gov.in/formspdf/Form_6_English.pdf
+- https://voters.eci.gov.in/formspdf/Form_8_English.pdf
+- https://voters.eci.gov.in/formspdf/Declaration_Form_English.pdf
+- https://www.eci.gov.in/faq/2/12
+- https://voters.eci.gov.in/HomePageFaq
 
 Known caveats:
 
-- Processing time is not published as a fixed number; the app says to check
-  the official site.
-- The official fee page lists ₹2,500 for a 36-page adult passport, while an RPO
-  advisory PDF shows ₹1,500. The app tells users to confirm on the official Fee
-  Calculator.
+- Passport processing time is not published as a fixed number; the app says to
+  check the official site.
+- The official Passport fee page lists ₹2,500 for a 36-page adult passport, while
+  an RPO advisory PDF shows ₹1,500. The app tells users to confirm on the
+  official Fee Calculator.
+- PAN has an Aadhaar-as-PODB conflict and older fee figures. Aadhaar has
+  conflicting ₹75/₹125/₹75 and ₹50/₹100/₹50 fee pages. Voter ID has conflicting
+  replacement-fee pages. Each conflict is shown in the app with the official
+  links, not hidden.
 
 ## Deploy
 
