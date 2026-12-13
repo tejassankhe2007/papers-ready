@@ -2,21 +2,22 @@ import { useMemo, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import {
   AlertTriangle,
-  ArrowLeft,
   CheckCircle2,
   ClipboardList,
   FileQuestion,
-  Printer,
-  RotateCcw,
-  Share2,
 } from 'lucide-react'
+import Breadcrumbs from '../components/Breadcrumbs.jsx'
+import Callout from '../components/Callout.jsx'
 import DocumentItem from '../components/DocumentItem.jsx'
 import HelpPanel from '../components/HelpPanel.jsx'
+import MobileSummaryBar from '../components/MobileSummaryBar.jsx'
 import OfficeInfo from '../components/OfficeInfo.jsx'
 import PrintChecklist from '../components/PrintChecklist.jsx'
 import RejectionTips from '../components/RejectionTips.jsx'
+import SummaryPanel from '../components/SummaryPanel.jsx'
 import TrustPanel from '../components/TrustPanel.jsx'
 import tasks from '../data/tasks.json'
+import { useLanguage } from '../language.js'
 import { buildChecklist, calculateReadiness } from '../utils/buildChecklist.js'
 import {
   buildChecklistStorageKey,
@@ -25,39 +26,50 @@ import {
   readCheckedIds,
   writeCheckedIds,
 } from '../utils/checklistStorage.js'
+import { formatDate } from '../utils/format.js'
 import { buildShareUrl, validateAnswers } from '../utils/shareLink.js'
+
+function Notice({ icon: Icon, title, description, children, action }) {
+  return (
+    <div className="container-page flex flex-col items-center py-20 text-center">
+      <span className="flex h-14 w-14 items-center justify-center rounded-box bg-surface-muted text-ink">
+        <Icon aria-hidden="true" className="h-7 w-7" />
+      </span>
+      <h1 className="mt-5 text-display-sm text-balance">{title}</h1>
+      <p className="mt-2 max-w-md text-secondary">{description}</p>
+      {children}
+      {action && <div className="mt-6">{action}</div>}
+    </div>
+  )
+}
 
 function UnknownTask() {
   return (
-    <div className="container-page flex flex-col items-center py-16 text-center">
-      <FileQuestion aria-hidden="true" className="h-12 w-12 text-primary" />
-      <h1 className="mt-4 font-display text-2xl font-bold text-primary sm:text-3xl">
-        We couldn&apos;t find that service
-      </h1>
-      <p className="mt-3 max-w-md text-slate-600">
-        The link may be wrong, or this service is not available yet.
-      </p>
-      <Link to="/" className="btn-primary mt-6">
-        Back to home
-      </Link>
-    </div>
+    <Notice
+      icon={FileQuestion}
+      title="We couldn't find that service"
+      description="The link may be wrong, or this service is not available yet."
+      action={
+        <Link to="/services" className="btn-primary">
+          Go to services
+        </Link>
+      }
+    />
   )
 }
 
 function NoAnswers({ task }) {
   return (
-    <div className="container-page flex flex-col items-center py-16 text-center">
-      <ClipboardList aria-hidden="true" className="h-12 w-12 text-primary" />
-      <h1 className="mt-4 font-display text-2xl font-bold text-primary sm:text-3xl">
-        Answer a few questions first
-      </h1>
-      <p className="mt-3 max-w-md text-slate-600">
-        We need your answers for {task.name} before we can build your checklist.
-      </p>
-      <Link to={`/task/${task.id}`} className="btn-primary mt-6">
-        Start questions
-      </Link>
-    </div>
+    <Notice
+      icon={ClipboardList}
+      title="Answer a few questions first"
+      description={`We need your answers for ${task.name} before we can build your checklist.`}
+      action={
+        <Link to={`/task/${task.id}/questions`} className="btn-primary">
+          Start questions
+        </Link>
+      }
+    />
   )
 }
 
@@ -68,52 +80,57 @@ function InvalidAnswers({ task, questionIds }) {
     .map((question) => question.label)
 
   return (
-    <div className="container-page flex flex-col items-center py-16 text-center">
-      <AlertTriangle aria-hidden="true" className="h-12 w-12 text-accent-dark" />
-      <h1 className="mt-4 font-display text-2xl font-bold text-primary sm:text-3xl">
-        This link has answers we can&apos;t use
-      </h1>
-      <p className="mt-3 max-w-md text-slate-600">
-        Some answers are missing or are not one of the options for this service.
-        The link may be incomplete, or an option may have changed since it was
-        shared. Answer the questions again and we&apos;ll rebuild the checklist.
-      </p>
+    <Notice
+      icon={AlertTriangle}
+      title="This link has answers we can't use"
+      description="Some answers are missing or are not one of the options for this service. The link may be incomplete, or an option may have changed since it was shared."
+      action={
+        <Link to={`/task/${task.id}/questions`} className="btn-primary">
+          Answer the questions
+        </Link>
+      }
+    >
       {questionLabels.length > 0 && (
-        <div className="mt-4 max-w-md rounded-xl border border-amber-200 bg-amber-50 p-4 text-left text-sm text-amber-900">
-          <p className="font-semibold">Please check:</p>
-          <ul className="mt-1 list-disc space-y-1 pl-5">
-            {questionLabels.map((label) => (
-              <li key={label}>{label}</li>
-            ))}
-          </ul>
+        <div className="mt-5 w-full max-w-md text-left">
+          <Callout variant="risk" title="Please check">
+            <ul className="list-disc space-y-1 pl-4">
+              {questionLabels.map((label) => (
+                <li key={label}>{label}</li>
+              ))}
+            </ul>
+          </Callout>
         </div>
       )}
-      <Link to={`/task/${task.id}`} className="btn-primary mt-6">
-        Answer the questions
-      </Link>
-    </div>
+    </Notice>
   )
 }
 
 function NoMatches({ task }) {
   return (
-    <div className="container-page flex flex-col items-center py-16 text-center">
-      <ClipboardList aria-hidden="true" className="h-12 w-12 text-primary" />
-      <h1 className="mt-4 font-display text-2xl font-bold text-primary sm:text-3xl">
-        No documents matched those answers
-      </h1>
-      <p className="mt-3 max-w-md text-slate-600">
-        Try changing your answers for {task.name} and we&apos;ll rebuild the
-        checklist.
-      </p>
-      <Link to={`/task/${task.id}`} className="btn-primary mt-6">
-        Change answers
-      </Link>
-    </div>
+    <Notice
+      icon={ClipboardList}
+      title="No documents matched those answers"
+      description={`Try changing your answers for ${task.name} and we'll rebuild the checklist.`}
+      action={
+        <Link to={`/task/${task.id}/questions`} className="btn-primary">
+          Change answers
+        </Link>
+      }
+    />
   )
 }
 
+const sectionLinks = [
+  { href: '#documents', label: 'Documents' },
+  { href: '#rejection-heading', label: 'Rejection risks' },
+  { href: '#office-heading', label: 'Office and fees' },
+  { href: '#trust-heading', label: 'Sources' },
+]
+
 function ChecklistView({ task, answers, documents, storageKey }) {
+  const { lang, t } = useLanguage()
+  const displayName =
+    lang === 'hi' ? (task.nameHi ?? task.name) : task.name
   const navigate = useNavigate()
   const [state, setState] = useState(() => {
     const storage = getBrowserStorage()
@@ -157,6 +174,10 @@ function ChecklistView({ task, answers, documents, storageKey }) {
       ),
     [task, answers],
   )
+  const verified = formatDate(task.lastVerified)
+  const hasUnverified =
+    Array.isArray(task.unverified) && task.unverified.length > 0
+  const sourceUrl = task.sources?.[0]?.url ?? task.officialLink
 
   function toggleDocument(documentId) {
     const nextChecked = checkedSet.has(documentId)
@@ -169,7 +190,7 @@ function ChecklistView({ task, answers, documents, storageKey }) {
 
   function startOver() {
     clearCheckedIds(getBrowserStorage(), storageKey)
-    navigate(`/task/${task.id}`)
+    navigate(`/task/${task.id}/questions`)
   }
 
   async function copyShareLink() {
@@ -241,209 +262,186 @@ function ChecklistView({ task, answers, documents, storageKey }) {
 
   return (
     <>
-      <div className="container-page max-w-3xl py-8 sm:py-12 print:hidden">
-        <Link
-          to="/"
-          className="inline-flex min-h-touch items-center gap-2 rounded-lg px-2 text-sm font-semibold text-slate-600 hover:bg-slate-100 hover:text-primary"
-        >
-          <ArrowLeft aria-hidden="true" className="h-4 w-4" />
-          Back to home
-        </Link>
+      <div className="bg-page pb-28 print:hidden lg:pb-0">
+        <section className="border-b border-hairline bg-surface print:hidden">
+          <div className="container-page py-8 sm:py-10">
+            <Breadcrumbs
+              items={[
+                { label: t('Home'), to: '/' },
+                { label: t('Services'), to: '/services' },
+                { label: displayName, to: `/task/${task.id}` },
+                { label: t('Checklist') },
+              ]}
+            />
 
-        <div className="mt-6">
-          <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-            {task.name}
-          </p>
-          <h1 className="mt-1 font-display text-2xl font-bold leading-tight text-primary sm:text-3xl">
-            Your document checklist
-          </h1>
-          <p className="mt-2 max-w-2xl text-slate-600">
-            Tick each document you already have. Your ticks are saved only in this
-            browser.
-          </p>
-        </div>
+            <div className="mt-3 flex flex-wrap items-start justify-between gap-4">
+              <div className="max-w-2xl">
+                <h1 className="animate-up-fast text-display-md text-balance">
+                  {t('Your checklist for')} {displayName}
+                </h1>
+                {lang === 'en' && task.nameHi && (
+                  <p
+                    className="mt-2 font-devanagari text-base text-secondary"
+                    lang="hi"
+                  >
+                    {task.nameHi}
+                  </p>
+                )}
+              </div>
 
-        <ul className="mt-4 flex flex-wrap gap-2" aria-label="Your answers">
-          {task.questions.map((question) => {
-            const option = question.options.find(
-              (item) => item.value === answers[question.id],
-            )
-
-            if (!option) return null
-
-            return (
-              <li
-                key={question.id}
-                title={question.label}
-                className="rounded-full bg-white px-3 py-1 text-sm font-medium text-slate-600 ring-1 ring-slate-200"
-              >
-                {option.label}
-              </li>
-            )
-          })}
-        </ul>
-
-        <section className="card mt-6" aria-labelledby="readiness-heading">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <h2
-                id="readiness-heading"
-                className="font-display text-lg font-bold text-primary"
-              >
-                Your readiness
-              </h2>
-              <p className="mt-1 text-sm text-slate-600">
-                <span aria-live="polite" className="font-semibold text-slate-900">
-                  {percent}% ready
+              {hasUnverified ? (
+                <span className="badge-warn animate-pop [animation-delay:150ms] [animation-duration:300ms]">
+                  <AlertTriangle aria-hidden="true" className="h-3.5 w-3.5" />
+                  {t('Needs a check')}{verified ? ` · ${verified}` : ''}
                 </span>
-                {' · '}
-                {checkedCount} of {totalCount} documents ticked
-              </p>
+              ) : (
+                <span className="badge-success animate-pop [animation-delay:150ms] [animation-duration:300ms]">
+                  <CheckCircle2 aria-hidden="true" className="h-3.5 w-3.5" />
+                  {verified
+                    ? `${t('Verified')} · ${verified}`
+                    : t('Not yet verified')}
+                </span>
+              )}
             </div>
 
-            {isReady && (
-              <span className="inline-flex min-h-touch items-center gap-2 rounded-full bg-success-light px-4 py-2 text-sm font-bold text-success">
-                <CheckCircle2 aria-hidden="true" className="h-5 w-5" />
-                Ready to go
+            <div className="mt-5 flex flex-wrap items-center gap-2">
+              <span className="text-xs font-medium text-secondary">
+                {t('Your answers')}
               </span>
-            )}
-          </div>
+              {task.questions.map((question, index) => {
+                const option = question.options.find(
+                  (item) => item.value === answers[question.id],
+                )
 
-          <div
-            className="mt-4 h-3 overflow-hidden rounded-full bg-slate-200"
-            role="progressbar"
-            aria-valuemin={0}
-            aria-valuemax={100}
-            aria-valuenow={percent}
-            aria-valuetext={`${percent}% ready`}
-            aria-label="Checklist readiness"
-          >
-            <div
-              className={`h-full rounded-full transition-all duration-500 motion-reduce:transition-none ${
-                isReady ? 'bg-success' : 'bg-primary'
-              }`}
-              style={{ width: `${percent}%` }}
-            />
-          </div>
-        </section>
+                if (!option) return null
 
-        {storageWarning && (
-          <div
-            role="status"
-            className="mt-4 flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900"
-          >
-            <AlertTriangle
-              aria-hidden="true"
-              className="mt-0.5 h-5 w-5 shrink-0"
-            />
-            <p>
-              We couldn&apos;t load or save your ticks in this browser. You can
-              still use the checklist, but progress may be lost when you refresh.
-            </p>
-          </div>
-        )}
-
-        <section className="mt-8" aria-labelledby="documents-heading">
-          <div className="flex flex-wrap items-end justify-between gap-2">
-            <h2
-              id="documents-heading"
-              className="font-display text-xl font-bold text-primary"
-            >
-              Documents to carry
-            </h2>
-            <p className="text-sm font-semibold text-slate-600">
-              {checkedCount} of {totalCount} ready
-            </p>
-          </div>
-
-          <ul className="mt-4 space-y-3">
-            {documents.map((document) => (
-              <DocumentItem
-                key={document.id}
-                document={document}
-                isChecked={checkedSet.has(document.id)}
-                onToggle={toggleDocument}
-                sourceLabelByUrl={sourceLabelByUrl}
-                officialLink={task.officialLink}
-              />
-            ))}
-          </ul>
-        </section>
-
-        <RejectionTips
-          tips={task.rejectionTips}
-          sourceLabelByUrl={sourceLabelByUrl}
-          officialLink={task.officialLink}
-        />
-
-        <OfficeInfo task={task} sourceLabelByUrl={sourceLabelByUrl} />
-
-        <HelpPanel task={task} />
-
-        <TrustPanel task={task} />
-
-        <div className="mt-8 border-t border-slate-200 pt-6">
-          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <button
-              type="button"
-              onClick={shareChecklist}
-              className="btn-primary"
-            >
-              <Share2 aria-hidden="true" className="h-4 w-4" />
-              Share checklist
-            </button>
-            <button
-              type="button"
-              onClick={() => window.print()}
-              className="btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50"
-            >
-              <Printer aria-hidden="true" className="h-4 w-4" />
-              Print / Save as PDF
-            </button>
-            <button
-              type="button"
-              onClick={startOver}
-              className="btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50"
-            >
-              <RotateCcw aria-hidden="true" className="h-4 w-4" />
-              Start over
-            </button>
-          </div>
-          <p className="mt-3 text-sm text-slate-500">
-            The link contains only your answers, never personal documents.
-            Ticks stay on this device.
-          </p>
-          {shareState.status && (
-            <p
-              role="status"
-              aria-live="polite"
-              className={`mt-2 text-sm font-semibold ${
-                shareState.isError ? 'text-amber-800' : 'text-success'
-              }`}
-            >
-              {shareState.status}
-            </p>
-          )}
-          {shareState.manualUrl && (
-            <div className="mt-2">
-              <label
-                htmlFor="share-link"
-                className="text-sm font-semibold text-slate-700"
+                return (
+                  <span
+                    key={question.id}
+                    title={question.label}
+                    style={{ animationDelay: `${index * 30}ms` }}
+                    className="badge-neutral animate-pop [animation-duration:300ms]"
+                  >
+                    {lang === 'hi'
+                      ? (option.labelHi ?? option.label)
+                      : option.label}
+                  </span>
+                )
+              })}
+              <Link
+                to={`/task/${task.id}/questions`}
+                className="link-quiet ml-1 text-sm"
               >
-                Share link
-              </label>
-              <input
-                id="share-link"
-                readOnly
-                value={shareState.manualUrl}
-                onFocus={(event) => event.currentTarget.select()}
-                onClick={(event) => event.currentTarget.select()}
-                className="mt-1 min-h-touch w-full rounded-xl border border-slate-300 bg-white px-3 text-sm text-slate-800"
-              />
+                {t('Change answers')}
+              </Link>
             </div>
-          )}
+          </div>
+        </section>
+
+        <nav
+          aria-label={t('Checklist sections')}
+          className="sticky top-16 z-30 border-b border-hairline bg-surface/95 backdrop-blur print:hidden sm:static"
+        >
+          <div className="container-page flex items-center gap-1 overflow-x-auto py-1">
+            {sectionLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="inline-flex min-h-touch shrink-0 items-center rounded-pill px-3 text-sm tracking-[-0.02em] text-secondary transition-colors duration-300 ease-gsd hover:bg-surface-muted hover:text-ink"
+              >
+                {t(link.label)}
+              </a>
+            ))}
+          </div>
+        </nav>
+
+        <div className="container-page grid gap-8 py-8 sm:py-10 lg:grid-cols-[minmax(0,1fr)_21rem] lg:gap-10">
+          <div className="min-w-0 space-y-10">
+            <section id="documents" aria-labelledby="documents-heading">
+              <div className="flex flex-wrap items-end justify-between gap-2">
+                <h2
+                  id="documents-heading"
+                  className="text-display-sm text-balance"
+                >
+                  {t('Documents to carry')}
+                </h2>
+                <p className="text-sm font-medium text-secondary">
+                  {checkedCount} / {totalCount} {t('ready')}
+                </p>
+              </div>
+
+              {storageWarning && (
+                <Callout
+                  variant="risk"
+                  title="Ticks may not be saved"
+                  className="mt-4 animate-pop [animation-duration:300ms]"
+                >
+                  <p>
+                    We couldn&apos;t load or save your ticks in this browser.
+                    You can still use the checklist, but progress may be lost
+                    when you refresh.
+                  </p>
+                </Callout>
+              )}
+
+              <ul className="mt-4 space-y-3">
+                {documents.map((document, index) => (
+                  <DocumentItem
+                    key={document.id}
+                    document={document}
+                    isChecked={checkedSet.has(document.id)}
+                    onToggle={toggleDocument}
+                    sourceLabelByUrl={sourceLabelByUrl}
+                    officialLink={task.officialLink}
+                    index={index}
+                  />
+                ))}
+              </ul>
+            </section>
+
+            <RejectionTips
+              tips={task.rejectionTips}
+              sourceLabelByUrl={sourceLabelByUrl}
+              officialLink={task.officialLink}
+            />
+
+            <OfficeInfo task={task} sourceLabelByUrl={sourceLabelByUrl} />
+
+            <HelpPanel task={task} />
+
+            <TrustPanel task={task} />
+          </div>
+
+          <aside className="checklist-aside">
+            <SummaryPanel
+              percent={percent}
+              checkedCount={checkedCount}
+              totalCount={totalCount}
+              isReady={isReady}
+              verified={verified}
+              hasUnverified={hasUnverified}
+              fee={task.fee}
+              processing={task.processingTime}
+              sourceUrl={sourceUrl}
+              shareState={shareState}
+              onShare={shareChecklist}
+              onPrint={() => window.print()}
+              onStartOver={startOver}
+            />
+          </aside>
         </div>
       </div>
+
+      <MobileSummaryBar
+        percent={percent}
+        checkedCount={checkedCount}
+        totalCount={totalCount}
+        status={shareState.status}
+        isError={shareState.isError}
+        onShare={shareChecklist}
+        onPrint={() => window.print()}
+      />
+
       <PrintChecklist
         task={task}
         answers={answers}

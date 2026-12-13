@@ -1,11 +1,12 @@
 import {
   Banknote,
-  ChevronDown,
   Clock,
   ExternalLink,
   MapPin,
   ShieldCheck,
 } from 'lucide-react'
+import Accordion from './Accordion.jsx'
+import { factText } from '../utils/format.js'
 
 function OfficeInfo({ task, sourceLabelByUrl }) {
   const fee =
@@ -23,66 +24,55 @@ function OfficeInfo({ task, sourceLabelByUrl }) {
     : null
 
   return (
-    <section className="mt-8" aria-labelledby="office-heading">
-      <h2
-        id="office-heading"
-        className="font-display text-xl font-bold text-primary"
-      >
-        Office info
+    <section aria-labelledby="office-heading">
+      <h2 id="office-heading" className="text-display-sm text-balance">
+        Office and fees
       </h2>
-      <p className="mt-1 text-sm text-slate-600">
+      <p className="mt-1 text-sm leading-relaxed text-secondary">
         Where to apply and what to expect. Confirm current details on the
         official site.
       </p>
 
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
-        <div className="card">
-          <h3 className="flex items-center gap-2 font-semibold text-slate-900">
-            <MapPin aria-hidden="true" className="h-5 w-5 text-primary" />
+        <div className="card" data-reveal>
+          <h3 className="flex items-center gap-2 font-medium text-ink">
+            <MapPin aria-hidden="true" className="h-5 w-5 text-ink" />
             Where to apply
           </h3>
-          <p className="mt-2 text-sm leading-relaxed text-slate-600">
+          <p className="mt-2 text-sm leading-relaxed text-secondary">
             {task.whereToApply ||
               'Check the official site for where to apply.'}
           </p>
         </div>
 
-        <div className="card">
-          <h3 className="flex items-center gap-2 font-semibold text-slate-900">
-            <Banknote aria-hidden="true" className="h-5 w-5 text-primary" />
+        <div className="card" data-reveal style={{ '--d': '40ms' }}>
+          <h3 className="flex items-center gap-2 font-medium text-ink">
+            <Banknote aria-hidden="true" className="h-5 w-5 text-ink" />
             Fee
           </h3>
-          <p className="mt-2 text-sm leading-relaxed text-slate-600">
-            {fee.summary || 'Check the official site for the current fee.'}
+          <p className="mt-2 text-sm leading-relaxed text-secondary">
+            {factText(task.fee) ||
+              'Check the official site for the current fee.'}
           </p>
 
           {feeRows.length > 0 && (
-            <details className="group mt-3">
-              <summary className="flex min-h-touch cursor-pointer list-none items-center justify-between gap-2 rounded-lg text-sm font-semibold text-primary hover:text-primary-dark [&::-webkit-details-marker]:hidden">
-                <span>View fee table</span>
-                <ChevronDown
-                  aria-hidden="true"
-                  className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180"
-                />
-              </summary>
-              <ul className="mt-2 divide-y divide-slate-100 rounded-xl border border-slate-200">
+            <Accordion title="View fee table" className="mt-3">
+              <ul className="divide-y divide-hairline rounded-field border border-hairline">
                 {feeRows.map((row) => (
                   <li
                     key={row.category}
-                    className="flex flex-col gap-1 px-3 py-2 text-sm sm:flex-row sm:items-start sm:justify-between sm:gap-3"
+                    className="flex flex-col gap-1 px-3 py-2 sm:flex-row sm:items-start sm:justify-between sm:gap-3"
                   >
-                    <span className="text-slate-600">{row.category}</span>
-                    <span className="font-semibold text-slate-900">
-                      {row.amount}
-                    </span>
+                    <span>{row.category}</span>
+                    <span className="font-medium text-ink">{row.amount}</span>
                   </li>
                 ))}
               </ul>
-            </details>
+            </Accordion>
           )}
 
           {fee.note && (
-            <p className="mt-3 text-xs leading-relaxed text-slate-500">
+            <p className="mt-3 text-xs leading-relaxed text-muted">
               {fee.note}
             </p>
           )}
@@ -91,7 +81,7 @@ function OfficeInfo({ task, sourceLabelByUrl }) {
               href={fee.source}
               target="_blank"
               rel="noreferrer"
-              className="mt-2 inline-flex min-h-touch items-center gap-1 text-sm font-semibold text-primary underline underline-offset-2"
+              className="link-quiet mt-2 inline-flex min-h-touch items-center gap-1 text-sm"
             >
               {feeSourceLabel}
               <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
@@ -99,17 +89,17 @@ function OfficeInfo({ task, sourceLabelByUrl }) {
           )}
         </div>
 
-        <div className="card">
-          <h3 className="flex items-center gap-2 font-semibold text-slate-900">
-            <Clock aria-hidden="true" className="h-5 w-5 text-primary" />
+        <div className="card" data-reveal style={{ '--d': '80ms' }}>
+          <h3 className="flex items-center gap-2 font-medium text-ink">
+            <Clock aria-hidden="true" className="h-5 w-5 text-ink" />
             Processing time
           </h3>
-          <p className="mt-2 text-sm leading-relaxed text-slate-600">
-            {processing.summary ||
+          <p className="mt-2 text-sm leading-relaxed text-secondary">
+            {factText(task.processingTime) ||
               'Check the official site for current timelines.'}
           </p>
           {processing.note && (
-            <p className="mt-3 text-xs leading-relaxed text-slate-500">
+            <p className="mt-3 text-xs leading-relaxed text-muted">
               {processing.note}
             </p>
           )}
@@ -118,7 +108,7 @@ function OfficeInfo({ task, sourceLabelByUrl }) {
               href={processing.source}
               target="_blank"
               rel="noreferrer"
-              className="mt-2 inline-flex min-h-touch items-center gap-1 text-sm font-semibold text-primary underline underline-offset-2"
+              className="link-quiet mt-2 inline-flex min-h-touch items-center gap-1 text-sm"
             >
               {processingSourceLabel}
               <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
@@ -126,12 +116,12 @@ function OfficeInfo({ task, sourceLabelByUrl }) {
           )}
         </div>
 
-        <div className="card">
-          <h3 className="flex items-center gap-2 font-semibold text-slate-900">
-            <ShieldCheck aria-hidden="true" className="h-5 w-5 text-primary" />
+        <div className="card" data-reveal style={{ '--d': '120ms' }}>
+          <h3 className="flex items-center gap-2 font-medium text-ink">
+            <ShieldCheck aria-hidden="true" className="h-5 w-5 text-ink" />
             Official website
           </h3>
-          <p className="mt-2 text-sm leading-relaxed text-slate-600">
+          <p className="mt-2 text-sm leading-relaxed text-secondary">
             Always confirm the latest fee, documents and timelines before you
             visit.
           </p>
@@ -140,7 +130,7 @@ function OfficeInfo({ task, sourceLabelByUrl }) {
               href={task.officialLink}
               target="_blank"
               rel="noreferrer"
-              className="btn-primary mt-4 w-full sm:w-auto"
+              className="btn-secondary mt-4 w-full sm:w-auto"
             >
               Open official site
               <ExternalLink aria-hidden="true" className="h-4 w-4" />

@@ -4,20 +4,20 @@ function RejectionTips({ tips, sourceLabelByUrl, officialLink }) {
   if (!Array.isArray(tips) || tips.length === 0) return null
 
   return (
-    <section className="mt-8" aria-labelledby="rejection-heading">
-      <div className="flex items-center gap-3">
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-risk-light text-risk">
+    <section aria-labelledby="rejection-heading">
+      <div className="flex items-start gap-3" data-reveal>
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-box bg-risk-tint text-risk">
           <AlertTriangle aria-hidden="true" className="h-5 w-5" />
         </span>
         <div>
           <h2
             id="rejection-heading"
-            className="font-display text-xl font-bold text-primary"
+            className="text-display-sm text-balance"
           >
-            Rejection Risk
+            Rejection risks
           </h2>
-          <p className="text-sm text-slate-600">
-            The top reasons applications get sent back — and how to avoid them.
+          <p className="mt-1 text-sm leading-relaxed text-secondary">
+            The top reasons applications get sent back, and how to avoid them.
           </p>
         </div>
       </div>
@@ -32,33 +32,37 @@ function RejectionTips({ tips, sourceLabelByUrl, officialLink }) {
           return (
             <li
               key={tip.title}
-              className="rounded-2xl border border-risk/20 bg-white p-4"
+              data-reveal
+              style={{ '--d': `${Math.min(index, 5) * 70}ms` }}
+              className="rounded-card border border-y-hairline border-r-hairline border-l-4 border-l-risk bg-surface p-4 shadow-sm sm:p-5"
             >
               <div className="flex items-start gap-3">
                 <span
                   aria-hidden="true"
-                  className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-risk-light text-sm font-bold text-risk"
+                  className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-risk-tint font-display text-sm text-risk"
                 >
                   {index + 1}
                 </span>
+
                 <div className="min-w-0 flex-1">
-                  <h3 className="font-semibold text-slate-900">{tip.title}</h3>
-                  <p className="mt-1 text-sm leading-relaxed text-slate-600">
-                    <span className="font-semibold text-slate-800">Fix: </span>
+                  <h3 className="font-display text-lg tracking-[-0.03em] text-ink">
+                    {tip.title}
+                  </h3>
+
+                  <div className="mt-2 rounded-field bg-risk-tint p-3 text-sm leading-relaxed text-ink">
+                    <span className="font-medium">How to fix: </span>
                     {tip.fix}
-                  </p>
+                  </div>
+
                   {sourceHref && (
                     <a
                       href={sourceHref}
                       target="_blank"
                       rel="noreferrer"
-                      className="mt-1 inline-flex min-h-touch items-center gap-1 text-sm font-semibold text-primary underline underline-offset-2"
+                      className="link-quiet mt-1 inline-flex min-h-touch items-center gap-1 text-sm"
                     >
                       {sourceLabel}
-                      <ExternalLink
-                        aria-hidden="true"
-                        className="h-3.5 w-3.5"
-                      />
+                      <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
                     </a>
                   )}
                 </div>

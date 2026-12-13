@@ -1,0 +1,302 @@
+import { createContext, useContext } from 'react'
+
+export const STORAGE_KEY = 'papers-ready-lang'
+
+/**
+ * English source strings are the lookup keys. Anything missing falls back to
+ * English, so a half-translated screen never loses information.
+ */
+export const hindi = {
+  // Chrome
+  'Main navigation': 'मुख्य नेविगेशन',
+  'Mobile navigation': 'मोबाइल नेविगेशन',
+  'Main menu': 'मुख्य मेन्यू',
+  'Papers Ready, home': 'Papers Ready, होम',
+  'Open menu': 'मेन्यू खोलें',
+  'Close menu': 'मेन्यू बंद करें',
+  Language: 'भाषा',
+  Home: 'होम',
+  Services: 'सेवाएँ',
+  'How it works': 'यह कैसे काम करता है',
+  Sources: 'स्रोत',
+  About: 'परिचय',
+  Learn: 'जानें',
+  Legal: 'कानूनी',
+  'Privacy and disclaimer': 'गोपनीयता और अस्वीकरण',
+  Privacy: 'गोपनीयता',
+  Read: 'पढ़ें',
+  See: 'देखें',
+  GitHub: 'GitHub',
+
+  // Footer
+  'Answer a few questions and get the exact document checklist for Indian government services.':
+    'कुछ सवालों के जवाब दें और भारतीय सरकारी सेवाओं के लिए दस्तावेज़ों की सही सूची पाएँ।',
+  'Guidance tool, not an official service.':
+    'मार्गदर्शन उपकरण, कोई सरकारी सेवा नहीं।',
+  '© 2026 Papers Ready. Built for Rack It Up 2026.':
+    '© 2026 Papers Ready. Rack It Up 2026 के लिए बनाया गया।',
+  'Data last verified': 'डेटा अंतिम बार जाँचा गया',
+  'Always confirm details on the official website.':
+    'विवरण हमेशा आधिकारिक वेबसाइट पर जाँचें।',
+
+  // Common actions and labels
+  'Choose a service': 'सेवा चुनें',
+  'Change answers': 'जवाब बदलें',
+  'Check another service': 'दूसरी सेवा देखें',
+  'Go to services': 'सेवाओं पर जाएँ',
+  'Go home': 'होम पर जाएँ',
+  'Share checklist': 'सूची साझा करें',
+  'Print / Save as PDF': 'प्रिंट / PDF सेव करें',
+  'Start over': 'फिर से शुरू करें',
+  Share: 'साझा करें',
+  Details: 'विवरण',
+  'Official source': 'आधिकारिक स्रोत',
+  'Official website': 'आधिकारिक वेबसाइट',
+  Required: 'ज़रूरी',
+  'If applicable': 'लागू हो तो',
+  'Needs a check': 'जाँच बाकी',
+  Verified: 'सत्यापित',
+  'Coming soon': 'जल्द आ रहा है',
+  'Awaiting verification': 'सत्यापन बाकी',
+  'Ready to go': 'तैयार',
+  'Your readiness': 'आपकी तैयारी',
+  'Tick what you already have. Ticks stay in this browser.':
+    'जो आपके पास है उस पर टिक लगाएँ। टिक इसी ब्राउज़र में रहते हैं।',
+  'documents ready': 'दस्तावेज़ तैयार',
+  'of': 'में से',
+  'ready': 'तैयार',
+  'complete': 'पूर्ण',
+  'Office and fees': 'कार्यालय और शुल्क',
+  Fee: 'शुल्क',
+  'Processing time': 'प्रक्रिया का समय',
+  'Share link': 'साझा लिंक',
+  'Alternatives and sources': 'विकल्प और स्रोत',
+  "What if I don't have it?": 'अगर यह नहीं है तो?',
+  'Accepted alternatives': 'स्वीकार्य विकल्प',
+  'accepted alternatives': 'स्वीकार्य विकल्प',
+  'What if you do not have it': 'अगर यह नहीं है तो',
+  'Only alternatives listed by the official source are shown.':
+    'केवल आधिकारिक स्रोत में दिए गए विकल्प दिखाए जाते हैं।',
+  'Check the official site for accepted alternatives.':
+    'स्वीकार्य विकल्पों के लिए आधिकारिक साइट देखें।',
+  'Guidance only. Confirm fees and rules on the official site.':
+    'केवल मार्गदर्शन। शुल्क और नियम आधिकारिक साइट पर पुष्टि करें।',
+  'Some details still need a check.': 'कुछ विवरणों की अभी जाँच बाकी है।',
+  'Last verified': 'अंतिम सत्यापन',
+  Checked: 'जाँचा गया',
+  'Not yet verified': 'अभी सत्यापित नहीं',
+  'Check the official site': 'आधिकारिक साइट देखें',
+  'Your checklist for': 'आपकी चेकलिस्ट:',
+  'Your answers': 'आपके जवाब',
+  Checklist: 'चेकलिस्ट',
+  Documents: 'दस्तावेज़',
+  'Rejection risks': 'अस्वीकृति के जोखिम',
+  'Documents to carry': 'साथ ले जाने वाले दस्तावेज़',
+  'Checklist sections': 'चेकलिस्ट के भाग',
+  'Print or save as PDF': 'प्रिंट करें या PDF सेव करें',
+
+  // Home
+  'Official sources only': 'केवल आधिकारिक स्रोत',
+  'Every requirement traces back to a government page, and the link stays on the checklist.':
+    'हर शर्त किसी सरकारी पेज से जुड़ी है, और लिंक सूची पर ही रहता है।',
+  'Guidance, not an official service': 'मार्गदर्शन, कोई सरकारी सेवा नहीं',
+  'Know which documents to carry before you go to the office.':
+    'दफ़्तर जाने से पहले जानें कि कौन-से दस्तावेज़ साथ ले जाने हैं।',
+  'Answer a few questions and get your checklist, with official sources and the date we last checked them.':
+    'कुछ सवालों के जवाब दें और अपनी चेकलिस्ट पाएँ — आधिकारिक स्रोतों और अंतिम जाँच की तारीख़ के साथ।',
+  'Find a service': 'सेवा खोजें',
+  'Search a service — Passport, PAN, Driving Licence':
+    'सेवा खोजें — पासपोर्ट, पैन, ड्राइविंग लाइसेंस',
+  'Clear search': 'खोज साफ़ करें',
+  'Check my documents': 'मेरे दस्तावेज़ देखें',
+  'How we verify': 'हम कैसे जाँचते हैं',
+  'Last verified date on every checklist':
+    'हर चेकलिस्ट पर अंतिम जाँच की तारीख़',
+  'Nothing stored on a server': 'सर्वर पर कुछ भी सेव नहीं होता',
+  'Popular services': 'लोकप्रिय सेवाएँ',
+  'The checks people start with most often. Every checklist is built from official sources.':
+    'सबसे अधिक शुरू की जाने वाली सेवाएँ। हर चेकलिस्ट आधिकारिक स्रोतों से बनती है।',
+  'View all services': 'सभी सेवाएँ देखें',
+  'Three steps, about two minutes, no account.':
+    'तीन चरण, लगभग दो मिनट, कोई खाता नहीं।',
+  'Read the full method': 'पूरा तरीक़ा पढ़ें',
+  'What you get': 'आपको क्या मिलता है',
+  'A checklist you can trust and take with you — not a generic list.':
+    'भरोसेमंद चेकलिस्ट जो साथ ले जा सकें — कोई सामान्य सूची नहीं।',
+  'Ready to check your documents?': 'अपने दस्तावेज़ जाँचने के लिए तैयार?',
+  'Start with one service. Your answers build the checklist and stay in your browser.':
+    'एक सेवा से शुरू करें। आपके जवाब सूची बनाते हैं और आपके ब्राउज़र में ही रहते हैं।',
+
+  // Home steps
+  'Answer a few questions': 'कुछ सवालों के जवाब दें',
+  'Pick the government service you are preparing for.':
+    'जिस सरकारी सेवा की तैयारी कर रहे हैं उसे चुनें।',
+  'Tell us your situation with simple, one-tap answers.':
+    'एक टैप वाले आसान जवाबों से अपनी स्थिति बताएँ।',
+  'Get your checklist': 'अपनी चेकलिस्ट पाएँ',
+  'See exactly which documents to carry, why each one matters and what to do if it is missing.':
+    'देखें कि कौन-से दस्तावेज़ ले जाने हैं, हर एक क्यों ज़रूरी है और अगर वह न हो तो क्या करें।',
+
+  // Home benefits
+  'Source link on every item': 'हर मद पर स्रोत लिंक',
+  'Each requirement points to the official government page it came from.':
+    'हर शर्त उस आधिकारिक सरकारी पेज से जुड़ी है जहाँ से वह आई।',
+  'Last verified date': 'अंतिम जाँच की तारीख़',
+  'Every checklist shows the date we last checked the rules.':
+    'हर चेकलिस्ट पर वह तारीख़ दिखती है जब हमने नियम अंतिम बार जाँचे।',
+  'If a document is missing': 'अगर कोई दस्तावेज़ न हो',
+  'Accepted alternatives and common rejection reasons, in plain language.':
+    'स्वीकार्य विकल्प और अस्वीकृति के आम कारण, सरल भाषा में।',
+  'Printable and shareable': 'प्रिंट और साझा करने योग्य',
+  'Print a compact PDF or share the checklist as a link. No account needed.':
+    'छोटा PDF प्रिंट करें या सूची को लिंक से साझा करें। खाता ज़रूरी नहीं।',
+
+  // How it works
+  'A short method, built around official sources and honest dates. Every checklist follows the same six steps.':
+    'आधिकारिक स्रोतों और ईमानदार तारीख़ों पर आधारित एक छोटा तरीक़ा। हर चेकलिस्ट इन्हीं छह चरणों से बनती है।',
+  'Latest check': 'अंतिम जाँच',
+  'A checklist is only useful if you can see where each rule came from. This is the method behind every list on Papers Ready.':
+    'सूची तभी उपयोगी है जब दिखे कि हर नियम कहाँ से आया। Papers Ready की हर सूची इसी तरीक़े से बनती है।',
+  'Find the official page': 'आधिकारिक पेज खोजें',
+  'We start on the government website that publishes the service requirements, not on forums, blogs or social posts.':
+    'हम उस सरकारी वेबसाइट से शुरू करते हैं जो सेवा की शर्तें प्रकाशित करती है — फ़ोरम, ब्लॉग या सोशल पोस्ट से नहीं।',
+  'Record the rules with sources': 'नियम स्रोतों के साथ दर्ज करें',
+  'Documents, fees, forms and timelines are written down with a link to the page each rule came from.':
+    'दस्तावेज़, शुल्क, फ़ॉर्म और समय-सीमा उस पेज के लिंक के साथ लिखे जाते हैं जहाँ से नियम मिला।',
+  'Turn conditions into questions': 'शर्तों को सवालों में बदलें',
+  'Only details that change your document list become questions: application type, age, address situation and similar.':
+    'सिर्फ़ वे बातें सवाल बनती हैं जो दस्तावेज़ों की सूची बदलती हैं: आवेदन का प्रकार, उम्र, पते की स्थिति और ऐसी ही बातें।',
+  'Map every document': 'हर दस्तावेज़ को जोड़ें',
+  'Each item keeps its reason, the alternatives the official source accepts, and a plain answer to “what if I do not have it?”.':
+    'हर मद के साथ उसका कारण, आधिकारिक स्रोत में स्वीकार किए गए विकल्प और “अगर यह नहीं है तो क्या करें?” का सरल जवाब रहता है।',
+  'Mark what is still unclear': 'जो साफ़ नहीं है उसे चिह्नित करें',
+  'If a detail cannot be confirmed, it is listed as “Needs a check” instead of being guessed or hidden.':
+    'अगर कोई बात पक्की नहीं की जा सकती, तो उसे अनुमान लगाने या छिपाने के बजाय “जाँच बाकी” बताया जाता है।',
+  'Date the check': 'जाँच की तारीख़ लिखें',
+  'Every service shows the date it was last checked, so you can judge how fresh the guidance is.':
+    'हर सेवा पर वह तारीख़ दिखती है जब उसे अंतिम बार जाँचा गया, ताकि आप समझ सकें कि जानकारी कितनी नई है।',
+  'What this tool does not do': 'यह उपकरण क्या नहीं करता',
+  'It does not replace the official website.':
+    'यह आधिकारिक वेबसाइट की जगह नहीं लेता।',
+  'It does not check your actual documents.':
+    'यह आपके असली दस्तावेज़ों की जाँच नहीं करता।',
+  'It does not store anything on a server.':
+    'यह सर्वर पर कुछ भी सेव नहीं करता।',
+  'Common questions': 'आम सवाल',
+  'Each service page shows its own last-checked date and any open items.':
+    'हर सेवा पेज अपनी अंतिम जाँच की तारीख़ और खुली बातें दिखाता है।',
+
+  // How it works FAQ
+  'Is my data stored?': 'क्या मेरा डेटा सेव होता है?',
+  'No. Your answers stay in the link and your ticks stay in this browser. Nothing is sent to a server, and there is no account.':
+    'नहीं। आपके जवाब लिंक में रहते हैं और टिक इसी ब्राउज़र में। कुछ भी सर्वर पर नहीं भेजा जाता और कोई खाता नहीं है।',
+  'Is this an official service?': 'क्या यह सरकारी सेवा है?',
+  'No. Papers Ready is independent guidance. Apply and pay only through the official government website.':
+    'नहीं। Papers Ready एक स्वतंत्र मार्गदर्शन उपकरण है। आवेदन करें और भुगतान केवल आधिकारिक सरकारी वेबसाइट पर करें।',
+  'How are the checklists verified?': 'चेकलिस्ट कैसे सत्यापित होती हैं?',
+  'Each service is built from official government pages, with a source link for every requirement. The last checked date is shown on the page, and anything still open is marked “Needs a check”.':
+    'हर सेवा आधिकारिक सरकारी पेजों से बनती है, और हर शर्त के साथ स्रोत लिंक रहता है। पेज पर अंतिम जाँच की तारीख़ दिखती है, और जो बात अभी खुली है उसे “जाँच बाकी” बताया जाता है।',
+  'What if the rules change?': 'अगर नियम बदल जाएँ तो?',
+  'Fees, forms and timelines can change. The official website always takes priority, so confirm the current details there before you apply or visit an office.':
+    'शुल्क, फ़ॉर्म और समय-सीमा बदल सकते हैं। आधिकारिक वेबसाइट हमेशा प्राथमिक है, इसलिए आवेदन या दफ़्तर जाने से पहले वहाँ मौजूदा विवरण जाँचें।',
+  'Does it cover every state?': 'क्या यह हर राज्य को कवर करता है?',
+  'Not yet. It covers the five services listed on the Services page. State or local office rules can differ, so confirm with your office before travelling.':
+    'अभी नहीं। इसमें सेवाएँ पेज पर दी गई पाँच सेवाएँ शामिल हैं। राज्य या स्थानीय दफ़्तर के नियम अलग हो सकते हैं, इसलिए यात्रा से पहले अपने दफ़्तर से पुष्टि करें।',
+
+  // Sources
+  'Sources and verification': 'स्रोत और सत्यापन',
+  'Every checklist is built from official government websites. The last verified date is the day we checked that service against its source.':
+    'हर चेकलिस्ट आधिकारिक सरकारी वेबसाइटों से बनती है। अंतिम सत्यापन की तारीख़ वह दिन है जब हमने उस सेवा को उसके स्रोत से जाँचा।',
+  'What we checked': 'हमने क्या जाँचा',
+  'A date is not a promise that the rules will not change. Anything still open is listed in the “Not yet verified” column, and the official website always takes priority.':
+    'तारीख़ यह वादा नहीं है कि नियम नहीं बदलेंगे। जो बात अभी खुली है वह “अभी सत्यापित नहीं” कॉलम में दी है, और आधिकारिक वेबसाइट हमेशा प्राथमिक है।',
+  Service: 'सेवा',
+  Status: 'स्थिति',
+  'Open an issue on GitHub': 'GitHub पर समस्या दर्ज करें',
+  'Spotted a mistake?': 'कोई गलती मिली?',
+  'with the service name and the page you checked.':
+    'सेवा का नाम और जाँचा गया पेज लिखकर।',
+  None: 'कोई नहीं',
+  'Not recorded': 'दर्ज नहीं',
+
+  // About
+  'About Papers Ready': 'Papers Ready के बारे में',
+  'A free guidance tool that turns confusing government form requirements into a simple, sourced checklist.':
+    'एक मुफ़्त मार्गदर्शन उपकरण जो सरकारी फ़ॉर्म की उलझी शर्तों को सरल, स्रोत-सहित सूची में बदलता है।',
+  'Why we built it': 'हमने इसे क्यों बनाया',
+  'Most rejection stories start the same way: the rules were on a government website, but nobody explained which parts applied to your situation. Papers Ready asks a few questions, then builds the list for your service — with a source and a reason for every item.':
+    'अस्वीकृति की ज़्यादातर कहानियाँ एक ही तरह शुरू होती हैं: नियम सरकारी वेबसाइट पर थे, पर किसी ने नहीं बताया कि आपकी स्थिति पर कौन-से हिस्से लागू हैं। Papers Ready कुछ सवाल पूछता है, फिर आपकी सेवा की सूची बनाता है — हर मद के साथ स्रोत और कारण।',
+  'One short checklist you can print or share. Where something is still open, it is marked for an official check instead of being guessed.':
+    'एक छोटी सूची जिसे प्रिंट या साझा कर सकें। जो बात अभी खुली है, उसे अनुमान लगाने के बजाय आधिकारिक जाँच के लिए चिह्नित किया जाता है।',
+  'At a glance': 'एक नज़र में',
+  'Free to use': 'मुफ़्त उपयोग',
+  'No account needed': 'खाता ज़रूरी नहीं',
+  'What we care about': 'हमारे लिए क्या ज़रूरी है',
+  'Honest dates': 'ईमानदार तारीख़ें',
+  'Each service shows when it was last checked, and anything still open is marked for an official check.':
+    'हर सेवा बताती है कि उसे अंतिम बार कब जाँचा गया, और जो बात खुली है उसे आधिकारिक जाँच के लिए चिह्नित किया जाता है।',
+  'No accounts': 'कोई खाता नहीं',
+  'Nothing is stored on a server. Ticks stay in your browser and answers stay in the link.':
+    'सर्वर पर कुछ भी सेव नहीं होता। टिक आपके ब्राउज़र में और जवाब लिंक में रहते हैं।',
+  'Plain language': 'सरल भाषा',
+  'Short questions, clear reasons and the next step for every document.':
+    'छोटे सवाल, साफ़ कारण और हर दस्तावेज़ के लिए अगला कदम।',
+  'Built for Rack It Up 2026': 'Rack It Up 2026 के लिए बनाया गया',
+  'A hackathon project built with React, Vite, Tailwind CSS and React Router. Checklists are data-driven, so a new service can be added without rebuilding the interface.':
+    'React, Vite, Tailwind CSS और React Router से बना एक हैकाथॉन प्रोजेक्ट। चेकलिस्ट डेटा से चलती हैं, इसलिए इंटरफ़ेस बदले बिना नई सेवा जोड़ी जा सकती है।',
+  'View the source on GitHub': 'GitHub पर स्रोत देखें',
+  'How we build checklists': 'हम चेकलिस्ट कैसे बनाते हैं',
+
+  // Privacy
+  'A guidance tool, not an official service. Here is exactly what stays in your browser and what does not.':
+    'मार्गदर्शन उपकरण, कोई सरकारी सेवा नहीं। यहाँ साफ़ है कि आपके ब्राउज़र में क्या रहता है और क्या नहीं।',
+  'The short version': 'संक्षेप में',
+  'Your answers stay in the link and your ticks stay in this browser. There is no account, no upload and no analytics script.':
+    'आपके जवाब लिंक में और टिक इसी ब्राउज़र में रहते हैं। कोई खाता नहीं, कोई अपलोड नहीं और कोई एनालिटिक्स स्क्रिप्ट नहीं।',
+  'What we store': 'हम क्या सेव करते हैं',
+  'Nothing is stored on a server. Two small things are saved in your browser’s local storage so the page keeps working after a refresh:':
+    'सर्वर पर कुछ भी सेव नहीं होता। दो छोटी चीज़ें आपके ब्राउज़र के लोकल स्टोरेज में सेव होती हैं ताकि रीफ़्रेश के बाद पेज काम करता रहे:',
+  'Ticked documents': 'टिक किए दस्तावेज़',
+  'Saved under a key that includes the service and your answers, so a different answer set keeps a separate list.':
+    'ऐसी कुंजी के नीचे सेव होते हैं जिसमें सेवा और आपके जवाब शामिल हैं, इसलिए अलग जवाबों की अलग सूची रहती है।',
+  'Language choice': 'भाषा का चुनाव',
+  'Remembered as the language setting you picked for your next visit.':
+    'अगली बार के लिए आपकी चुनी हुई भाषा याद रखी जाती है।',
+  'We do not use cookies, advertising scripts or third-party analytics. Clearing your browser data removes the saved ticks and language choice.':
+    'हम कुकीज़, विज्ञापन स्क्रिप्ट या तीसरे पक्ष का एनालिटिक्स इस्तेमाल नहीं करते। ब्राउज़र डेटा साफ़ करने पर सेव किए टिक और भाषा का चुनाव हट जाता है।',
+  'Share links': 'साझा लिंक',
+  'A share link contains only your answers, never documents or personal files. Anyone with the link sees the same checklist, but your ticks are not included.':
+    'साझा लिंक में सिर्फ़ आपके जवाब होते हैं, कभी दस्तावेज़ या निजी फ़ाइलें नहीं। लिंक वाला हर व्यक्ति वही सूची देखता है, पर आपके टिक उसमें शामिल नहीं होते।',
+  'Treat the link like any other URL: it shows the options you chose, such as application type or age group.':
+    'लिंक को किसी भी सामान्य URL की तरह मानें: इसमें आपके चुने विकल्प दिखते हैं, जैसे आवेदन का प्रकार या आयु वर्ग।',
+  Disclaimer: 'अस्वीकरण',
+  'This is guidance, not legal advice. Always confirm fees, forms and document rules on the official website before you visit an office.':
+    'यह मार्गदर्शन है, कानूनी सलाह नहीं। दफ़्तर जाने से पहले शुल्क, फ़ॉर्म और दस्तावेज़ों के नियम आधिकारिक वेबसाइट पर ज़रूर जाँचें।',
+  'how sources and dates are checked': 'स्रोत और तारीख़ें कैसे जाँची जाती हैं',
+  'the full method': 'पूरा तरीक़ा',
+  'Papers Ready is an independent hackathon project, not a government service.':
+    'Papers Ready एक स्वतंत्र हैकाथॉन प्रोजेक्ट है, सरकारी सेवा नहीं।',
+
+  // 404
+  "We couldn't find that page": 'हमें वह पेज नहीं मिला',
+  'The link may be wrong, or the page may have moved.':
+    'लिंक गलत हो सकता है, या पेज हट गया हो।',
+}
+
+export function readLang() {
+  try {
+    return window.localStorage.getItem(STORAGE_KEY) === 'hi' ? 'hi' : 'en'
+  } catch {
+    return 'en'
+  }
+}
+
+export const LanguageContext = createContext(null)
+
+export function useLanguage() {
+  const context = useContext(LanguageContext)
+  if (!context) {
+    throw new Error('useLanguage must be used inside LanguageProvider')
+  }
+  return context
+}

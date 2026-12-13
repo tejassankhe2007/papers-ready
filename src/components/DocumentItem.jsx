@@ -1,4 +1,7 @@
-import { Check, ChevronDown, ExternalLink, Lightbulb } from 'lucide-react'
+import { Check, ExternalLink } from 'lucide-react'
+import Accordion from './Accordion.jsx'
+import Callout from './Callout.jsx'
+import { useLanguage } from '../language.js'
 
 function DocumentItem({
   document,
@@ -6,111 +9,130 @@ function DocumentItem({
   onToggle,
   sourceLabelByUrl,
   officialLink,
+  index = 0,
 }) {
+  const { lang, t } = useLanguage()
   const whyId = `document-why-${document.id}`
+  const displayName =
+    lang === 'hi' ? (document.nameHi ?? document.name) : document.name
   const alternatives = Array.isArray(document.alternatives)
     ? document.alternatives
     : []
+  const required =
+    !document.showIf || Object.keys(document.showIf).length === 0
   const sourceHref = document.source ?? officialLink
   const sourceLabel = document.source
-    ? (sourceLabelByUrl?.get(document.source) ?? 'Official source')
-    : 'Official website'
+    ? (sourceLabelByUrl?.get(document.source) ?? t('Official source'))
+    : t('Official website')
 
   return (
     <li
-      className={`rounded-2xl border-2 transition-colors ${
+      data-reveal
+      style={{ '--d': `${Math.min(index, 5) * 60}ms` }}
+      className={`rounded-card border bg-surface shadow-sm transition-colors duration-300 ease-gsd hover:border-hairline-strong ${
         isChecked
-          ? 'border-success bg-success-light/40'
-          : 'border-slate-200 bg-white'
+          ? 'border-y-hairline border-r-hairline border-l-4 border-l-success'
+          : 'border-hairline'
       }`}
     >
-      <label className="flex min-h-touch cursor-pointer items-start gap-4 rounded-2xl p-4 focus-within:ring-2 focus-within:ring-primary/40 focus-within:ring-offset-2">
+      <label className="flex min-h-touch cursor-pointer items-start gap-4 rounded-card p-4 focus-within:ring-[3px] focus-within:ring-ink/20 focus-within:ring-offset-2 focus-within:ring-offset-page sm:p-5">
         <input
           type="checkbox"
           checked={isChecked}
           onChange={() => onToggle(document.id)}
-          aria-label={document.name}
+          aria-label={displayName}
           aria-describedby={whyId}
           className="sr-only"
         />
         <span
           aria-hidden="true"
-          className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border-2 transition-colors ${
+          className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-[8px] border-2 transition-colors duration-300 ease-gsd ${
             isChecked
-              ? 'border-success bg-success text-white'
-              : 'border-slate-300 bg-white'
+              ? 'animate-check-pop border-success bg-success text-white'
+              : 'border-hairline-strong bg-surface'
           }`}
         >
-          {isChecked && <Check className="h-4 w-4" />}
+          {isChecked && <Check className="h-4 w-4" strokeWidth={3} />}
         </span>
+
         <span className="min-w-0 flex-1">
-          <span
-            className={`block text-base font-semibold ${
-              isChecked ? 'text-success' : 'text-slate-900'
-            }`}
-          >
-            {document.name}
+          <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <span className="font-display text-lg font-semibold tracking-[-0.03em] text-ink">
+              {displayName}
+            </span>
+            <span className={required ? 'badge-neutral' : 'badge-warn'}>
+              {required ? t('Required') : t('If applicable')}
+            </span>
           </span>
-          <span
-            id={whyId}
-            className="mt-1 block text-sm leading-relaxed text-slate-600"
-          >
+
+          {lang === 'en' && document.nameHi && (
+            <span
+              className="mt-0.5 block font-devanagari text-sm text-secondary"
+              lang="hi"
+            >
+              {document.nameHi}
+            </span>
+          )}
+
+          <span id={whyId} className="mt-1 block text-sm leading-relaxed text-secondary">
             {document.why}
           </span>
         </span>
       </label>
 
-      <div className="border-t border-slate-200/80 px-4 pb-4 pt-3">
-        {alternatives.length > 0 && (
-          <details className="group">
-            <summary className="flex min-h-touch cursor-pointer list-none items-center justify-between gap-2 rounded-lg text-sm font-semibold text-primary hover:text-primary-dark [&::-webkit-details-marker]:hidden">
-              <span>Alternatives ({alternatives.length})</span>
-              <ChevronDown
-                aria-hidden="true"
-                className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180"
-              />
-            </summary>
-            <ul className="mt-1 space-y-2 pb-1 pl-1">
-              {alternatives.map((alternative) => (
-                <li
-                  key={alternative}
-                  className="flex items-start gap-2 text-sm leading-relaxed text-slate-600"
-                >
-                  <Check
-                    aria-hidden="true"
-                    className="mt-0.5 h-4 w-4 shrink-0 text-success"
-                  />
-                  <span>{alternative}</span>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-1 pl-1 text-xs text-slate-500">
-              Only alternatives listed by the official source are shown.
-            </p>
-          </details>
-        )}
-
-        <div className="mt-3 rounded-xl border border-amber-200 bg-amber-50 p-3">
-          <p className="flex items-center gap-2 text-sm font-semibold text-amber-900">
-            <Lightbulb aria-hidden="true" className="h-4 w-4 shrink-0" />
-            What if I don&apos;t have it?
-          </p>
-          <p className="mt-1 text-sm leading-relaxed text-amber-900">
-            {document.ifMissing ||
-              'Check the official site for accepted alternatives.'}
-          </p>
-          {sourceHref && (
-            <a
-              href={sourceHref}
-              target="_blank"
-              rel="noreferrer"
-              className="mt-2 inline-flex min-h-touch items-center gap-1 text-sm font-semibold text-primary underline underline-offset-2"
-            >
-              {sourceLabel}
-              <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
-            </a>
+      <div className="px-4 pb-4 sm:px-5">
+        <Accordion
+          title={t('Alternatives and sources')}
+          subtitle={
+            alternatives.length > 0
+              ? `${alternatives.length} ${t('accepted alternatives')}`
+              : t('What if you do not have it')
+          }
+        >
+          {alternatives.length > 0 && (
+            <>
+              <p className="text-sm font-medium text-ink">
+                {t('Accepted alternatives')}
+              </p>
+              <ul className="mt-2 space-y-2">
+                {alternatives.map((alternative) => (
+                  <li key={alternative} className="flex items-start gap-2">
+                    <Check
+                      aria-hidden="true"
+                      className="mt-0.5 h-4 w-4 shrink-0 text-success"
+                    />
+                    <span>{alternative}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-2 text-xs text-muted">
+                {t('Only alternatives listed by the official source are shown.')}
+              </p>
+            </>
           )}
-        </div>
+
+          <Callout
+            variant="risk"
+            title={t("What if I don't have it?")}
+            className="mt-3"
+          >
+            <p>
+              {document.ifMissing ||
+                t('Check the official site for accepted alternatives.')}
+            </p>
+            {sourceHref && (
+              <a
+                href={sourceHref}
+                target="_blank"
+                rel="noreferrer"
+                className="link mt-2 inline-flex min-h-touch items-center gap-1"
+              >
+                {sourceLabel}
+                <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
+              </a>
+            )}
+          </Callout>
+        </Accordion>
       </div>
     </li>
   )

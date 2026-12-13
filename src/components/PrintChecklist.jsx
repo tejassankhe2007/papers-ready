@@ -1,15 +1,5 @@
 import { Check } from 'lucide-react'
-
-function formatDate(value) {
-  if (!value) return null
-  const date = new Date(`${value}T00:00:00`)
-  if (Number.isNaN(date.getTime())) return value
-  return date.toLocaleDateString('en-IN', {
-    day: 'numeric',
-    month: 'short',
-    year: 'numeric',
-  })
-}
+import { formatDate } from '../utils/format.js'
 
 function summaryOf(value, fallback) {
   if (typeof value === 'string') return value
@@ -45,6 +35,10 @@ function PrintChecklist({
     task.processingTime,
     'Check the official site for processing time.',
   )
+  const rejectionTips = Array.isArray(task.rejectionTips)
+    ? task.rejectionTips.slice(0, 3)
+    : []
+  const unverified = Array.isArray(task.unverified) ? task.unverified : []
 
   return (
     <div className="print-checklist hidden print:block">
@@ -84,6 +78,22 @@ function PrintChecklist({
         </ul>
       </section>
 
+      {rejectionTips.length > 0 && (
+        <section className="print-section">
+          <h2>Top rejection risks</h2>
+          <ol className="print-risks">
+            {rejectionTips.map((tip) => (
+              <li key={tip.title}>
+                <strong>{tip.title}</strong>
+                {tip.fix && (
+                  <span className="print-risk-fix">How to fix: {tip.fix}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
       <section className="print-section">
         <h2>Office info</h2>
         <dl className="print-office">
@@ -117,6 +127,9 @@ function PrintChecklist({
             'Check the official site for the latest data.'
           )}
         </p>
+        {unverified.length > 0 && (
+          <p>Some fees or rules on this sheet still need an official check.</p>
+        )}
         {task.officialLink && (
           <p className="print-source">
             Official source: <span>{task.officialLink}</span>

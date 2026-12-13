@@ -8,9 +8,14 @@ const base = `http://localhost:${port}`
 
 const routes = [
   '/',
-  '/about',
+  '/services',
   '/task/passport',
+  '/task/passport/questions',
   '/task/passport/checklist',
+  '/how-it-works',
+  '/sources',
+  '/about',
+  '/privacy',
   '/does-not-exist',
 ]
 

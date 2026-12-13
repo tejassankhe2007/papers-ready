@@ -1,174 +1,355 @@
 import { useMemo, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import {
+  ArrowRight,
+  CalendarCheck,
   CheckCircle2,
   ClipboardList,
+  FileWarning,
   ListChecks,
+  Printer,
   Search,
+  ShieldCheck,
   Sparkles,
   X,
 } from 'lucide-react'
-import { taskCatalog } from '../data/taskCatalog.js'
+import SampleChecklist from '../components/SampleChecklist.jsx'
+import SectionHeader from '../components/SectionHeader.jsx'
 import TaskCard from '../components/TaskCard.jsx'
+import { popularTasks, taskCatalog } from '../data/taskCatalog.js'
+import { useLanguage } from '../language.js'
+
+const quickServices = ['passport', 'driving-licence', 'pan', 'aadhaar-update']
+  .map((id) => taskCatalog.find((task) => task.id === id && task.available))
+  .filter(Boolean)
 
 const steps = [
   {
     icon: ClipboardList,
-    title: 'Pick a service',
-    text: 'Choose the government service you need.',
+    title: 'Choose a service',
+    text: 'Pick the government service you are preparing for.',
   },
   {
     icon: ListChecks,
     title: 'Answer a few questions',
-    text: 'Tell us your situation in simple taps.',
+    text: 'Tell us your situation with simple, one-tap answers.',
   },
   {
     icon: CheckCircle2,
     title: 'Get your checklist',
-    text: 'See exactly which documents to carry — and why.',
+    text: 'See exactly which documents to carry, why each one matters and what to do if it is missing.',
+  },
+]
+
+const benefits = [
+  {
+    icon: ShieldCheck,
+    title: 'Source link on every item',
+    text: 'Each requirement points to the official government page it came from.',
+  },
+  {
+    icon: CalendarCheck,
+    title: 'Last verified date',
+    text: 'Every checklist shows the date we last checked the rules.',
+  },
+  {
+    icon: FileWarning,
+    title: 'If a document is missing',
+    text: 'Accepted alternatives and common rejection reasons, in plain language.',
+  },
+  {
+    icon: Printer,
+    title: 'Printable and shareable',
+    text: 'Print a compact PDF or share the checklist as a link. No account needed.',
   },
 ]
 
 function Home() {
+  const { t } = useLanguage()
+  const navigate = useNavigate()
   const [query, setQuery] = useState('')
-  const trimmed = query.trim().toLowerCase()
+  const popular = useMemo(() => popularTasks, [])
 
-  const filteredTasks = useMemo(() => {
-    if (!trimmed) return taskCatalog
-    return taskCatalog.filter((task) =>
-      [task.name, task.nameHi, task.description].some((value) =>
-        value?.toLowerCase().includes(trimmed),
-      ),
-    )
-  }, [trimmed])
+  function handleSearch(event) {
+    event.preventDefault()
+    const trimmed = query.trim()
+    navigate(trimmed ? `/services?q=${encodeURIComponent(trimmed)}` : '/services')
+  }
 
   return (
     <>
-      {/* Hero + search */}
-      <section className="border-b border-slate-200 bg-white">
-        <div className="container-page py-10 sm:py-16">
-          <div className="max-w-3xl">
-            <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-primary-light px-3 py-1 text-sm font-semibold text-primary">
-              <Sparkles aria-hidden="true" className="h-4 w-4" />
-              Official sources. No guesswork.
-            </p>
-            <h1 className="font-display text-3xl font-bold leading-tight text-primary sm:text-5xl">
-              Never get sent back from an office.
-            </h1>
-            <p className="mt-4 max-w-2xl text-lg text-slate-600">
-              DigiLocker stores your papers. We tell you if they will actually
-              get accepted.
+      {/* Hero */}
+      <section className="border-b border-hairline bg-page">
+        <div className="container-page grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-24">
+          <div>
+            <p className="badge-neutral" data-reveal style={{ '--d': '0ms' }}>
+              <Sparkles aria-hidden="true" className="h-3.5 w-3.5 text-ink" />
+              {t('Official sources only')}
             </p>
 
-            <div className="mt-6">
+            <h1
+              className="line-mask mt-5 max-w-[16ch] text-display-xl text-balance text-ink"
+              style={{ '--d': '0ms' }}
+            >
+              <span>{t('Know which documents to carry before you go to the office.')}</span>
+            </h1>
+
+            <p
+              className="mt-5 max-w-xl text-lg leading-relaxed text-secondary"
+              data-reveal
+              style={{ '--d': '160ms' }}
+            >
+              {t(
+                'Answer a few questions and get your checklist, with official sources and the date we last checked them.',
+              )}
+            </p>
+
+            <form
+              onSubmit={handleSearch}
+              className="mt-7 max-w-xl"
+              role="search"
+              data-reveal
+              style={{ '--d': '260ms' }}
+            >
               <label htmlFor="service-search" className="sr-only">
-                Search for a service
+                {t('Find a service')}
               </label>
               <div className="relative">
                 <Search
                   aria-hidden="true"
-                  className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400"
+                  className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-muted"
                 />
                 <input
                   id="service-search"
                   type="search"
                   value={query}
                   onChange={(event) => setQuery(event.target.value)}
-                  placeholder="Search a service — e.g. Passport, PAN, Driving Licence"
-                  className="min-h-touch w-full rounded-xl border border-slate-300 bg-white py-3 pl-12 pr-12 text-base text-slate-900 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
+                  placeholder={t(
+                    'Search a service — Passport, PAN, Driving Licence',
+                  )}
+                  className="input py-4 pl-12 pr-14 text-base"
                 />
                 {query && (
                   <button
                     type="button"
                     onClick={() => setQuery('')}
-                    aria-label="Clear search"
-                    className="absolute right-1 top-1/2 inline-flex min-h-touch min-w-touch -translate-y-1/2 items-center justify-center rounded-lg text-slate-500 hover:bg-slate-100 hover:text-slate-800"
+                    aria-label={t('Clear search')}
+                    className="absolute right-1.5 top-1/2 inline-flex min-h-touch min-w-touch -translate-y-1/2 animate-pop items-center justify-center rounded-pill text-secondary transition-colors duration-300 ease-gsd [animation-duration:200ms] hover:bg-surface-muted hover:text-ink"
                   >
                     <X aria-hidden="true" className="h-5 w-5" />
                   </button>
                 )}
               </div>
+            </form>
+
+            <div
+              className="mt-6 flex flex-wrap items-center gap-2"
+              data-reveal
+              style={{ '--d': '420ms' }}
+            >
+              <button
+                type="button"
+                onClick={() => navigate('/services')}
+                className="btn-primary group"
+              >
+                {t('Check my documents')}
+                <ArrowRight
+                  aria-hidden="true"
+                  className="h-4 w-4 transition-transform duration-300 ease-gsd group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                />
+              </button>
+              <button
+                type="button"
+                onClick={() => navigate('/how-it-works')}
+                className="btn-secondary"
+              >
+                {t('How we verify')}
+              </button>
             </div>
+
+            <div className="mt-7 flex flex-wrap gap-2">
+              {quickServices.map((task, index) => (
+                <button
+                  key={task.id}
+                  type="button"
+                  onClick={() => navigate(`/task/${task.id}`)}
+                  data-reveal
+                  style={{ '--d': `${320 + index * 40}ms` }}
+                  className="rounded-pill border border-hairline-strong bg-surface px-3.5 py-1.5 text-sm text-ink transition-colors duration-300 ease-gsd hover:border-ink hover:bg-surface-muted"
+                >
+                  {task.name}
+                </button>
+              ))}
+            </div>
+
+            <ul
+              className="mt-8 flex flex-col gap-2.5 text-sm text-secondary sm:flex-row sm:flex-wrap sm:gap-x-6"
+              data-reveal
+              style={{ '--d': '520ms' }}
+            >
+              {[
+                'Official sources only',
+                'Last verified date on every checklist',
+                'Nothing stored on a server',
+              ].map((item) => (
+                <li key={item} className="inline-flex items-center gap-2">
+                  <CheckCircle2 aria-hidden="true" className="h-4 w-4 shrink-0 text-ink" />
+                  {t(item)}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div
+            className="mx-auto w-full max-w-md lg:mx-0"
+            data-reveal="scale"
+            style={{ '--d': '120ms' }}
+          >
+            <SampleChecklist />
           </div>
         </div>
       </section>
 
-      {/* Task grid */}
-      <section className="container-page py-10 sm:py-12" aria-labelledby="services-heading">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <h2
-              id="services-heading"
-              className="font-display text-2xl font-bold text-primary sm:text-3xl"
-            >
-              What do you need?
-            </h2>
-            <p className="mt-1 text-slate-600">
-              Pick a service. More are added with every step.
-            </p>
-          </div>
-          <p className="text-sm text-slate-500">
-            {filteredTasks.length} of {taskCatalog.length} services
-          </p>
-        </div>
+      {/* Popular services */}
+      <section className="section bg-page" aria-labelledby="popular-heading">
+        <div className="container-page">
+          <SectionHeader
+            title={t('Popular services')}
+            description={t(
+              'The checks people start with most often. Every checklist is built from official sources.',
+            )}
+            action={{ to: '/services', label: t('View all services') }}
+          />
 
-        {filteredTasks.length > 0 ? (
-          <ul className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {filteredTasks.map((task) => (
-              <li key={task.id}>
+          <ul className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {popular.map((task, index) => (
+              <li
+                key={task.id}
+                data-reveal
+                style={{ '--d': `${Math.min(index, 5) * 60}ms` }}
+              >
                 <TaskCard task={task} />
               </li>
             ))}
           </ul>
-        ) : (
-          <div className="mt-6 rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
-            <p className="font-semibold text-slate-800">
-              No services match “{query.trim()}”.
-            </p>
-            <p className="mt-1 text-slate-600">
-              Try “Passport”, “PAN” or “Driving Licence”.
-            </p>
-            <button
-              type="button"
-              onClick={() => setQuery('')}
-              className="btn-primary mt-4"
-            >
-              Clear search
-            </button>
-          </div>
-        )}
+        </div>
       </section>
 
       {/* How it works */}
-      <section className="border-t border-slate-200 bg-white" aria-labelledby="how-heading">
-        <div className="container-page py-10 sm:py-12">
-          <h2
-            id="how-heading"
-            className="font-display text-2xl font-bold text-primary sm:text-3xl"
-          >
-            How it works
-          </h2>
-          <ol className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+      <section
+        className="section border-y border-hairline bg-surface"
+        aria-labelledby="how-heading"
+      >
+        <div className="container-page">
+          <SectionHeader
+            title={t('How it works')}
+            description={t('Three steps, about two minutes, no account.')}
+            action={{ to: '/how-it-works', label: t('Read the full method') }}
+          />
+
+          <ol className="mt-8 grid gap-4 md:grid-cols-3">
             {steps.map((step, index) => {
               const Icon = step.icon
               return (
-                <li key={step.title} className="card">
-                  <div className="flex items-center gap-3">
-                    <span
-                      aria-hidden="true"
-                      className="flex h-10 w-10 items-center justify-center rounded-full bg-primary text-base font-bold text-white"
-                    >
-                      {index + 1}
+                <li
+                  key={step.title}
+                  className="card relative"
+                  data-reveal
+                  style={{ '--d': `${Math.min(index, 5) * 80}ms` }}
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-ink font-display text-sm text-on-ink">
+                      {String(index + 1).padStart(2, '0')}
                     </span>
-                    <Icon aria-hidden="true" className="h-5 w-5 text-primary" />
+                    <Icon aria-hidden="true" className="h-5 w-5 text-secondary" />
                   </div>
-                  <h3 className="mt-3 font-semibold text-slate-900">{step.title}</h3>
-                  <p className="mt-1 text-sm leading-relaxed text-slate-600">
-                    {step.text}
+                  <h3 className="mt-4 font-display text-xl tracking-[-0.04em] text-ink">
+                    {t(step.title)}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-secondary">
+                    {t(step.text)}
                   </p>
                 </li>
               )
             })}
           </ol>
+        </div>
+      </section>
+
+      {/* What you get */}
+      <section className="section bg-page" aria-labelledby="benefits-heading">
+        <div className="container-page">
+          <SectionHeader
+            title={t('What you get')}
+            description={t(
+              'A checklist you can trust and take with you — not a generic list.',
+            )}
+          />
+
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            {benefits.map((benefit, index) => {
+              const Icon = benefit.icon
+              return (
+                <li
+                  key={benefit.title}
+                  className="card flex gap-4"
+                  data-reveal
+                  style={{ '--d': `${Math.min(index, 5) * 70}ms` }}
+                >
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-box bg-surface-muted text-ink">
+                    <Icon aria-hidden="true" className="h-5 w-5" />
+                  </span>
+                  <div>
+                    <h3 className="font-display text-lg tracking-[-0.04em] text-ink">
+                      {t(benefit.title)}
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-secondary">
+                      {t(benefit.text)}
+                    </p>
+                  </div>
+                </li>
+              )
+            })}
+          </ul>
+        </div>
+      </section>
+
+      {/* Final CTA */}
+      <section className="on-dark bg-ink" aria-labelledby="cta-heading">
+        <div
+          className="container-page flex flex-col items-start justify-between gap-6 py-14 sm:py-20 lg:flex-row lg:items-center"
+          data-reveal
+        >
+          <div className="max-w-2xl">
+            <h2 id="cta-heading" className="text-display-md text-balance text-on-ink">
+              {t('Ready to check your documents?')}
+            </h2>
+            <p className="mt-3 text-base text-on-ink-muted">
+              {t(
+                'Start with one service. Your answers build the checklist and stay in your browser.',
+              )}
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <button
+              type="button"
+              onClick={() => navigate('/services')}
+              className="btn-lime group"
+            >
+              {t('Choose a service')}
+              <ArrowRight
+                aria-hidden="true"
+                className="h-4 w-4 transition-transform duration-300 ease-gsd group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              />
+            </button>
+            <button
+              type="button"
+              onClick={() => navigate('/how-it-works')}
+              className="btn-on-dark"
+            >
+              {t('How we verify')}
+            </button>
+          </div>
         </div>
       </section>
     </>
