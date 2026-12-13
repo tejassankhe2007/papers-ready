@@ -116,8 +116,8 @@ const catalog = [
   },
   {
     id: 'caste-certificate',
-    name: 'Caste Certificate',
-    nameHi: 'जाति प्रमाण पत्र',
+    name: 'Caste Certificate (Maharashtra)',
+    nameHi: 'जाति प्रमाणपत्र (महाराष्ट्र)',
     icon: ScrollText,
     category: 'certificates',
     description: 'Category certificate for reservations and scheme benefits.',

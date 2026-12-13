@@ -70,12 +70,31 @@ export function buildChecklistPath(task, answers = {}) {
   return params ? `${path}?${params}` : path
 }
 
+function encodePayload(value) {
+  const bytes = new TextEncoder().encode(JSON.stringify(value))
+  let binary = ''
+  bytes.forEach((byte) => { binary += String.fromCharCode(byte) })
+  return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, '')
+}
+
+export function decodeSharePayload(value) {
+  try {
+    const base64 = value.replace(/-/g, '+').replace(/_/g, '/')
+    const binary = atob(base64 + '='.repeat((4 - base64.length % 4) % 4))
+    const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0))
+    return JSON.parse(new TextDecoder().decode(bytes))
+  } catch {
+    return null
+  }
+}
+
 /**
  * Build the absolute URL used by the Share button. Pass `window.location.origin`
  * from the browser; tests can pass a fake origin.
  */
-export function buildShareUrl(task, answers = {}, origin = '') {
-  const path = buildChecklistPath(task, answers)
+export function buildShareUrl(task, answers = {}, origin = '', checkedIds = []) {
+  const params = new URLSearchParams({ s: task?.id ?? '', a: encodePayload(normalizeAnswers(task, answers)), c: encodePayload(checkedIds) })
+  const path = task?.id ? `/task/${encodeURIComponent(task.id)}/checklist?${params}` : '/'
   const base =
     typeof origin === 'string' ? origin.trim().replace(/\/+$/, '') : ''
 

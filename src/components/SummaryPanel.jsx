@@ -18,7 +18,6 @@ function SummaryPanel({
   totalCount,
   isReady,
   verified,
-  hasUnverified,
   fee,
   processing,
   sourceUrl,
@@ -149,13 +148,7 @@ function SummaryPanel({
 
       <div className="space-y-1 border-t border-hairline pt-4 text-xs text-muted">
         <p>
-          {hasUnverified
-            ? verified
-              ? `${t('Checked')} ${verified}. ${t('Some details still need a check.')}`
-              : t('Some details still need a check.')
-            : verified
-              ? `${t('Last verified')} ${verified}`
-              : t('Not yet verified')}
+          {verified ? `${t('Last verified')} ${verified}` : t('Not yet verified')}
         </p>
         {sourceUrl && (
           <a

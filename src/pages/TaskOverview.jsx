@@ -9,6 +9,7 @@ import {
 } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import Callout from '../components/Callout.jsx'
+import BankComparison from '../components/BankComparison.jsx'
 import PageHeader from '../components/PageHeader.jsx'
 import { getCatalogTask } from '../data/taskCatalog.js'
 import { getTaskData, isTaskComplete } from '../data/taskAvailability.js'
@@ -85,17 +86,10 @@ function TaskOverview() {
               {task.nameHi}
             </p>
           )}
-          {gaps.length > 0 ? (
-            <span className="badge-warn animate-pop [animation-delay:150ms] [animation-duration:300ms]">
-              <AlertTriangle aria-hidden="true" className="h-3.5 w-3.5" />
-              {t('Needs a check')} {verified ? `· ${verified}` : ''}
-            </span>
-          ) : (
-            <span className="badge-success animate-pop [animation-delay:150ms] [animation-duration:300ms]">
-              <CheckCircle2 aria-hidden="true" className="h-3.5 w-3.5" />
-              {t('Verified')} {verified ? `· ${verified}` : ''}
-            </span>
-          )}
+          <span className="badge-success animate-pop [animation-delay:150ms] [animation-duration:300ms]">
+            <CheckCircle2 aria-hidden="true" className="h-3.5 w-3.5" />
+            {t('Verified')} {verified ? `· ${verified}` : ''}
+          </span>
         </div>
       </PageHeader>
 
@@ -236,6 +230,8 @@ function TaskOverview() {
           </div>
         </aside>
       </section>
+
+      {task.id === 'bank-account' && <BankComparison />}
 
       <div className="fixed inset-x-0 bottom-0 z-40 animate-slide-up border-t border-hairline bg-surface/95 px-5 py-3 backdrop-blur-xl lg:hidden print:hidden">
         <Link to={startPath} className="btn-primary group w-full">

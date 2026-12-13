@@ -6,6 +6,7 @@ import { dirname, join } from 'node:path'
 import {
   buildChecklistPath,
   buildShareUrl,
+  decodeSharePayload,
   normalizeAnswers,
   validateAnswers,
 } from '../src/utils/shareLink.js'
@@ -81,24 +82,36 @@ run('Normalizes answers to the task question order', () => {
 })
 
 run('Builds an absolute share URL', () => {
-  assert.equal(
-    buildShareUrl(passport, passportAnswers, 'https://papers.example'),
-    'https://papers.example/task/passport/checklist?applicationType=fresh&age=adult&serviceType=normal&employment=other',
-  )
+  const url = new URL(buildShareUrl(passport, passportAnswers, 'https://papers.example'))
+  assert.equal(url.origin, 'https://papers.example')
+  assert.equal(url.pathname, '/task/passport/checklist')
+  assert.equal(url.searchParams.get('s'), 'passport')
+  assert.deepEqual(decodeSharePayload(url.searchParams.get('a')), passportAnswers)
+  assert.deepEqual(decodeSharePayload(url.searchParams.get('c')), [])
 })
 
 run('Trims a trailing slash from the origin', () => {
-  assert.equal(
-    buildShareUrl(voterId, voterAnswers, 'https://papers.example/'),
-    'https://papers.example/task/voter-id/checklist?applicationType=new&age=adult&mode=online',
-  )
+  const url = new URL(buildShareUrl(voterId, voterAnswers, 'https://papers.example/'))
+  assert.equal(url.origin, 'https://papers.example')
+  assert.equal(url.searchParams.get('s'), 'voter-id')
+  assert.deepEqual(decodeSharePayload(url.searchParams.get('a')), voterAnswers)
 })
 
 run('Returns an in-app path when no origin is given', () => {
-  assert.equal(
-    buildShareUrl(voterId, voterAnswers),
-    '/task/voter-id/checklist?applicationType=new&age=adult&mode=online',
+  const url = new URL(buildShareUrl(voterId, voterAnswers), 'https://papers.example')
+  assert.equal(url.pathname, '/task/voter-id/checklist')
+  assert.equal(url.searchParams.get('s'), 'voter-id')
+  assert.deepEqual(decodeSharePayload(url.searchParams.get('a')), voterAnswers)
+})
+
+run('Includes checked document ids in a URL-safe share payload', () => {
+  const checked = ['identity', 'address-proof']
+  const url = new URL(
+    buildShareUrl(voterId, voterAnswers, 'https://papers.example', checked),
   )
+  assert.match(url.searchParams.get('a'), /^[A-Za-z0-9_-]+$/)
+  assert.match(url.searchParams.get('c'), /^[A-Za-z0-9_-]+$/)
+  assert.deepEqual(decodeSharePayload(url.searchParams.get('c')), checked)
 })
 
 run('Accepts a complete, valid answer set', () => {

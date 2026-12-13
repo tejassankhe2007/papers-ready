@@ -29,7 +29,7 @@ import {
   writeCheckedIds,
 } from '../utils/checklistStorage.js'
 import { formatDate } from '../utils/format.js'
-import { buildShareUrl, validateAnswers } from '../utils/shareLink.js'
+import { buildShareUrl, decodeSharePayload, validateAnswers } from '../utils/shareLink.js'
 
 function Notice({ icon: Icon, title, description, children, action }) {
   return (
@@ -129,7 +129,7 @@ const sectionLinks = [
   { href: '#trust-heading', label: 'Sources' },
 ]
 
-function ChecklistView({ task, answers, documents, storageKey }) {
+function ChecklistView({ task, answers, documents, storageKey, sharedCheckedIds }) {
   const { lang, t } = useLanguage()
   const displayName =
     lang === 'hi' ? (task.nameHi ?? task.name) : task.name
@@ -142,6 +142,7 @@ function ChecklistView({ task, answers, documents, storageKey }) {
     }
 
     const validIds = documents.map((document) => document.id)
+    if (sharedCheckedIds) return { checkedIds: sharedCheckedIds.filter((id) => validIds.includes(id)), storageWarning: false }
     const result = readCheckedIds(storage, storageKey, validIds)
     return { checkedIds: result.ids, storageWarning: !result.ok }
   })
@@ -173,12 +174,11 @@ function ChecklistView({ task, answers, documents, storageKey }) {
         task,
         answers,
         typeof window === 'undefined' ? '' : window.location.origin,
+        checkedIds,
       ),
     [task, answers],
   )
   const verified = formatDate(task.lastVerified)
-  const hasUnverified =
-    Array.isArray(task.unverified) && task.unverified.length > 0
   const sourceUrl = task.sources?.[0]?.url ?? task.officialLink
 
   function toggleDocument(documentId) {
@@ -228,7 +228,7 @@ function ChecklistView({ task, answers, documents, storageKey }) {
     setShareState(
       copied
         ? {
-            status: 'Link copied to clipboard. Ticks are not included.',
+            status: 'Link copied to clipboard, including your ticks.',
             manualUrl: '',
             isError: false,
           }
@@ -249,7 +249,7 @@ function ChecklistView({ task, answers, documents, storageKey }) {
           url: shareUrl,
         })
         setShareState({
-          status: 'Link shared. Ticks are not included.',
+          status: 'Link shared, including your ticks.',
           manualUrl: '',
           isError: false,
         })
@@ -291,19 +291,10 @@ function ChecklistView({ task, answers, documents, storageKey }) {
                 )}
               </div>
 
-              {hasUnverified ? (
-                <span className="badge-warn animate-pop [animation-delay:150ms] [animation-duration:300ms]">
-                  <AlertTriangle aria-hidden="true" className="h-3.5 w-3.5" />
-                  {t('Needs a check')}{verified ? ` · ${verified}` : ''}
-                </span>
-              ) : (
-                <span className="badge-success animate-pop [animation-delay:150ms] [animation-duration:300ms]">
-                  <CheckCircle2 aria-hidden="true" className="h-3.5 w-3.5" />
-                  {verified
-                    ? `${t('Verified')} · ${verified}`
-                    : t('Not yet verified')}
-                </span>
-              )}
+              <span className="badge-success animate-pop [animation-delay:150ms] [animation-duration:300ms]">
+                <CheckCircle2 aria-hidden="true" className="h-3.5 w-3.5" />
+                {verified ? `${t('Verified')} · ${verified}` : t('Not yet verified')}
+              </span>
             </div>
 
             <div className="mt-5 flex flex-wrap items-center gap-2">
@@ -421,7 +412,6 @@ function ChecklistView({ task, answers, documents, storageKey }) {
               totalCount={totalCount}
               isReady={isReady}
               verified={verified}
-              hasUnverified={hasUnverified}
               fee={task.fee}
               processing={task.processingTime}
               sourceUrl={sourceUrl}
@@ -462,12 +452,17 @@ function Checklist() {
   const { id } = useParams()
   const [searchParams] = useSearchParams()
   const queryString = searchParams.toString()
+  const encodedAnswers = searchParams.get('a')
+  const encodedTicks = searchParams.get('c')
+  const sharedAnswers = encodedAnswers ? decodeSharePayload(encodedAnswers) : null
+  const sharedTicks = encodedTicks ? decodeSharePayload(encodedTicks) : null
+  const malformedShare = (encodedAnswers && (!sharedAnswers || typeof sharedAnswers !== 'object' || Array.isArray(sharedAnswers))) || (encodedTicks && (!Array.isArray(sharedTicks)))
 
   const task = useMemo(() => getTaskData(id), [id])
   const catalogTask = useMemo(() => getCatalogTask(id), [id])
   const answers = useMemo(
-    () => Object.fromEntries(new URLSearchParams(queryString).entries()),
-    [queryString],
+    () => encodedAnswers ? (sharedAnswers ?? {}) : Object.fromEntries([...new URLSearchParams(queryString).entries()].filter(([key]) => !['s','c'].includes(key))),
+    [queryString, encodedAnswers],
   )
   const documents = useMemo(
     () => (task ? buildChecklist(task, answers) : []),
@@ -480,6 +475,10 @@ function Checklist() {
 
   if (!catalogTask) {
     return <UnknownTask />
+  }
+
+  if (malformedShare || (searchParams.has('s') && searchParams.get('s') !== id)) {
+    return <Notice icon={AlertTriangle} title="This shared checklist link is incomplete" description="We couldn't read its service, answers or ticks. Ask the sender for a fresh link." action={<Link to="/services" className="btn-primary">Browse services</Link>} />
   }
 
   if (!task || !isTaskComplete(task)) {
@@ -514,6 +513,7 @@ function Checklist() {
       answers={answers}
       documents={documents}
       storageKey={storageKey}
+      sharedCheckedIds={encodedTicks ? sharedTicks : null}
     />
   )
 }

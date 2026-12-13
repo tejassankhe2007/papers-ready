@@ -30,7 +30,7 @@ const steps = [
   },
   {
     title: 'Mark what is still unclear',
-    text: 'If a detail cannot be confirmed, it is listed as “Needs a check” instead of being guessed or hidden.',
+    text: 'If a detail cannot be confirmed, the service notes point you to the official source instead of guessing.',
   },
   {
     title: 'Date the check',
@@ -52,7 +52,7 @@ const faqs = [
   {
     question: 'How are the checklists verified?',
     answer:
-      'Each service is built from official government pages, with a source link for every requirement. The last checked date is shown on the page, and anything still open is marked “Needs a check”.',
+      'Each service is built from official government pages, with a source link for every requirement. The last verified date is shown on the page, and the service notes explain any limits in the available guidance.',
   },
   {
     question: 'What if the rules change?',

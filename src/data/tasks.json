@@ -2546,5 +2546,760 @@
       "The Aaple Sarkar checklist PDF has no visible publication date and may not reflect recent portal changes. Verify every document, fee and timeline on the live service.",
       "The task covers the combined Age, Nationality and Domicile Certificate shown by the state guide; it does not claim to cover every institution-specific domicile certificate."
     ]
+  },
+  {
+    "id": "bank-account",
+    "name": "Bank Account",
+    "nameHi": "बैंक खाता",
+    "icon": "Landmark",
+    "officialLink": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782",
+    "whereToApply": "Visit the bank where you want to open a savings account. Banks may have additional requirements for their own products; confirm the current form and document list with that bank.",
+    "fee": {
+      "summary": "The RBI KYC guidance does not set an account-opening fee. Ask the selected bank about account-specific charges.",
+      "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782",
+      "note": "Fees and minimum balance rules depend on the bank and account type."
+    },
+    "processingTime": {
+      "summary": "The RBI KYC guidance does not set a processing time. The bank will explain its verification and activation timeline.",
+      "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782",
+      "note": "Ask the selected bank."
+    },
+    "help": {
+      "intro": "For account-specific requirements, contact the bank where you plan to apply.",
+      "channels": [
+        {
+          "label": "RBI KYC FAQs",
+          "detail": "Official KYC document and minor account guidance.",
+          "url": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+        }
+      ],
+      "note": "Never share your PIN, OTP or full account credentials."
+    },
+    "lastVerified": "2026-12-13",
+    "summary": "A practical KYC preparation checklist for an individual or minor savings account.",
+    "questions": [
+      {
+        "id": "holderType",
+        "label": "Who will hold the savings account?",
+        "labelHi": "बचत खाते का खाताधारक कौन होगा?",
+        "options": [
+          {
+            "value": "individual",
+            "label": "An individual adult",
+            "labelHi": "वयस्क व्यक्ति"
+          },
+          {
+            "value": "minor",
+            "label": "A minor, with a parent or guardian",
+            "labelHi": "नाबालिग, माता-पिता या अभिभावक के साथ"
+          }
+        ]
+      },
+      {
+        "id": "aadhaar",
+        "label": "Do you have Aadhaar?",
+        "labelHi": "क्या आपके पास आधार है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      },
+      {
+        "id": "workStatus",
+        "label": "Which best describes the applicant?",
+        "labelHi": "आवेदक की स्थिति क्या है?",
+        "options": [
+          {
+            "value": "salaried",
+            "label": "Salaried",
+            "labelHi": "वेतनभोगी"
+          },
+          {
+            "value": "student",
+            "label": "Student",
+            "labelHi": "विद्यार्थी"
+          },
+          {
+            "value": "other",
+            "label": "Other",
+            "labelHi": "अन्य"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "identityAddress",
+        "name": "One Officially Valid Document (identity and address)",
+        "nameHi": "पहचान और पते का एक आधिकारिक वैध दस्तावेज़",
+        "why": "RBI KYC guidance asks an individual for one Officially Valid Document (OVD) or equivalent e-document containing name and address. Aadhaar is one option; it is not the only option.",
+        "alternatives": [
+          "Passport",
+          "Driving licence",
+          "Proof of possession of Aadhaar number",
+          "Voter ID",
+          "NREGA job card",
+          "National Population Register letter"
+        ],
+        "ifMissing": "Ask the bank which current OVD or permitted e-document it accepts. Aadhaar is not the only KYC option.",
+        "showIf": {
+          "aadhaar": "yes"
+        },
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "id": "alternativeOvd",
+        "name": "An accepted OVD if Aadhaar is unavailable",
+        "nameHi": "आधार न होने पर स्वीकृत OVD",
+        "why": "RBI lists multiple OVDs for identity and address. The bank must complete KYC using a permitted document.",
+        "alternatives": [
+          "Passport",
+          "Driving licence",
+          "Voter ID",
+          "NREGA job card",
+          "National Population Register letter"
+        ],
+        "ifMissing": "Ask the bank which OVD it accepts for your application.",
+        "showIf": {
+          "aadhaar": "no"
+        },
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "id": "panForm60",
+        "name": "PAN card or Form 60",
+        "nameHi": "PAN कार्ड या Form 60",
+        "why": "RBI KYC FAQs list PAN or Form 60 as a document required when opening an individual account.",
+        "alternatives": [
+          "PAN card or its equivalent e-document",
+          "Form 60 as prescribed in the Income-tax Rules"
+        ],
+        "ifMissing": "Ask the bank for the current Form 60 format if you do not have PAN.",
+        "showIf": {},
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "id": "photograph",
+        "name": "Recent photograph",
+        "nameHi": "हाल की फ़ोटो",
+        "why": "RBI customer due diligence rules include a recent photograph for an individual account.",
+        "alternatives": [
+          "Recent passport-size photograph, if requested by the bank"
+        ],
+        "ifMissing": "Confirm the photograph format and number with the bank.",
+        "showIf": {},
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "id": "minorGuardian",
+        "name": "Minor applicant and parent or guardian records",
+        "nameHi": "नाबालिग आवेदक और माता-पिता या अभिभावक के दस्तावेज़",
+        "why": "A minor account may be opened through a natural or legal guardian; banks set operating terms and may require the guardian’s KYC and proof of relationship.",
+        "alternatives": [
+          "Minor’s date-of-birth or school record",
+          "Guardian’s KYC documents",
+          "Proof of guardianship where applicable"
+        ],
+        "ifMissing": "Ask the bank which minor account form and guardian records it requires.",
+        "showIf": {
+          "holderType": "minor"
+        },
+        "source": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12835"
+      },
+      {
+        "id": "studentProof",
+        "name": "Student or school/college identification, if requested",
+        "nameHi": "माँगे जाने पर छात्र पहचान या स्कूल/कॉलेज प्रमाण",
+        "why": "Banks may request additional documents for the account product or customer profile. Student proof is not a universal RBI KYC requirement.",
+        "alternatives": [
+          "School/college ID or bonafide certificate, if requested"
+        ],
+        "ifMissing": "Confirm whether the selected bank requires student proof.",
+        "showIf": {
+          "workStatus": "student"
+        },
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "id": "incomeEmployment",
+        "name": "Employment or income information, if requested",
+        "nameHi": "माँगे जाने पर रोज़गार या आय की जानकारी",
+        "why": "RBI allows regulated entities to seek other documents relating to the nature of business and financial status when required. A salary slip is not a universal KYC document.",
+        "alternatives": [
+          "Employer details or salary evidence only if the bank requests it"
+        ],
+        "ifMissing": "Ask the bank whether it needs any occupation or income evidence for your chosen account.",
+        "showIf": {
+          "workStatus": [
+            "salaried",
+            "other"
+          ]
+        },
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Use an OVD accepted under current RBI KYC rules",
+        "fix": "An Aadhaar number is not the only route. Confirm the bank accepts the OVD or equivalent e-document you plan to submit.",
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "title": "Carry PAN or the prescribed Form 60",
+        "fix": "RBI KYC guidance lists PAN or Form 60 for an individual account.",
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "title": "Check minor account terms with the bank",
+        "fix": "Banks set the age and operating terms for independent minor accounts and may require a guardian. Confirm the selected bank’s current conditions.",
+        "source": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12835"
+      }
+    ],
+    "sources": [
+      {
+        "label": "RBI: FAQs on Master Direction on KYC",
+        "url": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "RBI: KYC directions for Local Area Banks, minor accounts",
+        "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12835",
+        "checked": "2026-12-13"
+      }
+    ],
+    "unverified": [
+      "Banks can request additional product-specific records and set account features or minimum balance conditions. Confirm the selected bank’s live requirements."
+    ]
+  },
+  {
+    "id": "caste-certificate",
+    "name": "Caste Certificate (Maharashtra)",
+    "nameHi": "जाति प्रमाणपत्र (महाराष्ट्र)",
+    "icon": "ScrollText",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289",
+    "whereToApply": "Apply through Maharashtra Aaple Sarkar under Revenue Services, or use an authorized service centre. Submit the evidence requested for your case in the live portal.",
+    "fee": {
+      "summary": "The Aaple Sarkar guide lists a ₹40 service fee. Confirm the current amount in the live portal before payment.",
+      "rows": [
+        {
+          "category": "Guide amount",
+          "amount": "₹40"
+        }
+      ],
+      "note": "The live portal controls current fees.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf"
+    },
+    "processingTime": {
+      "summary": "The live Aaple Sarkar service lists a 45 day notified timeline.",
+      "note": "Check the live portal for the current notified timeline.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+    },
+    "help": {
+      "intro": "Use Aaple Sarkar to check current document slots and application help.",
+      "channels": [
+        {
+          "label": "Aaple Sarkar Caste Certificate documents",
+          "detail": "Government of Maharashtra live document list.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+        }
+      ],
+      "note": "Do not send caste or identity records to Papers Ready."
+    },
+    "lastVerified": "2026-12-13",
+    "summary": "Maharashtra caste certificate preparation checklist. Evidence varies with the applicant’s family records and category.",
+    "questions": [
+      {
+        "id": "category",
+        "label": "Which category are you applying under?",
+        "labelHi": "आप किस श्रेणी के अंतर्गत आवेदन कर रहे हैं?",
+        "options": [
+          {
+            "value": "sc",
+            "label": "Scheduled Caste (SC)",
+            "labelHi": "अनुसूचित जाति (SC)"
+          },
+          {
+            "value": "st",
+            "label": "Scheduled Tribe (ST)",
+            "labelHi": "अनुसूचित जनजाति (ST)"
+          },
+          {
+            "value": "vJnt",
+            "label": "VJ/NT",
+            "labelHi": "VJ/NT"
+          },
+          {
+            "value": "obc",
+            "label": "Other Backward Class (OBC)",
+            "labelHi": "अन्य पिछड़ा वर्ग (OBC)"
+          },
+          {
+            "value": "sbc",
+            "label": "Special Backward Class (SBC)",
+            "labelHi": "विशेष पिछड़ा वर्ग (SBC)"
+          }
+        ]
+      },
+      {
+        "id": "student",
+        "label": "Is this certificate for a student seeking admission or reservation benefits?",
+        "labelHi": "क्या यह प्रमाणपत्र प्रवेश या आरक्षण लाभ चाहने वाले विद्यार्थी के लिए है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      },
+      {
+        "id": "familyRecord",
+        "label": "Do you have old caste or residence records from a family member?",
+        "labelHi": "क्या परिवार के सदस्य का पुराना जाति या निवास रिकॉर्ड है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "identity",
+        "name": "One proof of identity",
+        "nameHi": "पहचान का एक प्रमाण",
+        "why": "Aaple Sarkar lists one identity proof, such as PAN, passport, RSBY, MNREGA job card, driving licence, applicant photo or government/semi-government ID.",
+        "alternatives": [
+          "PAN",
+          "Passport",
+          "Driving licence",
+          "MNREGA job card",
+          "Government or semi-government photo ID"
+        ],
+        "ifMissing": "Choose one identity proof accepted by the live service.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      },
+      {
+        "id": "address",
+        "name": "One proof of address",
+        "nameHi": "पते का एक प्रमाण",
+        "why": "Aaple Sarkar lists one address proof. Aadhaar is among the listed options.",
+        "alternatives": [
+          "Aadhaar",
+          "Passport",
+          "Ration card",
+          "Voter ID",
+          "Utility bill",
+          "7/12 or 8A extract or rent receipt"
+        ],
+        "ifMissing": "Choose one address proof from the live service list.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      },
+      {
+        "id": "casteEvidence",
+        "name": "Evidence supporting caste and ordinary residence",
+        "nameHi": "जाति और सामान्य निवास का समर्थन करने वाला प्रमाण",
+        "why": "The state checklist asks for documentary evidence regarding caste and ordinary residence. It lists old school, revenue, village and family records as possible evidence.",
+        "alternatives": [
+          "Applicant/father/grandfather school leaving or admission register extract",
+          "Father or relative caste certificate or caste validity",
+          "Old village, revenue, service-book or Kotwal-book record"
+        ],
+        "ifMissing": "Ask Aaple Sarkar or the competent authority which available family record is relevant to your case.",
+        "showIf": {
+          "familyRecord": "yes"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf"
+      },
+      {
+        "id": "evidenceSearch",
+        "name": "Caste and residence evidence to locate",
+        "nameHi": "जाति और निवास का प्रमाण खोजें",
+        "why": "The state checklist requires caste/residence documentary evidence; older family records can support the application when relevant.",
+        "alternatives": [
+          "Ask relatives for old school leaving certificates, admission register entries, caste certificates, village or revenue records"
+        ],
+        "ifMissing": "If you do not have a family record, contact the competent authority about acceptable alternatives; do not assume a particular document is mandatory.",
+        "showIf": {
+          "familyRecord": "no"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf"
+      },
+      {
+        "id": "affidavit",
+        "name": "Affidavit or declaration if required by the live service",
+        "nameHi": "लाइव सेवा द्वारा माँगा गया शपथपत्र या घोषणा",
+        "why": "The official list includes affidavit options, including category-specific forms. Use the current form shown for your application.",
+        "alternatives": [
+          "Affidavit format made available by Aaple Sarkar or the competent authority"
+        ],
+        "ifMissing": "Check the live portal for the correct form and whether it applies to your category.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      },
+      {
+        "id": "stForm",
+        "name": "ST caste affidavit (Form A-1), if applicable",
+        "nameHi": "लागू होने पर ST जाति शपथपत्र (Form A-1)",
+        "why": "The Maharashtra checklist specifically lists an ST caste affidavit in Form A-1.",
+        "alternatives": [
+          "Form A-1 as specified by the live service"
+        ],
+        "ifMissing": "Confirm current format and requirement with Aaple Sarkar.",
+        "showIf": {
+          "category": "st"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf"
+      },
+      {
+        "id": "studentValidity",
+        "name": "Caste Validity Certificate, if required by the admission/scheme",
+        "nameHi": "प्रवेश या योजना द्वारा माँगे जाने पर जाति वैधता प्रमाणपत्र",
+        "why": "Aaple Sarkar lists caste validity records among possible evidence. Educational admissions and schemes may separately require validity; confirm the receiving authority’s rule.",
+        "alternatives": [
+          "Applicant’s caste validity certificate",
+          "Father or relative validity certificate as supporting family evidence"
+        ],
+        "ifMissing": "Ask the school, college or scheme whether validity is required for your specific benefit.",
+        "showIf": {
+          "student": "yes"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Match old records to the applicant’s family line",
+        "fix": "The state list includes school and family records. Confirm the relationship and name details requested by the current service.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      },
+      {
+        "title": "Use the correct affidavit form",
+        "fix": "The official list includes different affidavit options, including Form A-1 for ST. Use only the form requested by your live application.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf"
+      },
+      {
+        "title": "Check whether caste validity is needed separately",
+        "fix": "A caste certificate and a caste validity certificate are distinct records. Confirm the college or scheme requirement before applying.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aaple Sarkar: Caste Certificate live document list",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "Maharashtra Caste Certificate guide: documents, fee and procedure",
+        "url": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf",
+        "checked": "2026-12-13"
+      }
+    ],
+    "unverified": [
+      "Which evidence is relevant depends on family history, category and authority review. The portal’s live attachment list and competent authority decide the applicable documents."
+    ]
+  },
+  {
+    "id": "scholarship",
+    "name": "Scholarship",
+    "nameHi": "छात्रवृत्ति",
+    "icon": "GraduationCap",
+    "officialLink": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes",
+    "whereToApply": "Compare scheme eligibility first. Maharashtra students can use MahaDBT; central schemes onboarded for the academic year are listed on the National Scholarship Portal (NSP). Apply only through the scheme’s official portal.",
+    "fee": "Scholarship application charges, if any, vary by scheme. Check the official portal for current charges.",
+    "processingTime": "Deadlines and verification timelines vary by scheme and academic year. Check the official portal for current dates.",
+    "help": {
+      "intro": "Use the help and grievance channel on the portal where you apply.",
+      "channels": [
+        {
+          "label": "MahaDBT eligible schemes",
+          "detail": "Maharashtra scheme finder.",
+          "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes"
+        },
+        {
+          "label": "National Scholarship Portal",
+          "detail": "Central scholarships and applicant guidance.",
+          "url": "https://scholarships.gov.in/"
+        }
+      ],
+      "note": "Never share portal passwords, OTPs or full Aadhaar details."
+    },
+    "lastVerified": "2026-12-13",
+    "summary": "Common preparation checklist for Maharashtra MahaDBT and central NSP applications; each scheme has its own eligibility and attachment list.",
+    "questions": [
+      {
+        "id": "portal",
+        "label": "Where will you check/apply?",
+        "labelHi": "आप कहाँ योजना देखेंगे या आवेदन करेंगे?",
+        "options": [
+          {
+            "value": "maharashtra",
+            "label": "Maharashtra MahaDBT",
+            "labelHi": "महाराष्ट्र MahaDBT"
+          },
+          {
+            "value": "central",
+            "label": "Central National Scholarship Portal",
+            "labelHi": "केंद्रीय National Scholarship Portal"
+          }
+        ]
+      },
+      {
+        "id": "category",
+        "label": "Which category applies to the student?",
+        "labelHi": "विद्यार्थी पर कौन-सी श्रेणी लागू होती है?",
+        "options": [
+          {
+            "value": "open",
+            "label": "Open / no reserved category",
+            "labelHi": "खुली / आरक्षित श्रेणी नहीं"
+          },
+          {
+            "value": "scst",
+            "label": "SC or ST",
+            "labelHi": "SC या ST"
+          },
+          {
+            "value": "obc",
+            "label": "OBC / VJNT / SBC",
+            "labelHi": "OBC / VJNT / SBC"
+          },
+          {
+            "value": "other",
+            "label": "Another category / scheme-defined category",
+            "labelHi": "अन्य / योजना में परिभाषित श्रेणी"
+          }
+        ]
+      },
+      {
+        "id": "courseLevel",
+        "label": "What is the current course level?",
+        "labelHi": "वर्तमान पाठ्यक्रम स्तर क्या है?",
+        "options": [
+          {
+            "value": "school",
+            "label": "School",
+            "labelHi": "स्कूल"
+          },
+          {
+            "value": "undergraduate",
+            "label": "Undergraduate / diploma",
+            "labelHi": "स्नातक / डिप्लोमा"
+          },
+          {
+            "value": "professional",
+            "label": "Professional or postgraduate course",
+            "labelHi": "व्यावसायिक या स्नातकोत्तर पाठ्यक्रम"
+          }
+        ]
+      },
+      {
+        "id": "incomeRange",
+        "label": "What is the approximate annual family income?",
+        "labelHi": "परिवार की अनुमानित वार्षिक आय कितनी है?",
+        "options": [
+          {
+            "value": "under250k",
+            "label": "Up to ₹2.5 lakh",
+            "labelHi": "₹2.5 लाख तक"
+          },
+          {
+            "value": "250k500k",
+            "label": "₹2.5 lakh to ₹5 lakh",
+            "labelHi": "₹2.5 लाख से ₹5 लाख"
+          },
+          {
+            "value": "over500k",
+            "label": "Above ₹5 lakh",
+            "labelHi": "₹5 लाख से अधिक"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Student Aadhaar or permitted enrolment details",
+        "nameHi": "विद्यार्थी का आधार या अनुमत नामांकन विवरण",
+        "why": "NSP guidance requires Aadhaar for students assigned a number; it describes an enrolment ID route where Aadhaar is not yet available. Scheme requirements vary.",
+        "alternatives": [
+          "Aadhaar number as requested by the portal",
+          "Aadhaar Enrolment ID where the portal permits it"
+        ],
+        "ifMissing": "Follow the selected scheme’s current identity requirements.",
+        "showIf": {},
+        "source": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1"
+      },
+      {
+        "id": "income",
+        "name": "Family income certificate or income declaration",
+        "nameHi": "परिवार का आय प्रमाणपत्र या आय घोषणा",
+        "why": "MahaDBT schemes and NSP schemes may require income evidence. For example, central CSSS asks fresh applicants for a family income certificate; Maharashtra schemes specify their own certificate authority.",
+        "alternatives": [
+          "Income certificate from the competent authority specified by the selected scheme",
+          "Income declaration only where the scheme accepts it"
+        ],
+        "ifMissing": "Check the exact income proof and issuing authority in the selected scheme details.",
+        "showIf": {},
+        "source": "https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772"
+      },
+      {
+        "id": "caste",
+        "name": "Caste certificate, when applying to a category-based scheme",
+        "nameHi": "श्रेणी आधारित योजना के लिए जाति प्रमाणपत्र",
+        "why": "Reserved-category schemes ask for category/caste certification. The issuing authority and additional validity rules depend on scheme and course.",
+        "alternatives": [
+          "Valid caste certificate from the competent state authority"
+        ],
+        "ifMissing": "If you are not applying under a category-based scheme, this may not apply. Check the scheme.",
+        "showIf": {
+          "category": [
+            "scst",
+            "obc",
+            "other"
+          ]
+        },
+        "source": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1"
+      },
+      {
+        "id": "casteValidity",
+        "name": "Caste Validity Certificate where the scheme/course requires it",
+        "nameHi": "योजना या पाठ्यक्रम द्वारा माँगा गया जाति वैधता प्रमाणपत्र",
+        "why": "Some Maharashtra MahaDBT professional degree and postgraduate schemes explicitly require caste validity; it is not universal for every scheme or course.",
+        "alternatives": [
+          "Caste validity certificate issued by the competent scrutiny committee"
+        ],
+        "ifMissing": "Check scheme details for your exact course; do not treat this as universal.",
+        "showIf": {
+          "category": [
+            "scst",
+            "obc"
+          ],
+          "courseLevel": "professional"
+        },
+        "source": "https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772"
+      },
+      {
+        "id": "domicile",
+        "name": "Domicile or residence proof if required",
+        "nameHi": "आवश्यक होने पर अधिवास या निवास प्रमाण",
+        "why": "State schemes may require Maharashtra domicile/residence proof. Central schemes may set different residence rules.",
+        "alternatives": [
+          "Maharashtra domicile certificate or other proof specified by scheme"
+        ],
+        "ifMissing": "Check the selected scheme’s official eligibility and document list.",
+        "showIf": {},
+        "source": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes"
+      },
+      {
+        "id": "marksheet",
+        "name": "Latest marksheet or qualifying examination result",
+        "nameHi": "नवीनतम अंकपत्र या अर्हक परीक्षा का परिणाम",
+        "why": "Official guidance asks fresh/renewal applicants for academic results; the exact examination depends on scheme and year.",
+        "alternatives": [
+          "Previous year or qualifying examination marksheet",
+          "Class 12 marksheet for applicable central CSSS fresh applications"
+        ],
+        "ifMissing": "Use the academic record specified by the selected scheme.",
+        "showIf": {},
+        "source": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1"
+      },
+      {
+        "id": "admission",
+        "name": "Admission, enrolment or bonafide proof",
+        "nameHi": "प्रवेश, नामांकन या बोनाफाइड प्रमाण",
+        "why": "Scholarship applications ask for academic and institution details; NSP SOP says provide a bonafide student certificate in the no-Aadhaar route. Some schemes ask admission proof.",
+        "alternatives": [
+          "Admission letter or fee receipt, if required",
+          "Bonafide certificate or enrolment proof"
+        ],
+        "ifMissing": "Confirm whether the selected scheme requires an uploaded admission document.",
+        "showIf": {},
+        "source": "https://scholarships.gov.in/public/FAQ/NSP_SOP.pdf"
+      },
+      {
+        "id": "bank",
+        "name": "Active bank passbook/account details linked with Aadhaar for DBT",
+        "nameHi": "DBT के लिए आधार से जुड़ी सक्रिय बैंक पासबुक/खाता जानकारी",
+        "why": "Scholarship DBT guidance says the bank account should be Aadhaar seeded for payment; NSP asks bank details and recommends a functional account.",
+        "alternatives": [
+          "Passbook front page showing student/account holder name and account details",
+          "Aadhaar seeding confirmation from bank, where scheme requires it"
+        ],
+        "ifMissing": "Ensure the account is active and linked as required by your scheme. Never share full account details outside the official portal.",
+        "showIf": {},
+        "source": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Select the exact scheme before preparing uploads",
+        "fix": "The portal lists scheme-specific eligibility and document rules; this common checklist is only a starting point.",
+        "source": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes"
+      },
+      {
+        "title": "Match income and category records to the scheme",
+        "fix": "Check issuing authority, income threshold and validity requirements in the selected scheme details.",
+        "source": "https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772"
+      },
+      {
+        "title": "Keep the DBT account active and Aadhaar seeded when required",
+        "fix": "NSP guidance says scholarship payments are sent to an Aadhaar-seeded bank account and applicants should keep the account functional.",
+        "source": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MahaDBT: find eligible schemes",
+        "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "MahaDBT example scheme: required documents and caste validity conditions",
+        "url": "https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "National Scholarship Portal",
+        "url": "https://scholarships.gov.in/",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "NSP CSSS official FAQ: uploads and Aadhaar-seeded account",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "NSP official application SOP",
+        "url": "https://scholarships.gov.in/public/FAQ/NSP_SOP.pdf",
+        "checked": "2026-12-13"
+      }
+    ],
+    "unverified": [
+      "Scholarship documents, income ceilings, category rules, deadlines and course eligibility differ across schemes and academic years. Use the selected scheme’s current official details as the final checklist."
+    ]
   }
 ]

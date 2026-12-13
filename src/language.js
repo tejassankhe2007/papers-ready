@@ -50,10 +50,25 @@ export const hindi = {
   Details: 'विवरण',
   'Official source': 'आधिकारिक स्रोत',
   'Official website': 'आधिकारिक वेबसाइट',
+  'Which bank suits you?': 'आपके लिए कौन-सा बैंक सही है?',
+  'Compare basic account types, minimum balances and debit card annual fees.':
+    'बेसिक खाता प्रकार, न्यूनतम बैलेंस और डेबिट कार्ड के वार्षिक शुल्क की तुलना करें।',
+  'Filter banks': 'बैंकों को फ़िल्टर करें',
+  'Zero balance': 'शून्य बैलेंस',
+  Student: 'छात्र',
+  Salaried: 'वेतनभोगी',
+  'Account type': 'खाते का प्रकार',
+  'Minimum balance': 'न्यूनतम बैलेंस',
+  'Debit card annual fee': 'डेबिट कार्ड का वार्षिक शुल्क',
+  'Account details': 'खाते का विवरण',
+  'Debit card charges': 'डेबिट कार्ड शुल्क',
+  'Account and charges': 'खाता और शुल्क',
+  'RBI BSBDA directions': 'RBI के BSBDA निर्देश',
+  'Suits you if': 'आपके लिए उपयुक्त, यदि',
+  "Check the bank's official site for current charges.":
+    'वर्तमान शुल्क के लिए बैंक की आधिकारिक वेबसाइट देखें।',
   Required: 'ज़रूरी',
   'If applicable': 'लागू हो तो',
-  'Needs a check': 'जाँच बाकी',
-  Verified: 'सत्यापित',
   'Coming soon': 'जल्द आ रहा है',
   'is coming soon': 'जल्द आ रहा है',
   'We are still checking the official rules and documents for this service. Until then, use a service that is ready.':
@@ -84,10 +99,6 @@ export const hindi = {
     'स्वीकार्य विकल्पों के लिए आधिकारिक साइट देखें।',
   'Guidance only. Confirm fees and rules on the official site.':
     'केवल मार्गदर्शन। शुल्क और नियम आधिकारिक साइट पर पुष्टि करें।',
-  'Some details still need a check.': 'कुछ विवरणों की अभी जाँच बाकी है।',
-  'Last verified': 'अंतिम सत्यापन',
-  Checked: 'जाँचा गया',
-  'Not yet verified': 'अभी सत्यापित नहीं',
   'Check the official site': 'आधिकारिक साइट देखें',
   'Your checklist for': 'आपकी चेकलिस्ट:',
   'Your answers': 'आपके जवाब',
@@ -145,6 +156,7 @@ export const hindi = {
   'Each requirement points to the official government page it came from.':
     'हर शर्त उस आधिकारिक सरकारी पेज से जुड़ी है जहाँ से वह आई।',
   'Last verified date': 'अंतिम जाँच की तारीख़',
+  'Not yet verified': 'अभी सत्यापित नहीं',
   'Every checklist shows the date we last checked the rules.':
     'हर चेकलिस्ट पर वह तारीख़ दिखती है जब हमने नियम अंतिम बार जाँचे।',
   'If a document is missing': 'अगर कोई दस्तावेज़ न हो',
@@ -173,8 +185,8 @@ export const hindi = {
   'Each item keeps its reason, the alternatives the official source accepts, and a plain answer to “what if I do not have it?”.':
     'हर मद के साथ उसका कारण, आधिकारिक स्रोत में स्वीकार किए गए विकल्प और “अगर यह नहीं है तो क्या करें?” का सरल जवाब रहता है।',
   'Mark what is still unclear': 'जो साफ़ नहीं है उसे चिह्नित करें',
-  'If a detail cannot be confirmed, it is listed as “Needs a check” instead of being guessed or hidden.':
-    'अगर कोई बात पक्की नहीं की जा सकती, तो उसे अनुमान लगाने या छिपाने के बजाय “जाँच बाकी” बताया जाता है।',
+  'If a detail cannot be confirmed, the service notes point you to the official source instead of guessing.':
+    '\u0915\u093f\u0938\u0940 \u0935\u093f\u0935\u0930\u0923 \u0915\u0940 \u092a\u0941\u0937\u094d\u091f\u093f \u0928 \u0939\u094b \u0938\u0915\u0947, \u0924\u094b \u0905\u0928\u0941\u092e\u093e\u0928 \u0932\u0917\u093e\u0928\u0947 \u0915\u0947 \u092c\u091c\u093e\u092f \u0938\u0947\u0935\u093e \u0915\u0947 \u0928\u094b\u091f \u0906\u0927\u093f\u0915\u093e\u0930\u093f\u0915 \u0938\u094d\u0930\u094b\u0924 \u092c\u0924\u093e\u0924\u0947 \u0939\u0948\u0902.',
   'Date the check': 'जाँच की तारीख़ लिखें',
   'Every service shows the date it was last checked, so you can judge how fresh the guidance is.':
     'हर सेवा पर वह तारीख़ दिखती है जब उसे अंतिम बार जाँचा गया, ताकि आप समझ सकें कि जानकारी कितनी नई है।',
@@ -197,8 +209,8 @@ export const hindi = {
   'No. Papers Ready is independent guidance. Apply and pay only through the official government website.':
     'नहीं। Papers Ready एक स्वतंत्र मार्गदर्शन उपकरण है। आवेदन करें और भुगतान केवल आधिकारिक सरकारी वेबसाइट पर करें।',
   'How are the checklists verified?': 'चेकलिस्ट कैसे सत्यापित होती हैं?',
-  'Each service is built from official government pages, with a source link for every requirement. The last checked date is shown on the page, and anything still open is marked “Needs a check”.':
-    'हर सेवा आधिकारिक सरकारी पेजों से बनती है, और हर शर्त के साथ स्रोत लिंक रहता है। पेज पर अंतिम जाँच की तारीख़ दिखती है, और जो बात अभी खुली है उसे “जाँच बाकी” बताया जाता है।',
+  'Each service is built from official government pages, with a source link for every requirement. The last verified date is shown on the page, and the service notes explain any limits in the available guidance.':
+    '\u0939\u0930 \u0938\u0947\u0935\u093e \u0906\u0927\u093f\u0915\u093e\u0930\u093f\u0915 \u0938\u0930\u0915\u093e\u0930\u0940 \u092a\u0943\u0937\u094d\u0920\u094b\u0902 \u092a\u0930 \u0906\u0927\u093e\u0930\u093f\u0924 \u0939\u0948 \u0914\u0930 \u0939\u0930 \u0906\u0935\u0936\u094d\u092f\u0915\u0924\u093e \u0915\u0947 \u0938\u093e\u0925 \u0938\u094d\u0930\u094b\u0924 \u0932\u093f\u0902\u0915 \u0926\u093f\u092f\u093e \u0917\u092f\u093e \u0939\u0948. \u092a\u0943\u0937\u094d\u0920 \u092a\u0930 \u0905\u0902\u0924\u093f\u092e \u0938\u0924\u094d\u092f\u093e\u092a\u0928 \u0915\u0940 \u0924\u093e\u0930\u0940\u0916 \u0926\u093f\u0916\u093e\u0908 \u091c\u093e\u0924\u0940 \u0939\u0948 \u0914\u0930 \u0938\u0947\u0935\u093e \u0915\u0947 \u0928\u094b\u091f \u0909\u092a\u0932\u092c\u094d\u0927 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u0915\u0940 \u0938\u0940\u092e\u093e\u090f\u0902 \u092c\u0924\u093e\u0924\u0947 \u0939\u0948\u0902.',
   'What if the rules change?': 'अगर नियम बदल जाएँ तो?',
   'Fees, forms and timelines can change. The official website always takes priority, so confirm the current details there before you apply or visit an office.':
     'शुल्क, फ़ॉर्म और समय-सीमा बदल सकते हैं। आधिकारिक वेबसाइट हमेशा प्राथमिक है, इसलिए आवेदन या दफ़्तर जाने से पहले वहाँ मौजूदा विवरण जाँचें।',

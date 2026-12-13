@@ -1,9 +1,4 @@
-import {
-  AlertTriangle,
-  CheckCircle2,
-  ExternalLink,
-  GitPullRequest,
-} from 'lucide-react'
+import { ExternalLink, GitPullRequest } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import PageHeader from '../components/PageHeader.jsx'
 import tasks from '../data/tasks.json'
@@ -18,21 +13,6 @@ function domainOf(url) {
   } catch {
     return url
   }
-}
-
-function StatusBadge({ pending }) {
-  const { t } = useLanguage()
-  return pending ? (
-    <span className="badge-warn">
-      <AlertTriangle aria-hidden="true" className="h-3.5 w-3.5" />
-      {t('Needs a check')}
-    </span>
-  ) : (
-    <span className="badge-success">
-      <CheckCircle2 aria-hidden="true" className="h-3.5 w-3.5" />
-      {t('Verified')}
-    </span>
-  )
 }
 
 function SourceLink({ task, className = '' }) {
@@ -126,7 +106,6 @@ function Sources() {
                 <th scope="col" className="px-4 py-3 font-medium">
                   {t('Not yet verified')}
                 </th>
-                <th scope="col" className="w-[16%] px-4 py-3 font-medium">{t('Status')}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-hairline">
@@ -156,9 +135,6 @@ function Sources() {
                     <td className="px-4 py-4">
                       <GapList gaps={gaps} />
                     </td>
-                    <td className="px-4 py-4">
-                      <StatusBadge pending={gaps.length > 0} />
-                    </td>
                   </tr>
                 )
               })}
@@ -184,7 +160,6 @@ function Sources() {
                   >
                     {lang === 'hi' ? (task.nameHi ?? task.name) : task.name}
                   </Link>
-                  <StatusBadge pending={gaps.length > 0} />
                 </div>
 
                 <dl className="mt-4 space-y-3 text-sm">
