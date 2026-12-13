@@ -1,6 +1,4 @@
-import { createContext, useContext } from 'react'
-
-export const STORAGE_KEY = 'papers-ready-lang'
+import { useLanguage as useI18nLanguage } from './i18n/useLanguage.js'
 
 /**
  * English source strings are the lookup keys. Anything missing falls back to
@@ -57,6 +55,11 @@ export const hindi = {
   'Needs a check': 'जाँच बाकी',
   Verified: 'सत्यापित',
   'Coming soon': 'जल्द आ रहा है',
+  'is coming soon': 'जल्द आ रहा है',
+  'We are still checking the official rules and documents for this service. Until then, use a service that is ready.':
+    'हम अभी इस सेवा के आधिकारिक नियम और दस्तावेज़ जाँच रहे हैं। तब तक किसी तैयार सेवा का उपयोग करें।',
+  'See ready services': 'तैयार सेवाएँ देखें',
+  'Ready to use today': 'आज ही उपयोग करें',
   'Awaiting verification': 'सत्यापन बाकी',
   'Ready to go': 'तैयार',
   'Your readiness': 'आपकी तैयारी',
@@ -283,20 +286,19 @@ export const hindi = {
     'लिंक गलत हो सकता है, या पेज हट गया हो।',
 }
 
-export function readLang() {
-  try {
-    return window.localStorage.getItem(STORAGE_KEY) === 'hi' ? 'hi' : 'en'
-  } catch {
-    return 'en'
-  }
-}
-
-export const LanguageContext = createContext(null)
-
+/**
+ * Screens in this redesign pass English sentences to `t()`. The shared i18n
+ * layer knows dotted keys and falls back to the key it was given, so English
+ * works unchanged; this adapter adds the sentence-keyed Hindi copy below.
+ */
 export function useLanguage() {
-  const context = useContext(LanguageContext)
-  if (!context) {
-    throw new Error('useLanguage must be used inside LanguageProvider')
+  const base = useI18nLanguage()
+
+  function t(key, values) {
+    const value = base.t(key, values)
+    if (value !== key || base.language !== 'hi') return value
+    return hindi[key] ?? key
   }
-  return context
+
+  return { lang: base.language, setLang: base.setLanguage, t }
 }

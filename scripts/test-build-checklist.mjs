@@ -406,12 +406,59 @@ const voterIdCases = [
   },
 ]
 
+const incomeCertificateCases = [
+  {
+    name: 'Adult · general purpose',
+    answers: { applicantAge: 'adult', purpose: 'general', applicationStage: 'preparing' },
+    expected: ['identityProof', 'addressProof', 'selfDeclaration'],
+  },
+  {
+    name: 'Minor · medical facility',
+    answers: { applicantAge: 'minor', purpose: 'medical', applicationStage: 'preparing' },
+    expected: ['identityProof', 'addressProof', 'selfDeclaration', 'minorAgeProof', 'medicalCertificate'],
+  },
+]
+
+const rationCardCases = [
+  {
+    name: 'New card',
+    answers: { requestType: 'newCard', cardCategory: 'yellow', applicationStage: 'preparing' },
+    expected: ['newCardAddressProof', 'form1'],
+  },
+  {
+    name: 'Change address',
+    answers: { requestType: 'addressChange', cardCategory: 'unknown', applicationStage: 'preparing' },
+    expected: ['addressChangeProof', 'form14'],
+  },
+  {
+    name: 'Add a child under 16',
+    answers: { requestType: 'addChild', cardCategory: 'unknown', applicationStage: 'preparing' },
+    expected: ['childBirthCertificate', 'form8'],
+  },
+]
+
+const domicileCertificateCases = [
+  {
+    name: 'Adult · Talathi residence proof',
+    answers: { applicantAge: 'adult', residenceEvidence: 'talathi', applicationStage: 'preparing' },
+    expected: ['identityProof', 'addressProof', 'residenceProofTalathi', 'selfDeclaration'],
+  },
+  {
+    name: 'Minor · Gram Sevak residence proof',
+    answers: { applicantAge: 'minor', residenceEvidence: 'gramSevak', applicationStage: 'preparing' },
+    expected: ['identityProof', 'addressProof', 'residenceProofGramSevak', 'selfDeclaration', 'minorAgeProof'],
+  },
+]
+
 const casesByTask = [
   { taskId: 'passport', cases: passportCases },
   { taskId: 'driving-licence', cases: drivingLicenceCases },
   { taskId: 'pan', cases: panCases },
   { taskId: 'aadhaar-update', cases: aadhaarCases },
   { taskId: 'voter-id', cases: voterIdCases },
+  { taskId: 'income-certificate', cases: incomeCertificateCases },
+  { taskId: 'ration-card', cases: rationCardCases },
+  { taskId: 'domicile-certificate', cases: domicileCertificateCases },
 ]
 
 let failures = 0

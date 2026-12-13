@@ -18,6 +18,17 @@
     letter-spacing: -0.021em;
   }
 
+  /* Hindi mode uses the Devanagari face from index.html. */
+  html[lang='hi'] body {
+    @apply font-devanagari;
+    line-height: 1.65;
+  }
+
+  html[lang='hi'] .font-display {
+    font-family: 'Noto Sans Devanagari', 'Poppins', 'Inter', system-ui,
+      sans-serif;
+  }
+
   h1,
   h2,
   h3,

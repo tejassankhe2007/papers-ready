@@ -8,6 +8,8 @@ function TaskCard({ task }) {
   const Icon = task.icon
   const verified = formatDate(task.lastVerified)
   const displayName = lang === 'hi' ? (task.nameHi ?? task.name) : task.name
+  const description =
+    lang === 'hi' ? (task.descriptionHi ?? task.description) : task.description
 
   if (!task.available) {
     return (
@@ -35,7 +37,7 @@ function TaskCard({ task }) {
             </p>
           )}
           <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-secondary">
-            {task.summary ?? task.description}
+            {task.summary ?? description}
           </p>
         </div>
 
@@ -74,7 +76,7 @@ function TaskCard({ task }) {
           </p>
         )}
         <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-secondary transition-colors duration-300 ease-gsd group-hover:text-on-ink-muted group-focus-visible:text-on-ink-muted">
-          {task.summary ?? task.description}
+          {task.summary ?? description}
         </p>
       </div>
 

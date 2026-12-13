@@ -2,8 +2,16 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, Check, FileQuestion, Info } from 'lucide-react'
 import Breadcrumbs from '../components/Breadcrumbs.jsx'
-import tasks from '../data/tasks.json'
+import ComingSoon from './ComingSoon.jsx'
+import { getCatalogTask } from '../data/taskCatalog.js'
+import { getTaskData, isTaskComplete } from '../data/taskAvailability.js'
 import { buildChecklistPath } from '../utils/shareLink.js'
+import {
+  getDraftStorage,
+  readDraft,
+  writeDraft,
+} from '../utils/questionDraft.js'
+import { useLanguage } from '../language.js'
 
 function UnknownTask() {
   return (
@@ -27,11 +35,15 @@ function UnknownTask() {
 function Questions() {
   const { id } = useParams()
   const navigate = useNavigate()
-  const task = useMemo(() => tasks.find((item) => item.id === id), [id])
+  const { lang } = useLanguage()
+  const task = useMemo(() => getTaskData(id), [id])
+  const catalogTask = useMemo(() => getCatalogTask(id), [id])
   const questions = task?.questions ?? []
 
-  const [currentIndex, setCurrentIndex] = useState(0)
-  const [answers, setAnswers] = useState({})
+  // Answers and the current position live in sessionStorage, so going Back
+  // from the checklist or refreshing this page keeps earlier answers.
+  const [draft, setDraft] = useState(() => readDraft(getDraftStorage(), task))
+  const { answers, currentIndex } = draft
   const headingRef = useRef(null)
   const optionRefs = useRef([])
   const isFirstRender = useRef(true)
@@ -46,8 +58,12 @@ function Questions() {
     headingRef.current?.focus()
   }, [currentIndex])
 
-  if (!task || questions.length === 0) {
+  if (!catalogTask) {
     return <UnknownTask />
+  }
+
+  if (!task || !isTaskComplete(task)) {
+    return <ComingSoon task={catalogTask} />
   }
 
   const question = questions[currentIndex]
@@ -63,20 +79,36 @@ function Questions() {
   const isLastQuestion = currentIndex === questions.length - 1
   const progress = Math.round(((currentIndex + 1) / questions.length) * 100)
   const tabbableIndex = selectedIndex >= 0 ? selectedIndex : 0
+  const taskName = lang === 'hi' ? (task.nameHi ?? task.name) : task.name
+
+  function saveDraft(nextAnswers, nextIndex) {
+    writeDraft(getDraftStorage(), task, {
+      answers: nextAnswers,
+      currentIndex: nextIndex,
+    })
+    setDraft({ answers: nextAnswers, currentIndex: nextIndex })
+  }
 
   function select(value) {
-    setAnswers((previous) => ({ ...previous, [question.id]: value }))
+    setDraft((previous) => ({
+      ...previous,
+      answers: { ...previous.answers, [question.id]: value },
+    }))
   }
 
   function goNext() {
     if (!selectedValue) return
 
     if (isLastQuestion) {
+      writeDraft(getDraftStorage(), task, {
+        answers,
+        currentIndex,
+      })
       navigate(buildChecklistPath(task, answers))
       return
     }
 
-    setCurrentIndex((index) => index + 1)
+    saveDraft(answers, currentIndex + 1)
   }
 
   function goBack() {
@@ -85,7 +117,7 @@ function Questions() {
       return
     }
 
-    setCurrentIndex((index) => index - 1)
+    saveDraft(answers, currentIndex - 1)
   }
 
   function handleKeyDown(event) {
@@ -122,7 +154,7 @@ function Questions() {
         items={[
           { label: 'Home', to: '/' },
           { label: 'Services', to: '/services' },
-          { label: task.name, to: `/task/${task.id}` },
+          { label: taskName, to: `/task/${task.id}` },
           { label: 'Questions' },
         ]}
       />
@@ -132,7 +164,7 @@ function Questions() {
           Question {currentIndex + 1} of {questions.length}
         </p>
         <Link to={`/task/${task.id}`} className="badge-neutral hover:text-ink">
-          {task.name}
+          {taskName}
         </Link>
       </div>
 

@@ -10,7 +10,8 @@ import {
 import { Link, useParams } from 'react-router-dom'
 import Callout from '../components/Callout.jsx'
 import PageHeader from '../components/PageHeader.jsx'
-import tasks from '../data/tasks.json'
+import { getCatalogTask } from '../data/taskCatalog.js'
+import { getTaskData, isTaskComplete } from '../data/taskAvailability.js'
 import { useLanguage } from '../language.js'
 import { factText, formatDate } from '../utils/format.js'
 
@@ -49,12 +50,13 @@ function FactRow({ label, value, index = 0 }) {
 function TaskOverview() {
   const { lang, t } = useLanguage()
   const { id } = useParams()
-  const task = tasks.find((item) => item.id === id)
+  const task = getTaskData(id)
+  const catalogTask = getCatalogTask(id)
 
-  if (!task || !Array.isArray(task.questions) || task.questions.length === 0) {
+  if (!catalogTask || !task || !isTaskComplete(task)) {
     return (
       <div className="bg-page">
-        <UnavailableTask found={Boolean(task)} />
+        <UnavailableTask found={Boolean(catalogTask)} />
       </div>
     )
   }

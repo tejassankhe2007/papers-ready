@@ -16,7 +16,9 @@ import PrintChecklist from '../components/PrintChecklist.jsx'
 import RejectionTips from '../components/RejectionTips.jsx'
 import SummaryPanel from '../components/SummaryPanel.jsx'
 import TrustPanel from '../components/TrustPanel.jsx'
-import tasks from '../data/tasks.json'
+import ComingSoon from './ComingSoon.jsx'
+import { getCatalogTask } from '../data/taskCatalog.js'
+import { getTaskData, isTaskComplete } from '../data/taskAvailability.js'
 import { useLanguage } from '../language.js'
 import { buildChecklist, calculateReadiness } from '../utils/buildChecklist.js'
 import {
@@ -461,7 +463,8 @@ function Checklist() {
   const [searchParams] = useSearchParams()
   const queryString = searchParams.toString()
 
-  const task = useMemo(() => tasks.find((item) => item.id === id), [id])
+  const task = useMemo(() => getTaskData(id), [id])
+  const catalogTask = useMemo(() => getCatalogTask(id), [id])
   const answers = useMemo(
     () => Object.fromEntries(new URLSearchParams(queryString).entries()),
     [queryString],
@@ -475,8 +478,12 @@ function Checklist() {
     [task, answers],
   )
 
-  if (!task || !Array.isArray(task.questions) || task.questions.length === 0) {
+  if (!catalogTask) {
     return <UnknownTask />
+  }
+
+  if (!task || !isTaskComplete(task)) {
+    return <ComingSoon task={catalogTask} />
   }
 
   const validation = validateAnswers(task, answers)
