@@ -79,22 +79,26 @@ function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="relative isolate -mt-16 overflow-hidden border-b border-ink-deep bg-ink text-on-ink">
-        <picture aria-hidden="true" className="absolute inset-0 -z-10">
-          <source media="(min-width: 768px)" srcSet="/hero/office-desktop.jpg" />
+      <section className="on-dark relative isolate -mt-16 overflow-hidden border-b border-ink-deep bg-ink text-on-ink">
+        <picture aria-hidden="true" className="absolute inset-0 -z-10 block">
+          <source media="(min-width: 1024px)" srcSet="/hero/office-desktop.jpg" />
           <img
             src="/hero/office-mobile.jpg"
             alt=""
-            className="h-full w-full object-cover object-[64%_50%] md:object-center"
+            className="h-full w-full object-cover object-[64%_50%] lg:h-auto lg:object-center"
             fetchPriority="high"
           />
         </picture>
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-gradient-to-b from-ink/65 via-ink/55 to-ink/95 md:bg-gradient-to-r md:from-ink/95 md:via-ink/72 md:to-ink/20"
+          className="absolute inset-0 -z-10 bg-gradient-to-b from-ink/55 via-ink/50 to-ink/92 md:bg-gradient-to-r md:from-ink/85 md:via-ink/45 md:to-ink/20"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 bottom-0 -z-10 h-36 bg-gradient-to-t from-ink via-ink/60 to-transparent"
         />
 
-        <div className="container-page grid items-center gap-12 pb-16 pt-24 sm:pb-20 sm:pt-28 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:pb-24 lg:pt-32">
+        <div className="container-page grid items-start gap-10 pb-12 pt-24 sm:pb-16 sm:pt-28 lg:min-h-[56.28vw] lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-12 lg:pb-16 lg:pt-28 xl:grid-cols-[minmax(0,1fr)_400px]">
           <div>
             <p className="badge-on-ink" data-reveal style={{ '--d': '0ms' }}>
               <Sparkles aria-hidden="true" className="h-3.5 w-3.5 text-lime" />
@@ -102,14 +106,14 @@ function Home() {
             </p>
 
             <h1
-              className="line-mask mt-5 max-w-[16ch] text-display-xl text-balance text-on-ink"
+              className="line-mask mt-4 max-w-[24ch] text-display-md text-balance text-on-ink"
               style={{ '--d': '0ms' }}
             >
               <span>{t('Know which documents to carry before you go to the office.')}</span>
             </h1>
 
             <p
-              className="mt-5 max-w-xl text-lg leading-relaxed text-on-ink-muted"
+              className="mt-4 max-w-xl text-base leading-relaxed text-on-ink-muted sm:text-lg"
               data-reveal
               style={{ '--d': '160ms' }}
             >
@@ -120,7 +124,7 @@ function Home() {
 
             <form
               onSubmit={handleSearch}
-              className="mt-7 max-w-xl"
+              className="mt-6 max-w-xl"
               role="search"
               data-reveal
               style={{ '--d': '260ms' }}
@@ -157,7 +161,7 @@ function Home() {
             </form>
 
             <div
-              className="mt-6 flex flex-wrap items-center gap-2"
+              className="mt-5 flex flex-wrap items-center gap-2"
               data-reveal
               style={{ '--d': '420ms' }}
             >
@@ -181,7 +185,7 @@ function Home() {
               </button>
             </div>
 
-            <div className="mt-7 flex flex-wrap gap-2">
+            <div className="mt-6 flex flex-wrap gap-2">
               {quickServices.map((task, index) => (
                 <button
                   key={task.id}
@@ -197,7 +201,7 @@ function Home() {
             </div>
 
             <ul
-              className="mt-8 flex flex-col gap-2.5 text-sm text-on-ink-muted sm:flex-row sm:flex-wrap sm:gap-x-6"
+              className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm text-on-ink-muted"
               data-reveal
               style={{ '--d': '520ms' }}
             >
@@ -215,7 +219,7 @@ function Home() {
           </div>
 
           <div
-            className="mx-auto w-full max-w-md lg:mx-0"
+            className="-mx-1 w-auto md:mx-auto md:max-w-xl lg:mx-0 lg:w-full lg:max-w-none"
             data-reveal="scale"
             style={{ '--d': '120ms' }}
           >
