@@ -65,7 +65,7 @@ const benefits = [
 ]
 
 function Home() {
-  const { t } = useLanguage()
+  const { lang, t } = useLanguage()
   const navigate = useNavigate()
   const [query, setQuery] = useState('')
   const popular = useMemo(() => popularTasks, [])
@@ -79,23 +79,37 @@ function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="border-b border-hairline bg-page">
-        <div className="container-page grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-24">
+      <section className="relative isolate -mt-16 overflow-hidden border-b border-ink-deep bg-ink text-on-ink">
+        <picture aria-hidden="true" className="absolute inset-0 -z-10">
+          <source media="(min-width: 768px)" srcSet="/hero/office-desktop.jpg" />
+          <img
+            src="/hero/office-mobile.jpg"
+            alt=""
+            className="h-full w-full object-cover object-[64%_50%] md:object-center"
+            fetchPriority="high"
+          />
+        </picture>
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-b from-ink/65 via-ink/55 to-ink/95 md:bg-gradient-to-r md:from-ink/95 md:via-ink/72 md:to-ink/20"
+        />
+
+        <div className="container-page grid items-center gap-12 pb-16 pt-24 sm:pb-20 sm:pt-28 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:pb-24 lg:pt-32">
           <div>
-            <p className="badge-neutral" data-reveal style={{ '--d': '0ms' }}>
-              <Sparkles aria-hidden="true" className="h-3.5 w-3.5 text-ink" />
+            <p className="badge-on-ink" data-reveal style={{ '--d': '0ms' }}>
+              <Sparkles aria-hidden="true" className="h-3.5 w-3.5 text-lime" />
               {t('Official sources only')}
             </p>
 
             <h1
-              className="line-mask mt-5 max-w-[16ch] text-display-xl text-balance text-ink"
+              className="line-mask mt-5 max-w-[16ch] text-display-xl text-balance text-on-ink"
               style={{ '--d': '0ms' }}
             >
               <span>{t('Know which documents to carry before you go to the office.')}</span>
             </h1>
 
             <p
-              className="mt-5 max-w-xl text-lg leading-relaxed text-secondary"
+              className="mt-5 max-w-xl text-lg leading-relaxed text-on-ink-muted"
               data-reveal
               style={{ '--d': '160ms' }}
             >
@@ -150,7 +164,7 @@ function Home() {
               <button
                 type="button"
                 onClick={() => navigate('/services')}
-                className="btn-primary group"
+                className="btn-lime group"
               >
                 {t('Check my documents')}
                 <ArrowRight
@@ -161,7 +175,7 @@ function Home() {
               <button
                 type="button"
                 onClick={() => navigate('/how-it-works')}
-                className="btn-secondary"
+                className="btn-on-dark"
               >
                 {t('How we verify')}
               </button>
@@ -175,15 +189,15 @@ function Home() {
                   onClick={() => navigate(`/task/${task.id}`)}
                   data-reveal
                   style={{ '--d': `${320 + index * 40}ms` }}
-                  className="rounded-pill border border-hairline-strong bg-surface px-3.5 py-1.5 text-sm text-ink transition-colors duration-300 ease-gsd hover:border-ink hover:bg-surface-muted"
+                  className="rounded-pill border border-on-ink/25 bg-white/5 px-3.5 py-1.5 text-sm text-on-ink transition-colors duration-300 ease-gsd hover:border-lime hover:bg-white/10"
                 >
-                  {task.name}
+                  {lang === 'hi' ? (task.nameHi ?? task.name) : task.name}
                 </button>
               ))}
             </div>
 
             <ul
-              className="mt-8 flex flex-col gap-2.5 text-sm text-secondary sm:flex-row sm:flex-wrap sm:gap-x-6"
+              className="mt-8 flex flex-col gap-2.5 text-sm text-on-ink-muted sm:flex-row sm:flex-wrap sm:gap-x-6"
               data-reveal
               style={{ '--d': '520ms' }}
             >
@@ -193,7 +207,7 @@ function Home() {
                 'Nothing stored on a server',
               ].map((item) => (
                 <li key={item} className="inline-flex items-center gap-2">
-                  <CheckCircle2 aria-hidden="true" className="h-4 w-4 shrink-0 text-ink" />
+                  <CheckCircle2 aria-hidden="true" className="h-4 w-4 shrink-0 text-lime" />
                   {t(item)}
                 </li>
               ))}
