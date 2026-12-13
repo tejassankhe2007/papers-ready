@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useCallback, useRef, useState } from 'react'
 import { FileCheck2, Menu } from 'lucide-react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import LanguageToggle from './LanguageToggle.jsx'
@@ -26,12 +26,12 @@ function Navbar() {
   // the page moves.
   const overlay = pathname === '/' && !scrolled
 
-  function closeDrawer({ restoreFocus = true } = {}) {
+  const closeDrawer = useCallback(({ restoreFocus = true } = {}) => {
     setDrawerOpen(false)
     if (restoreFocus) {
       window.requestAnimationFrame(() => menuButtonRef.current?.focus())
     }
-  }
+  }, [])
 
   return (
     <header

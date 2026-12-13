@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { createPortal } from 'react-dom'
 import { FileCheck2, X } from 'lucide-react'
 import { NavLink } from 'react-router-dom'
 import LanguageToggle from './LanguageToggle.jsx'
@@ -47,21 +48,34 @@ function MobileDrawer({ open, onClose, links }) {
     const previousOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
 
+    // If the viewport grows past the drawer breakpoint while it is open, close
+    // it so the body scroll lock is always released.
+    const desktop = window.matchMedia('(min-width: 1024px)')
+    function handleDesktop(event) {
+      if (event.matches) onClose()
+    }
+    desktop.addEventListener('change', handleDesktop)
+
     return () => {
       document.removeEventListener('keydown', handleKeyDown)
+      desktop.removeEventListener('change', handleDesktop)
       document.body.style.overflow = previousOverflow
     }
   }, [open, onClose])
 
   if (!open) return null
 
-  return (
-    <div className="fixed inset-0 z-[70] lg:hidden">
+  // Render outside the sticky header. The header gets `backdrop-filter` once
+  // the page scrolls, and a filtered ancestor becomes the containing block for
+  // `position: fixed` children — which collapsed the drawer to the header's
+  // height on mobile. A portal keeps it anchored to the viewport.
+  return createPortal(
+    <div className="fixed inset-0 z-[70] overflow-hidden lg:hidden">
       <button
         type="button"
         aria-label={t('Close menu')}
         onClick={onClose}
-        className="absolute inset-0 h-full w-full animate-fade-in bg-ink/40 backdrop-blur-sm [animation-duration:300ms]"
+        className="absolute inset-0 h-full w-full animate-fade-in touch-none bg-ink/40 backdrop-blur-sm [animation-duration:300ms]"
       />
 
       <div
@@ -70,7 +84,11 @@ function MobileDrawer({ open, onClose, links }) {
         role="dialog"
         aria-modal="true"
         aria-label={t('Main menu')}
-        className="absolute right-0 top-0 flex h-full w-[min(20rem,86vw)] animate-drawer-in flex-col border-l border-hairline bg-surface px-6 pb-8 pt-5 shadow-panel"
+        style={{
+          paddingTop: 'max(1.25rem, env(safe-area-inset-top))',
+          paddingBottom: 'max(2rem, env(safe-area-inset-bottom))',
+        }}
+        className="absolute right-0 top-0 flex h-full w-[min(20rem,86vw)] animate-drawer-in flex-col overflow-y-auto overscroll-contain border-l border-hairline bg-surface px-6 shadow-panel"
       >
         <div className="flex items-center justify-between">
           <span className="inline-flex items-center gap-2 text-ink">
@@ -116,7 +134,8 @@ function MobileDrawer({ open, onClose, links }) {
           <LanguageToggle className="mt-2" />
         </div>
       </div>
-    </div>
+    </div>,
+    document.body,
   )
 }
 
