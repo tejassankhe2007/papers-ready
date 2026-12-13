@@ -41,6 +41,13 @@ const facts = [
 
 const stack = ['React', 'Vite', 'Tailwind CSS', 'React Router']
 
+const team = [
+  { name: 'Tejas Sankhe', role: 'Frontend Development', profileUrl: '' },
+  { name: 'Bhargav Raut', role: 'Frontend Development', profileUrl: '' },
+  { name: 'Harsh Patil', role: 'UI/UX Design', profileUrl: '' },
+  { name: 'Siddhi Patil', role: 'Research and Content', profileUrl: '' },
+]
+
 function About() {
   const { t } = useLanguage()
   return (
@@ -111,6 +118,40 @@ function About() {
                 </div>
               )
             })}
+          </div>
+        </section>
+
+        <section className="mt-12" aria-labelledby="team-heading">
+          <h2 id="team-heading" className="text-display-sm">
+            {t('Our Team')}
+          </h2>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            {team.map((member, index) => (
+              <article
+                key={member.name}
+                className="card"
+                data-reveal
+                style={{ '--d': `${Math.min(index, 5) * 70}ms` }}
+              >
+                <h3 className="font-display text-lg tracking-[-0.04em]">
+                  {member.name}
+                </h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-secondary">
+                  {t(member.role)}
+                </p>
+                {member.profileUrl && (
+                  <a
+                    href={member.profileUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="link-quiet mt-3 inline-flex min-h-touch items-center gap-1 text-sm"
+                  >
+                    {t('View profile')}
+                    <ExternalLink aria-hidden="true" className="h-3.5 w-3.5" />
+                  </a>
+                )}
+              </article>
+            ))}
           </div>
         </section>
 

@@ -257,6 +257,11 @@ export const hindi = {
   'Short questions, clear reasons and the next step for every document.':
     'छोटे सवाल, साफ़ कारण और हर दस्तावेज़ के लिए अगला कदम।',
   'Built for Rack It Up 2026': 'Rack It Up 2026 के लिए बनाया गया',
+  'Our Team': '\u0939\u092e\u093e\u0930\u0940 \u091f\u0940\u092e',
+  'Frontend Development': '\u092b\u094d\u0930\u0902\u091f\u090f\u0902\u0921 \u0935\u093f\u0915\u093e\u0938',
+  'UI/UX Design': 'UI/UX \u0921\u093f\u091c\u093c\u093e\u0907\u0928',
+  'Research and Content': '\u0905\u0928\u0941\u0938\u0902\u0927\u093e\u0928 \u0914\u0930 \u0938\u093e\u092e\u0917\u094d\u0930\u0940',
+  'View profile': '\u092a\u094d\u0930\u094b\u092b\u093c\u093e\u0907\u0932 \u0926\u0947\u0916\u0947\u0902',
   'A hackathon project built with React, Vite, Tailwind CSS and React Router. Checklists are data-driven, so a new service can be added without rebuilding the interface.':
     'React, Vite, Tailwind CSS और React Router से बना एक हैकाथॉन प्रोजेक्ट। चेकलिस्ट डेटा से चलती हैं, इसलिए इंटरफ़ेस बदले बिना नई सेवा जोड़ी जा सकती है।',
   'View the source on GitHub': 'GitHub पर स्रोत देखें',
