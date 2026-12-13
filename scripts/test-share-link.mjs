@@ -10,6 +10,7 @@ import {
   normalizeAnswers,
   validateAnswers,
 } from '../src/utils/shareLink.js'
+import { buildChecklist } from '../src/utils/buildChecklist.js'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const tasks = JSON.parse(
@@ -112,6 +113,35 @@ run('Includes checked document ids in a URL-safe share payload', () => {
   assert.match(url.searchParams.get('a'), /^[A-Za-z0-9_-]+$/)
   assert.match(url.searchParams.get('c'), /^[A-Za-z0-9_-]+$/)
   assert.deepEqual(decodeSharePayload(url.searchParams.get('c')), checked)
+})
+
+run('Rebuilds documents and checked items from a receiver link', () => {
+  const documents = buildChecklist(passport, passportAnswers)
+  assert.ok(documents.length > 0)
+  const checked = [documents[0].id]
+  const url = new URL(
+    buildShareUrl(passport, passportAnswers, 'https://papers.example', checked),
+  )
+  const receiverAnswers = decodeSharePayload(url.searchParams.get('a'))
+  const receiverDocuments = buildChecklist(passport, receiverAnswers)
+  const receiverChecked = decodeSharePayload(url.searchParams.get('c'))
+
+  assert.deepEqual(validateAnswers(passport, receiverAnswers).isValid, true)
+  assert.deepEqual(receiverDocuments.map(({ id }) => id), documents.map(({ id }) => id))
+  assert.deepEqual(receiverChecked, checked)
+})
+
+run('Refreshes the share URL when checked items change', () => {
+  const documents = buildChecklist(passport, passportAnswers)
+  const initiallyUnchecked = new URL(
+    buildShareUrl(passport, passportAnswers, 'https://papers.example', []),
+  )
+  const checked = [documents[0].id]
+  const afterChecking = new URL(
+    buildShareUrl(passport, passportAnswers, 'https://papers.example', checked),
+  )
+  assert.notEqual(initiallyUnchecked.searchParams.get('c'), afterChecking.searchParams.get('c'))
+  assert.deepEqual(decodeSharePayload(afterChecking.searchParams.get('c')), checked)
 })
 
 run('Accepts a complete, valid answer set', () => {

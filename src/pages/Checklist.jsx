@@ -176,7 +176,7 @@ function ChecklistView({ task, answers, documents, storageKey, sharedCheckedIds 
         typeof window === 'undefined' ? '' : window.location.origin,
         checkedIds,
       ),
-    [task, answers],
+    [task, answers, checkedIds],
   )
   const verified = formatDate(task.lastVerified)
   const sourceUrl = task.sources?.[0]?.url ?? task.officialLink
