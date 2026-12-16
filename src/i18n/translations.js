@@ -18,6 +18,8 @@ export const UI_STRINGS = {
     'common.english': 'English',
     'common.hindi': 'Hindi',
     'common.backHome': 'Back to home',
+    'common.detailsCheck': 'Details match',
+    'common.photoCheck': 'Photo check',
     'common.comingSoon': 'Coming soon',
     'common.officialSource': 'Official source',
     'common.officialWebsite': 'Official website',
@@ -247,6 +249,79 @@ export const UI_STRINGS = {
       'We are still checking this service against official government sources. We would rather wait than show you a checklist we cannot verify.',
     'comingSoon.readyHeading': 'Ready to use now',
 
+    'detailsCheck.eyebrow': 'Details-Match Checker',
+    'detailsCheck.title': 'Do your documents match?',
+    'detailsCheck.intro':
+      'Enter your name, date of birth and address exactly as printed on two or more documents. Everything is checked on this device.',
+    'detailsCheck.privacyTitle': 'Your details stay on your device',
+    'detailsCheck.privacyBody':
+      'Nothing you type is uploaded, logged or saved. Details are kept only in this tab’s memory and are cleared when you refresh the page.',
+    'detailsCheck.reloadNotice':
+      'This page was refreshed, so any details, format checks and results entered earlier have been cleared for your privacy. Please enter them again.',
+    'detailsCheck.errorSummary':
+      'Please fix the highlighted fields before continuing.',
+    'detailsCheck.errorMinDocs': 'Enter details for at least two documents.',
+    'detailsCheck.errorName': 'Enter the name as printed on this document.',
+    'detailsCheck.errorDob':
+      'Enter the date of birth as printed on this document.',
+    'detailsCheck.errorAddress':
+      'Enter the address as printed on this document.',
+    'detailsCheck.errorDocType': 'Choose a document type.',
+    'detailsCheck.documentLabel': 'Document {number}',
+    'detailsCheck.removeDocument': 'Remove',
+    'detailsCheck.removeAria': 'Remove document {number}',
+    'detailsCheck.documentType': 'Which document is this?',
+    'detailsCheck.panCard': 'PAN Card',
+    'detailsCheck.voterId': 'Voter ID',
+    'detailsCheck.nameLabel': 'Name as printed',
+    'detailsCheck.namePlaceholder': 'e.g. RAJESH KUMAR SHARMA',
+    'detailsCheck.dobLabel': 'Date of birth as printed',
+    'detailsCheck.dobPlaceholder': 'e.g. 12/03/1990 or 12 Mar 1990',
+    'detailsCheck.dobHint':
+      'Type it exactly as printed, including the format. Do not convert it.',
+    'detailsCheck.addressLabel': 'Address as printed',
+    'detailsCheck.addressPlaceholder':
+      'House number, street, area, city, PIN code',
+    'detailsCheck.addressHint':
+      'Copy it exactly as printed, including short forms like Rd or Nr and the PIN code.',
+    'detailsCheck.addDocument': 'Add another document',
+    'detailsCheck.docCountHint': 'You can enter 2 to 4 documents.',
+    'detailsCheck.submit': 'Check details',
+    'detailsCheck.clear': 'Clear all',
+    'detailsCheck.resultsHeading': 'Comparison result',
+    'detailsCheck.resultsOverallMatch': 'All details match after normalisation.',
+    'detailsCheck.resultsOverallWatch': 'Some details need a second look.',
+    'detailsCheck.resultsOverallMismatch': 'Some details do not match.',
+    'detailsCheck.statusMatch': 'Match',
+    'detailsCheck.statusWatch': 'Watch out',
+    'detailsCheck.statusMismatch': 'Mismatch',
+    'detailsCheck.fieldName': 'Name',
+    'detailsCheck.fieldDob': 'Date of birth',
+    'detailsCheck.fieldAddress': 'Address',
+    'detailsCheck.resultNote':
+      'This only compares the text you typed on this device. It is not official verification.',
+    'detailsCheck.resultMemoryNote':
+      'Results stay in this tab’s memory only and are cleared when you refresh.',
+
+    'formatCheck.heading': 'Document number format check',
+    'formatCheck.disclaimer': 'Format check only, not verification',
+    'formatCheck.intro':
+      'Optional. Type a number to check its format. Nothing is looked up or sent anywhere.',
+    'formatCheck.panLabel': 'PAN number',
+    'formatCheck.panPlaceholder': 'e.g. ABCDE1234F',
+    'formatCheck.panHint': '10 characters: 5 letters, 4 digits, then 1 letter.',
+    'formatCheck.aadhaarLabel': 'Aadhaar number',
+    'formatCheck.aadhaarPlaceholder': 'e.g. 2345 6789 0124',
+    'formatCheck.aadhaarHint': '12 digits, starts with 2-9. Spaces are fine.',
+    'formatCheck.pinLabel': 'PIN code',
+    'formatCheck.pinPlaceholder': 'e.g. 411001',
+    'formatCheck.pinHint': '6 digits, does not start with 0.',
+    'formatCheck.ifscLabel': 'IFSC code',
+    'formatCheck.ifscPlaceholder': 'e.g. ABCD0123456',
+    'formatCheck.ifscHint':
+      '11 characters: 4 letters, 0, then 6 letters or digits.',
+    'formatCheck.valid': 'Format looks correct.',
+
     'notFound.title': 'Page not found',
     'notFound.body':
       'The page you are looking for does not exist or may have moved.',
@@ -261,6 +336,8 @@ export const UI_STRINGS = {
     'common.english': 'अंग्रेज़ी',
     'common.hindi': 'हिंदी',
     'common.backHome': 'होम पर वापस',
+    'common.detailsCheck': 'विवरण मिलान',
+    'common.photoCheck': 'फ़ोटो जाँच',
     'common.comingSoon': 'जल्द आ रहा है',
     'common.officialSource': 'आधिकारिक स्रोत',
     'common.officialWebsite': 'आधिकारिक वेबसाइट',
@@ -495,6 +572,74 @@ export const UI_STRINGS = {
     'comingSoon.body':
       'हम इस सेवा को आधिकारिक सरकारी स्रोतों से अभी जाँच रहे हैं। ऐसी चेकलिस्ट दिखाने से बेहतर है कि हम इंतज़ार करें जिसे हम पुष्ट न कर सकें।',
     'comingSoon.readyHeading': 'अभी उपलब्ध सेवाएँ',
+
+    'detailsCheck.eyebrow': 'विवरण मिलान जाँच',
+    'detailsCheck.title': 'क्या आपके दस्तावेज़ों में विवरण एक जैसे हैं?',
+    'detailsCheck.intro':
+      'दो या ज़्यादा दस्तावेज़ों पर छपा नाम, जन्म तिथि और पता ठीक वैसा ही लिखें जैसा उस पर छपा है। पूरी जाँच आपके डिवाइस पर ही होती है।',
+    'detailsCheck.privacyTitle': 'आपकी जानकारी आपके डिवाइस पर ही रहती है',
+    'detailsCheck.privacyBody':
+      'आप जो लिखते हैं वह अपलोड, लॉग या सेव नहीं होता। विवरण सिर्फ़ इस टैब की मेमोरी में रहते हैं और पेज रीफ़्रेश करने पर मिट जाते हैं।',
+    'detailsCheck.reloadNotice':
+      'यह पेज रीफ़्रेश हुआ था, इसलिए निजता की सुरक्षा के लिए पहले भरे गए विवरण, फ़ॉर्मैट जाँच और नतीजे मिट गए हैं। कृपया विवरण फिर से भरें।',
+    'detailsCheck.errorSummary':
+      'आगे बढ़ने से पहले निशान लगाए गए फ़ील्ड ठीक करें।',
+    'detailsCheck.errorMinDocs': 'कम से कम दो दस्तावेज़ों के विवरण भरें।',
+    'detailsCheck.errorName': 'इस दस्तावेज़ पर छपा नाम लिखें।',
+    'detailsCheck.errorDob': 'इस दस्तावेज़ पर छपी जन्म तिथि लिखें।',
+    'detailsCheck.errorAddress': 'इस दस्तावेज़ पर छपा पता लिखें।',
+    'detailsCheck.errorDocType': 'दस्तावेज़ का प्रकार चुनें।',
+    'detailsCheck.documentLabel': 'दस्तावेज़ {number}',
+    'detailsCheck.removeDocument': 'हटाएँ',
+    'detailsCheck.removeAria': 'दस्तावेज़ {number} हटाएँ',
+    'detailsCheck.documentType': 'यह कौन सा दस्तावेज़ है?',
+    'detailsCheck.panCard': 'पैन कार्ड (PAN)',
+    'detailsCheck.voterId': 'वोटर आईडी',
+    'detailsCheck.nameLabel': 'नाम (जैसा छपा है)',
+    'detailsCheck.namePlaceholder': 'जैसे: RAJESH KUMAR SHARMA',
+    'detailsCheck.dobLabel': 'जन्म तिथि (जैसी छपी है)',
+    'detailsCheck.dobPlaceholder': 'जैसे: 12/03/1990 या 12 Mar 1990',
+    'detailsCheck.dobHint': 'जैसी छपी है वैसी ही लिखें, उसी फ़ॉर्मैट में। बदलें नहीं।',
+    'detailsCheck.addressLabel': 'पता (जैसा छपा है)',
+    'detailsCheck.addressPlaceholder': 'मकान नंबर, गली, इलाका, शहर, पिन कोड',
+    'detailsCheck.addressHint':
+      'जैसा छपा है वैसा ही लिखें, छोटे रूप (जैसे Rd या Nr) और पिन कोड भी शामिल करें।',
+    'detailsCheck.addDocument': 'एक और दस्तावेज़ जोड़ें',
+    'detailsCheck.docCountHint': 'आप 2 से 4 दस्तावेज़ भर सकते हैं।',
+    'detailsCheck.submit': 'विवरण जाँचें',
+    'detailsCheck.clear': 'सब मिटाएँ',
+    'detailsCheck.resultsHeading': 'तुलना का नतीजा',
+    'detailsCheck.resultsOverallMatch': 'सामान्य बदलावों के बाद सभी विवरण मेल खाते हैं।',
+    'detailsCheck.resultsOverallWatch': 'कुछ विवरणों पर एक बार और नज़र डालें।',
+    'detailsCheck.resultsOverallMismatch': 'कुछ विवरण मेल नहीं खाते।',
+    'detailsCheck.statusMatch': 'मेल',
+    'detailsCheck.statusWatch': 'ध्यान दें',
+    'detailsCheck.statusMismatch': 'मेल नहीं',
+    'detailsCheck.fieldName': 'नाम',
+    'detailsCheck.fieldDob': 'जन्म तिथि',
+    'detailsCheck.fieldAddress': 'पता',
+    'detailsCheck.resultNote':
+      'यह सिर्फ़ आपके डिवाइस पर लिखे टेक्स्ट की तुलना करता है। यह आधिकारिक सत्यापन नहीं है।',
+    'detailsCheck.resultMemoryNote':
+      'नतीजे सिर्फ़ इस टैब की मेमोरी में रहते हैं और रीफ़्रेश करने पर मिट जाते हैं।',
+
+    'formatCheck.heading': 'दस्तावेज़ नंबर का फ़ॉर्मैट',
+    'formatCheck.disclaimer': 'केवल फ़ॉर्मैट जाँच, सत्यापन नहीं',
+    'formatCheck.intro':
+      'वैकल्पिक। नंबर का फ़ॉर्मैट जाँचने के लिए टाइप करें। कुछ भी खोजा या भेजा नहीं जाता।',
+    'formatCheck.panLabel': 'पैन नंबर',
+    'formatCheck.panPlaceholder': 'जैसे: ABCDE1234F',
+    'formatCheck.panHint': '10 अक्षर: 5 अक्षर, 4 अंक, फिर 1 अक्षर।',
+    'formatCheck.aadhaarLabel': 'आधार नंबर',
+    'formatCheck.aadhaarPlaceholder': 'जैसे: 2345 6789 0124',
+    'formatCheck.aadhaarHint': '12 अंक, पहला अंक 2–9। बीच में स्पेस चलेंगे।',
+    'formatCheck.pinLabel': 'पिन कोड',
+    'formatCheck.pinPlaceholder': 'जैसे: 411001',
+    'formatCheck.pinHint': '6 अंक, 0 से शुरू नहीं हो सकता।',
+    'formatCheck.ifscLabel': 'IFSC कोड',
+    'formatCheck.ifscPlaceholder': 'जैसे: ABCD0123456',
+    'formatCheck.ifscHint': '11 अक्षर: 4 अक्षर, फिर 0, फिर 6 अक्षर या अंक।',
+    'formatCheck.valid': 'फ़ॉर्मैट सही लगता है।',
 
     'notFound.title': 'पेज नहीं मिला',
     'notFound.body':

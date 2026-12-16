@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "lastChecked": "2026-12-17",
+  "note": "Photo specifications are recorded only from official sources. Anything with verified: false must be shown as \"Not verified\" in Papers Ready.",
+  "documents": {
+    "pan": {
+      "id": "pan",
+      "name": "PAN Card",
+      "nameHi": "पैन कार्ड",
+      "lastChecked": "2026-12-17",
+      "verified": true,
+      "methods": [
+        {
+          "id": "form-49a",
+          "name": "Paper form 49A or 49AA",
+          "nameHi": "कागज़ी फ़ॉर्म 49A या 49AA",
+          "specIds": ["size", "photoType", "background", "copies", "stapling"],
+          "unverifiedIds": ["appearanceRules"]
+        },
+        {
+          "id": "online-dsc",
+          "name": "Online application with DSC (Form 93/94)",
+          "nameHi": "DSC के साथ ऑनलाइन आवेदन (फ़ॉर्म 93/94)",
+          "specIds": ["onlineDscFile"],
+          "unverifiedIds": ["appearanceRules"]
+        },
+        {
+          "id": "online-esign",
+          "name": "Online application with scanned images through e-Sign",
+          "nameHi": "e-Sign से स्कैन की गई छवियों के साथ ऑनलाइन आवेदन",
+          "specIds": ["onlineESignFile"],
+          "unverifiedIds": ["appearanceRules"]
+        }
+      ],
+      "sources": [
+        {
+          "id": "income-tax-pan-documents",
+          "label": "Income Tax Department — Documents and information for PAN application in Form 49A/49AA",
+          "url": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "protean-pan-new-dsc",
+          "label": "Income Tax PAN Services Unit (Protean) — Guidelines for PAN new application (DSC)",
+          "url": "https://tin.tin.proteantech.in/pan/form49Adsc.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "protean-pan-online-guide",
+          "label": "Protean — How to Apply for a PAN Card Online (scanned images through e-Sign)",
+          "url": "https://www.proteantech.in/articles/apply-pan-card-online-guide/",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "specs": [
+        {
+          "id": "size",
+          "label": "Photograph size",
+          "value": "3.5 cm × 2.5 cm",
+          "dimensionsCm": [3.5, 2.5],
+          "appliesTo": "Form 49A/49AA and online PAN application",
+          "verified": true,
+          "source": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "photoType",
+          "label": "Photograph type",
+          "value": "Recent colour photograph",
+          "colour": true,
+          "recent": true,
+          "appliesTo": "Form 49A/49AA",
+          "verified": true,
+          "source": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "background",
+          "label": "Background",
+          "value": "White",
+          "expected": "white",
+          "appliesTo": "Form 49A/49AA",
+          "verified": true,
+          "source": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "copies",
+          "label": "Number of photographs",
+          "value": "Two",
+          "copies": 2,
+          "appliesTo": "Form 49A/49AA",
+          "verified": true,
+          "source": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "stapling",
+          "label": "Attaching to the form",
+          "value": "Do not staple or clip the photographs to the form",
+          "appliesTo": "Form 49A/49AA",
+          "verified": true,
+          "source": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "onlineDscFile",
+          "label": "Online upload format (DSC application)",
+          "value": "JPEG, colour, 200 DPI, maximum 20 KB, 3.5 cm × 2.5 cm",
+          "fileFormat": "JPEG",
+          "colour": true,
+          "dpi": 200,
+          "maxFileSizeKb": 20,
+          "dimensionsCm": [3.5, 2.5],
+          "appliesTo": "Online PAN application using DSC (Form 93/94)",
+          "verified": true,
+          "source": "https://tin.tin.proteantech.in/pan/form49Adsc.html",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "onlineESignFile",
+          "label": "Online upload format (scanned images through e-Sign)",
+          "value": "JPG only, DPI less than 200, 3.5 cm (H) × 2.5 cm (W), maximum 50 KB",
+          "fileFormat": "JPG",
+          "dpi": "less than 200",
+          "maxFileSizeKb": 50,
+          "heightCm": 3.5,
+          "widthCm": 2.5,
+          "appliesTo": "Online PAN application with scanned images through e-Sign",
+          "verified": true,
+          "source": "https://www.proteantech.in/articles/apply-pan-card-online-guide/",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "unverified": [
+        {
+          "id": "appearanceRules",
+          "label": "Other appearance rules for PAN photographs (for example glasses, head covering or expression)",
+          "value": null,
+          "verified": false,
+          "status": "Not verified",
+          "note": "Not listed on the official PAN pages checked. Check the official instructions before uploading.",
+          "source": null,
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    "voter-id": {
+      "id": "voter-id",
+      "name": "Voter ID",
+      "nameHi": "वोटर आईडी",
+      "lastChecked": "2026-12-17",
+      "verified": true,
+      "methods": [
+        {
+          "id": "form-6-paper",
+          "name": "Paper Form 6 (paste the photo on the form)",
+          "nameHi": "कागज़ी फ़ॉर्म 6 (फ़ोटो फ़ॉर्म पर चिपकाएँ)",
+          "specIds": [
+            "size",
+            "photoType",
+            "background",
+            "view",
+            "eyes",
+            "faceEdges",
+            "attach"
+          ],
+          "unverifiedIds": []
+        },
+        {
+          "id": "form-6-online",
+          "name": "Online Form 6 upload",
+          "nameHi": "ऑनलाइन फ़ॉर्म 6 अपलोड",
+          "specIds": [
+            "size",
+            "photoType",
+            "background",
+            "view",
+            "eyes",
+            "faceEdges"
+          ],
+          "unverifiedIds": ["onlineUploadLimits"]
+        }
+      ],
+      "sources": [
+        {
+          "id": "eci-form-6-guidelines",
+          "label": "Election Commission of India — Guidelines for filling up Form 6",
+          "url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "eci-form-6-english",
+          "label": "Election Commission of India — Form 6 (English)",
+          "url": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "specs": [
+        {
+          "id": "size",
+          "label": "Photograph size",
+          "value": "4.5 cm × 3.5 cm",
+          "dimensionsCm": [4.5, 3.5],
+          "orientation": "not specified in the official guideline",
+          "appliesTo": "Form 6",
+          "verified": true,
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "photoType",
+          "label": "Photograph type",
+          "value": "Recent good quality passport size unsigned colour photograph",
+          "recent": true,
+          "quality": "good",
+          "passportSize": true,
+          "unsigned": true,
+          "colour": true,
+          "appliesTo": "Form 6",
+          "verified": true,
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "background",
+          "label": "Background",
+          "value": "White",
+          "expected": "white",
+          "appliesTo": "Form 6",
+          "verified": true,
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "view",
+          "label": "View",
+          "value": "Frontal view of full face",
+          "appliesTo": "Form 6",
+          "verified": true,
+          "source": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "eyes",
+          "label": "Eyes",
+          "value": "Eyes must be open",
+          "appliesTo": "Form 6",
+          "verified": true,
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "faceEdges",
+          "label": "Face",
+          "value": "Both edges of the face must be clearly visible",
+          "appliesTo": "Form 6",
+          "verified": true,
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "attach",
+          "label": "Attaching to the paper form",
+          "value": "Paste the photograph in the space provided on the form",
+          "appliesTo": "Form 6",
+          "verified": true,
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "unverified": [
+        {
+          "id": "onlineUploadLimits",
+          "label": "Online upload file type, file size, DPI and pixel dimensions for Form 6",
+          "value": null,
+          "verified": false,
+          "status": "Not verified",
+          "affectsOverall": true,
+          "note": "Not found on the official ECI pages checked. Check the upload instructions on voters.eci.gov.in before uploading.",
+          "source": null,
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  }
+}

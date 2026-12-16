@@ -73,6 +73,22 @@ function Footer({ bottomBarClass = '' }) {
             </li>
             <li>
               <Link
+                to="/details-check"
+                className="text-sm text-on-ink-muted transition-colors duration-300 ease-gsd hover:text-on-ink"
+              >
+                {t('common.detailsCheck')}
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/photo-check"
+                className="text-sm text-on-ink-muted transition-colors duration-300 ease-gsd hover:text-on-ink"
+              >
+                {t('common.photoCheck')}
+              </Link>
+            </li>
+            <li>
+              <Link
                 to="/sources"
                 className="text-sm text-on-ink-muted transition-colors duration-300 ease-gsd hover:text-on-ink"
               >

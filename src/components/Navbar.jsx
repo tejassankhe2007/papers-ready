@@ -8,6 +8,8 @@ import { useLanguage } from '../language.js'
 
 const navLinks = [
   { to: '/services', label: 'Services' },
+  { to: '/details-check', label: 'common.detailsCheck' },
+  { to: '/photo-check', label: 'common.photoCheck' },
   { to: '/how-it-works', label: 'How it works' },
   { to: '/sources', label: 'Sources' },
   { to: '/about', label: 'About' },

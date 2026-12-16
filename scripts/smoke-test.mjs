@@ -12,6 +12,8 @@ const routes = [
   '/task/passport',
   '/task/passport/questions',
   '/task/passport/checklist',
+  '/details-check',
+  '/photo-check',
   '/how-it-works',
   '/sources',
   '/about',

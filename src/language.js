@@ -297,6 +297,147 @@ export const hindi = {
   'Papers Ready is an independent hackathon project, not a government service.':
     'Papers Ready एक स्वतंत्र हैकाथॉन प्रोजेक्ट है, सरकारी सेवा नहीं।',
 
+  // Photo quality check
+  'Photo check': 'फ़ोटो जाँच',
+  'Photo quality check': 'फ़ोटो की गुणवत्ता जाँच',
+  'Check whether your photo matches the official photo rules for PAN Card or Voter ID. Everything runs on this device.':
+    'जाँचें कि आपकी फ़ोटो पैन कार्ड या वोटर आईडी के आधिकारिक फ़ोटो नियमों से मेल खाती है या नहीं। सब कुछ इसी डिवाइस पर चलता है।',
+  'Your photo stays on your device': 'आपकी फ़ोटो आपके डिवाइस पर ही रहती है',
+  'The photo is opened only in this tab’s memory to check its format, size, shape, colour and DPI. It is not uploaded, logged or saved anywhere. Refreshing or closing the page clears it.':
+    'फ़ोटो का फ़ॉर्मैट, आकार, बनावट, रंग और DPI जाँचने के लिए उसे केवल इसी टैब की मेमोरी में खोला जाता है। उसे कहीं अपलोड, लॉग या सेव नहीं किया जाता। पेज रीफ़्रेश या बंद करने पर वह हट जाती है।',
+  'How are you applying?': 'आप कैसे आवेदन कर रहे हैं?',
+  'Official photo rules can differ by application method.':
+    'आधिकारिक फ़ोटो नियम आवेदन के तरीक़े के हिसाब से अलग हो सकते हैं।',
+  DPI: 'DPI',
+  'Not read from file': 'फ़ाइल से नहीं पढ़ा जा सका',
+  'Clear result': 'नतीजा हटाएँ',
+  'This page was refreshed, so any photo and results from earlier have been cleared for your privacy. Please choose the photo again.':
+    'यह पेज रीफ़्रेश हुआ है, इसलिए आपकी गोपनीयता के लिए पहले की फ़ोटो और नतीजे हटा दिए गए हैं। कृपया फ़ोटो फिर से चुनें।',
+  'Which document is this photo for?': 'यह फ़ोटो किस दस्तावेज़ के लिए है?',
+  'Only PAN Card and Voter ID are supported for now.':
+    'अभी केवल पैन कार्ड और वोटर आईडी समर्थित हैं।',
+  'Choose the photo you want to check': 'जाँचने के लिए फ़ोटो चुनें',
+  'JPG, PNG or WebP. The photo stays in this tab only.':
+    'JPG, PNG या WebP। फ़ोटो केवल इसी टैब में रहती है।',
+  'Up to 20 MB. Larger files cannot be checked safely in the browser.':
+    '20 MB तक। बड़ी फ़ाइलें ब्राउज़र में सुरक्षित रूप से जाँची नहीं जा सकतीं।',
+  'Checking photo…': 'फ़ोटो जाँची जा रही है…',
+  'Selected photo preview': 'चुनी गई फ़ोटो का पूर्वावलोकन',
+  'Selected photo': 'चुनी गई फ़ोटो',
+  'File type': 'फ़ाइल का प्रकार',
+  'File size': 'फ़ाइल का आकार',
+  'Image size': 'छवि का आकार',
+  'The preview is kept only while you stay on this page. It is not stored.':
+    'पूर्वावलोकन तभी तक रहता है जब तक आप इस पेज पर हैं। यह सेव नहीं होता।',
+  'Remove photo': 'फ़ोटो हटाएँ',
+  'Your earlier result is still shown below. The photo preview was cleared because photos are never stored. Choose the photo again to run a new check.':
+    'आपका पहला नतीजा नीचे अब भी दिख रहा है। फ़ोटो का पूर्वावलोकन हटा दिया गया है क्योंकि फ़ोटो कभी सेव नहीं होतीं। नई जाँच के लिए फ़ोटो फिर से चुनें।',
+  'Automatic checks cover only what this browser can read: file format, file size, photo shape, colour and DPI where the official rules use them. Other rules are listed below for you to check yourself.':
+    'अपने आप होने वाली जाँचें केवल वही देखती हैं जो यह ब्राउज़र पढ़ सकता है: फ़ाइल का प्रकार, फ़ाइल का आकार, फ़ोटो की बनावट, रंग और DPI (जहाँ आधिकारिक नियमों में इनका ज़िक्र है)। बाकी नियम नीचे दिए हैं ताकि आप उन्हें ख़ुद जाँच सकें।',
+  'Please choose a photo file (JPEG, PNG or WebP).':
+    'कृपया फ़ोटो फ़ाइल चुनें (JPEG, PNG या WebP)।',
+  'This file is larger than 20 MB. Please choose a smaller photo.':
+    'यह फ़ाइल 20 MB से बड़ी है। कृपया छोटी फ़ोटो चुनें।',
+  'We could not open this image. Please choose a JPG, PNG or WebP photo.':
+    'यह छवि नहीं खुल सकी। कृपया JPG, PNG या WebP फ़ोटो चुनें।',
+
+  'Photo check result': 'फ़ोटो जाँच का नतीजा',
+  'Looks okay': 'ठीक लग रही है',
+  'These checked details look okay.':
+    'जाँची गई बातें ठीक लग रही हैं।',
+  'Check again': 'फिर से जाँचें',
+  'Some items need a second look.':
+    'कुछ बातों पर एक बार और नज़र डालें।',
+  'Fix needed': 'सुधार ज़रूरी',
+  'This photo needs a fix before uploading.':
+    'अपलोड करने से पहले इस फ़ोटो में सुधार ज़रूरी है।',
+  'JPEG format matches the official online PAN photo format.':
+    'JPEG फ़ॉर्मैट आधिकारिक ऑनलाइन पैन फ़ोटो फ़ॉर्मैट से मेल खाता है।',
+  'Online PAN applications need a JPEG (.jpg) photo.':
+    'ऑनलाइन पैन आवेदन के लिए JPEG (.jpg) फ़ोटो चाहिए।',
+  'The official online upload format for Voter ID could not be verified. Check the upload instructions on voters.eci.gov.in.':
+    'वोटर आईडी के लिए आधिकारिक ऑनलाइन अपलोड फ़ॉर्मैट सत्यापित नहीं हो सका। voters.eci.gov.in पर अपलोड निर्देश जाँचें।',
+  'This file is': 'यह फ़ाइल',
+  'This size fits both official online PAN limits (20 KB for DSC and 50 KB for e-Sign).':
+    'यह आकार दोनों आधिकारिक ऑनलाइन पैन सीमाओं में आता है (DSC के लिए 20 KB और e-Sign के लिए 50 KB)।',
+  'This is under the 50 KB e-Sign limit but over the 20 KB DSC limit. Check which online method you are using.':
+    'यह 50 KB की e-Sign सीमा के अंदर है पर 20 KB की DSC सीमा से ऊपर है। देखें कि आप ऑनलाइन का कौन-सा तरीक़ा इस्तेमाल कर रहे हैं।',
+  'This is over both official online PAN limits (20 KB for DSC and 50 KB for e-Sign). Compress the photo before uploading.':
+    'यह दोनों आधिकारिक ऑनलाइन पैन सीमाओं (DSC के लिए 20 KB और e-Sign के लिए 50 KB) से ऊपर है। अपलोड से पहले फ़ोटो छोटी करें।',
+  'The official online file size limit for Voter ID could not be verified. Check the upload instructions on voters.eci.gov.in.':
+    'वोटर आईडी के लिए आधिकारिक ऑनलाइन फ़ाइल आकार सीमा सत्यापित नहीं हो सकी। voters.eci.gov.in पर अपलोड निर्देश जाँचें।',
+  'The shape matches the official photo size':
+    'बनावट आधिकारिक फ़ोटो आकार से मेल खाती है',
+  'The shape is close to the official photo size, but a small crop will make it exact.':
+    'बनावट आधिकारिक फ़ोटो आकार के क़रीब है, पर थोड़ी सी कटाई से वह बिल्कुल सही हो जाएगी।',
+  'The shape does not match the official photo size. Crop the photo before uploading.':
+    'बनावट आधिकारिक फ़ोटो आकार से मेल नहीं खाती। अपलोड से पहले फ़ोटो काटें।',
+  'The official photo shape could not be verified.':
+    'आधिकारिक फ़ोटो की बनावट सत्यापित नहीं हो सकी।',
+  'Your photo': 'आपकी फ़ोटो',
+  'Official photo': 'आधिकारिक फ़ोटो',
+  ratio: 'अनुपात',
+  Match: 'मेल',
+  'Watch out': 'ध्यान दें',
+  Mismatch: 'मेल नहीं',
+  'Not verified': 'सत्यापित नहीं',
+  'File format': 'फ़ाइल फ़ॉर्मैट',
+  'Photo shape': 'फ़ोटो की बनावट',
+  'This only checks the photo on this device. It is not official approval.':
+    'यह केवल इसी डिवाइस पर फ़ोटो जाँचता है। यह आधिकारिक मंज़ूरी नहीं है।',
+  'Results stay in this tab’s memory only and are cleared when you refresh.':
+    'नतीजे केवल इसी टैब की मेमोरी में रहते हैं और रीफ़्रेश करने पर हट जाते हैं।',
+
+  'Official photo rules': 'आधिकारिक फ़ोटो नियम',
+  'Last checked': 'अंतिम बार जाँचा गया',
+  'Checked on': 'जाँच की तारीख़',
+  'Official rule text is shown in English as published by the source.':
+    'आधिकारिक नियम का पाठ स्रोत में प्रकाशित अंग्रेज़ी रूप में ही दिखाया गया है।',
+  'These items could not be verified from official sources. Check the official website before uploading.':
+    'ये बातें आधिकारिक स्रोतों से सत्यापित नहीं हो सकीं। अपलोड करने से पहले आधिकारिक वेबसाइट जाँचें।',
+
+  // Photo quality check: detailed results
+  'Photo DPI': 'फ़ोटो DPI',
+  'Colour photo': 'रंगीन फ़ोटो',
+  'Could not check': 'जाँच नहीं सकी',
+  'Could not read': 'पढ़ा नहीं जा सका',
+  'Less than': 'से कम',
+  'This file': 'यह फ़ाइल',
+  'Official format': 'आधिकारिक फ़ॉर्मैट',
+  'Official limit': 'आधिकारिक सीमा',
+  'Maximum {limit} KB': 'अधिकतम {limit} KB',
+  'The file format matches the official requirement.':
+    'फ़ाइल का फ़ॉर्मैट आधिकारिक शर्त से मेल खाता है।',
+  'The official format is {expected}. Save or convert the photo before uploading.':
+    'आधिकारिक फ़ॉर्मैट {expected} है। अपलोड से पहले फ़ोटो को इसी में सेव या बदलें।',
+  'The file size is within the official limit of {limit} KB.':
+    'फ़ाइल का आकार आधिकारिक सीमा {limit} KB के अंदर है।',
+  'The file is larger than the official limit of {limit} KB. Compress the photo before uploading.':
+    'फ़ाइल आधिकारिक सीमा {limit} KB से बड़ी है। अपलोड से पहले फ़ोटो छोटी करें।',
+  'Colour detected': 'रंग मिला',
+  'Looks black and white': 'श्वेत-श्याम लगती है',
+  'The photo DPI matches the official rule.':
+    'फ़ोटो का DPI आधिकारिक नियम से मेल खाता है।',
+  'The official rule is {value} DPI. Use a photo tool to set the DPI before uploading.':
+    'आधिकारिक नियम {value} DPI है। अपलोड से पहले फ़ोटो टूल से DPI सेट करें।',
+  'The official rule is less than {value} DPI. Use a photo tool to set the DPI before uploading.':
+    'आधिकारिक नियम {value} DPI से कम है। अपलोड से पहले फ़ोटो टूल से DPI सेट करें।',
+  'We could not read the DPI from this file. Check the DPI in a photo tool before uploading.':
+    'हम इस फ़ाइल से DPI नहीं पढ़ सके। अपलोड से पहले फ़ोटो टूल में DPI जाँचें।',
+  'Colour information was found in the photo.':
+    'फ़ोटो में रंग की जानकारी मिली।',
+  'This photo looks black and white. The official rule asks for a colour photograph.':
+    'यह फ़ोटो श्वेत-श्याम लगती है। आधिकारिक नियम रंगीन फ़ोटो माँगता है।',
+  'We could not check the colour of this photo on this device.':
+    'हम इस डिवाइस पर फ़ोटो का रंग नहीं जाँच सके।',
+  'The shape matches the official photo size.':
+    'बनावट आधिकारिक फ़ोटो आकार से मेल खाती है।',
+  'The official size is {height} cm high × {width} cm wide. Rotate or crop the photo to portrait.':
+    'आधिकारिक आकार {height} सेमी ऊँचाई × {width} सेमी चौड़ाई है। फ़ोटो को घुमाकर या काटकर खड़ा (portrait) करें।',
+  'Look at your photo yourself': 'फ़ोटो को ख़ुद भी देखें',
+  'These official rules cannot be checked automatically. Compare them with your photo before uploading or pasting it.':
+    'ये आधिकारिक नियम अपने आप नहीं जाँचे जा सकते। अपलोड या चिपकाने से पहले इन्हें अपनी फ़ोटो से मिलाकर देखें।',
+
   // 404
   "We couldn't find that page": 'हमें वह पेज नहीं मिला',
   'The link may be wrong, or the page may have moved.':
@@ -312,6 +453,16 @@ export function useLanguage() {
   const base = useI18nLanguage()
 
   function t(key, values) {
+    if (
+      base.language === 'hi' &&
+      Object.prototype.hasOwnProperty.call(hindi, key)
+    ) {
+      return hindi[key].replace(/\{(\w+)\}/g, (match, name) => {
+        const value = values?.[name]
+        return value === undefined || value === null ? match : String(value)
+      })
+    }
+
     const value = base.t(key, values)
     if (value !== key || base.language !== 'hi') return value
     return hindi[key] ?? key
