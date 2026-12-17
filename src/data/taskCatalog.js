@@ -186,6 +186,15 @@ const catalog = [
     description: 'Maharashtra: death registration, copies, delayed registration, non-availability and corrections.',
     descriptionHi: 'महाराष्ट्र: मृत्यु नोंदणी, प्रतिलिपि, विलंबित नोंदणी, अनुपलब्धता और सुधार।',
   },
+  {
+    id: 'senior-citizen-certificate',
+    name: 'Senior Citizen Certificate (Maharashtra)',
+    nameHi: 'ज्येष्ठ नागरिक प्रमाणपत्र (महाराष्ट्र)',
+    icon: ScrollText,
+    category: 'certificates',
+    description: 'Maharashtra: Tehsildar route, notified timeline, appeal officers and application steps for a Senior Citizen Certificate.',
+    descriptionHi: 'महाराष्ट्र: ज्येष्ठ नागरिक प्रमाणपत्र के लिए तहसीलदार मार्ग, अधिसूचित समय-सीमा, अपील अधिकारी और आवेदन के चरण।',
+  },
 ]
 
 export const taskCatalog = catalog.map((task) => {

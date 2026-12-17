@@ -3727,7 +3727,7 @@
       "Confirm the current offline submission counter or authorized service-centre route with the designated officer before visiting."
     ]
   },
-    {
+  {
     "id": "ews-certificate",
     "name": "EWS Certificate (Maharashtra)",
     "nameHi": "ईडब्ल्यूएस प्रमाणपत्र (महाराष्ट्र)",
@@ -5273,8 +5273,16 @@
         ],
         "ifMissing": "Ask the hospital or health institution for the Form 1 report; for a home birth, complete the prescribed parents' declaration with the Registrar.",
         "showIf": {
-          "applicationType": ["newRegistration", "delayedRegistration"],
-          "placeOfBirth": ["institution", "home", "other", "notSure"]
+          "applicationType": [
+            "newRegistration",
+            "delayedRegistration"
+          ],
+          "placeOfBirth": [
+            "institution",
+            "home",
+            "other",
+            "notSure"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
       },
@@ -5289,8 +5297,14 @@
         ],
         "ifMissing": "Complete the prescribed declaration with the Registrar and ask which additional document is required; the checklist does not publish a fixed list (TODO: verify).",
         "showIf": {
-          "applicationType": ["newRegistration", "delayedRegistration"],
-          "placeOfBirth": ["home", "notSure"]
+          "applicationType": [
+            "newRegistration",
+            "delayedRegistration"
+          ],
+          "placeOfBirth": [
+            "home",
+            "notSure"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
       },
@@ -5305,7 +5319,10 @@
         ],
         "ifMissing": "Do not guess which ID proof will be accepted. Contact the ULB Registrar, Gram Sevak or the 24x7 call centre and carry the document they name.",
         "showIf": {
-          "applicationType": ["newRegistration", "delayedRegistration"]
+          "applicationType": [
+            "newRegistration",
+            "delayedRegistration"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
       },
@@ -5320,8 +5337,15 @@
         ],
         "ifMissing": "Apply to the Registrar for the non-availability certificate before submitting the delayed registration application.",
         "showIf": {
-          "applicationType": ["delayedRegistration"],
-          "reportingDelay": ["day31To365", "oneToTwoYears", "overTwoYears", "notSure"]
+          "applicationType": [
+            "delayedRegistration"
+          ],
+          "reportingDelay": [
+            "day31To365",
+            "oneToTwoYears",
+            "overTwoYears",
+            "notSure"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
       },
@@ -5336,8 +5360,15 @@
         ],
         "ifMissing": "Ask the Registrar for the current format and complete it before submitting the delayed registration application.",
         "showIf": {
-          "applicationType": ["delayedRegistration"],
-          "reportingDelay": ["day31To365", "oneToTwoYears", "overTwoYears", "notSure"]
+          "applicationType": [
+            "delayedRegistration"
+          ],
+          "reportingDelay": [
+            "day31To365",
+            "oneToTwoYears",
+            "overTwoYears",
+            "notSure"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
       },
@@ -5353,8 +5384,13 @@
         ],
         "ifMissing": "Identify your rural or urban authority first and obtain written permission before submitting the delayed registration application.",
         "showIf": {
-          "applicationType": ["delayedRegistration"],
-          "reportingDelay": ["day31To365", "notSure"]
+          "applicationType": [
+            "delayedRegistration"
+          ],
+          "reportingDelay": [
+            "day31To365",
+            "notSure"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
       },
@@ -5371,8 +5407,13 @@
         ],
         "ifMissing": "Contact the Registrar and the District Magistrate's office for the current application format; do not rely on older checklist wording saying only a Magistrate after one year (TODO: verify local implementation).",
         "showIf": {
-          "applicationType": ["delayedRegistration"],
-          "reportingDelay": ["oneToTwoYears", "notSure"]
+          "applicationType": [
+            "delayedRegistration"
+          ],
+          "reportingDelay": [
+            "oneToTwoYears",
+            "notSure"
+          ]
         },
         "source": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf"
       },
@@ -5387,8 +5428,13 @@
         ],
         "ifMissing": "Ask the Registrar which court and verification documents are required for your place of birth before filing the application.",
         "showIf": {
-          "applicationType": ["delayedRegistration"],
-          "reportingDelay": ["overTwoYears", "notSure"]
+          "applicationType": [
+            "delayedRegistration"
+          ],
+          "reportingDelay": [
+            "overTwoYears",
+            "notSure"
+          ]
         },
         "source": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf"
       },
@@ -5404,7 +5450,11 @@
         ],
         "ifMissing": "Find the number in the acknowledgement SMS, email or receipt. If it is lost, ask the Registrar or the portal help channel how to retrieve it.",
         "showIf": {
-          "applicationType": ["certifiedCopy", "addName", "correction"]
+          "applicationType": [
+            "certifiedCopy",
+            "addName",
+            "correction"
+          ]
         },
         "source": "https://dc.crsorgi.gov.in/crs/dwnld"
       },
@@ -5419,7 +5469,11 @@
         ],
         "ifMissing": "Use the registered number to receive the OTP. If access is lost, contact the official portal help channel or the Registrar for the approved recovery process.",
         "showIf": {
-          "applicationType": ["certifiedCopy", "addName", "correction"]
+          "applicationType": [
+            "certifiedCopy",
+            "addName",
+            "correction"
+          ]
         },
         "source": "https://dc.crsorgi.gov.in/crs/dwnld"
       },
@@ -5435,7 +5489,10 @@
         ],
         "ifMissing": "Ask the Registrar or ULB CFC how to search for the birth entry before applying for name inclusion or correction.",
         "showIf": {
-          "applicationType": ["addName", "correction"]
+          "applicationType": [
+            "addName",
+            "correction"
+          ]
         },
         "source": "https://mahadma.maharashtra.gov.in/en/faq"
       },
@@ -5450,7 +5507,9 @@
         ],
         "ifMissing": "Ask the Registrar for the current Rule 10 application format and confirm whether the ordinary 12-month route or the later-fee route applies.",
         "showIf": {
-          "applicationType": ["addName"]
+          "applicationType": [
+            "addName"
+          ]
         },
         "source": "https://mahadma.maharashtra.gov.in/wp-content/uploads/2025/07/Maharashtra-Birth-_-Death-registration-rules-20001459421184.pdf"
       },
@@ -5466,7 +5525,9 @@
         ],
         "ifMissing": "Confirm the acceptable proof with the Registrar before submitting; do not assume a particular school or identity record will be accepted.",
         "showIf": {
-          "applicationType": ["addName"]
+          "applicationType": [
+            "addName"
+          ]
         },
         "source": "https://mahadma.maharashtra.gov.in/wp-content/uploads/2025/07/Maharashtra-Birth-_-Death-registration-rules-20001459421184.pdf"
       },
@@ -5481,7 +5542,9 @@
         ],
         "ifMissing": "Ask the Registrar at the ULB or the concerned Registrar holding the register for the current correction application format.",
         "showIf": {
-          "applicationType": ["correction"]
+          "applicationType": [
+            "correction"
+          ]
         },
         "source": "https://mahadma.maharashtra.gov.in/en/faq"
       },
@@ -5497,7 +5560,9 @@
         ],
         "ifMissing": "Ask the Registrar exactly which record proves the correction; Rule 11 does not publish a fixed list for every type of error (TODO: verify).",
         "showIf": {
-          "applicationType": ["correction"]
+          "applicationType": [
+            "correction"
+          ]
         },
         "source": "https://mahadma.maharashtra.gov.in/en/faq"
       }
@@ -5864,8 +5929,13 @@
         ],
         "ifMissing": "Download the memorandum from the IGR Forms page or ask the Registrar for the current prescribed form.",
         "showIf": {
-          "marriageLaw": ["stateAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "stateAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://igrmaharashtra.gov.in/Home/forms"
       },
@@ -5882,8 +5952,13 @@
         ],
         "ifMissing": "Ask the Registrar which of the listed photo IDs is accepted for your application before visiting.",
         "showIf": {
-          "marriageLaw": ["stateAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "stateAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
       },
@@ -5899,8 +5974,13 @@
         ],
         "ifMissing": "Ask the Registrar which age proof is accepted if neither of the listed documents is available.",
         "showIf": {
-          "marriageLaw": ["stateAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "stateAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
       },
@@ -5918,8 +5998,13 @@
         ],
         "ifMissing": "Confirm an acceptable residence proof with the Registrar before submitting the memorandum.",
         "showIf": {
-          "marriageLaw": ["stateAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "stateAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
       },
@@ -5935,8 +6020,13 @@
         ],
         "ifMissing": "If there is no invitation card, ask the Registrar for the current affidavit format on stamp paper.",
         "showIf": {
-          "marriageLaw": ["stateAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "stateAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
       },
@@ -5951,8 +6041,13 @@
         ],
         "ifMissing": "Ask the Registrar how many photographs are required and whether they must be affixed to the memorandum.",
         "showIf": {
-          "marriageLaw": ["stateAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "stateAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
       },
@@ -5967,8 +6062,13 @@
         ],
         "ifMissing": "Arrange three witnesses who meet the Registrar's identity requirements before booking the appointment.",
         "showIf": {
-          "marriageLaw": ["stateAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "stateAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
       },
@@ -5984,9 +6084,18 @@
         ],
         "ifMissing": "Confirm with the Registrar which document establishes ordinary residence in that jurisdiction.",
         "showIf": {
-          "marriageLaw": ["stateAct", "notSure"],
-          "serviceNeeded": ["registration"],
-          "timeSinceMarriage": ["day91To1yr", "over1yr", "notSure"]
+          "marriageLaw": [
+            "stateAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ],
+          "timeSinceMarriage": [
+            "day91To1yr",
+            "over1yr",
+            "notSure"
+          ]
         },
         "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
       },
@@ -6001,8 +6110,13 @@
         ],
         "ifMissing": "If either party cannot complete UID verification, ask the Marriage Officer whether a manual notice can be submitted (TODO: verify).",
         "showIf": {
-          "marriageLaw": ["specialAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "specialAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf"
       },
@@ -6023,8 +6137,13 @@
         ],
         "ifMissing": "Ask the Marriage Officer which of the listed age proofs is accepted for your application.",
         "showIf": {
-          "marriageLaw": ["specialAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "specialAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf"
       },
@@ -6047,8 +6166,13 @@
         ],
         "ifMissing": "Ask the Marriage Officer which residence proof is accepted, especially if you are relying on the 30-day district residence condition.",
         "showIf": {
-          "marriageLaw": ["specialAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "specialAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf"
       },
@@ -6064,8 +6188,13 @@
         ],
         "ifMissing": "Ask the Marriage Officer what proof is required where there is no invitation card.",
         "showIf": {
-          "marriageLaw": ["specialAct", "notSure"],
-          "serviceNeeded": ["registration"]
+          "marriageLaw": [
+            "specialAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ]
         },
         "source": "https://igrmaharashtra.gov.in/pdf/Fees_Procedure_Checklist_Marriage_Certificate.pdf"
       },
@@ -6081,8 +6210,15 @@
         ],
         "ifMissing": "Retrieve the number through the portal's status or forgot-password options, or ask the Marriage Officer's office how to recover it.",
         "showIf": {
-          "marriageLaw": ["specialAct", "notSure"],
-          "serviceNeeded": ["registration", "copy", "notSure"]
+          "marriageLaw": [
+            "specialAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration",
+            "copy",
+            "notSure"
+          ]
         },
         "source": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0"
       },
@@ -6097,9 +6233,17 @@
         ],
         "ifMissing": "Obtain a certified copy of the divorce order from the court before submitting the application.",
         "showIf": {
-          "marriageLaw": ["stateAct", "specialAct", "notSure"],
-          "serviceNeeded": ["registration"],
-          "previousMarriage": ["divorced"]
+          "marriageLaw": [
+            "stateAct",
+            "specialAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ],
+          "previousMarriage": [
+            "divorced"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
       },
@@ -6114,9 +6258,17 @@
         ],
         "ifMissing": "Apply to the Registrar of Births and Deaths for a certified copy of the death certificate before submitting the application.",
         "showIf": {
-          "marriageLaw": ["stateAct", "specialAct", "notSure"],
-          "serviceNeeded": ["registration"],
-          "previousMarriage": ["widowed"]
+          "marriageLaw": [
+            "stateAct",
+            "specialAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration"
+          ],
+          "previousMarriage": [
+            "widowed"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
       },
@@ -6132,7 +6284,11 @@
         ],
         "ifMissing": "Use MahaULB's 'Know Your Marriage Registration Number' service or ask the Registrar how to search for the entry.",
         "showIf": {
-          "serviceNeeded": ["copy", "correction", "notSure"]
+          "serviceNeeded": [
+            "copy",
+            "correction",
+            "notSure"
+          ]
         },
         "source": "https://mahaulb.in/MahaULB/citizenservicepage?locale=en"
       },
@@ -6147,7 +6303,10 @@
         ],
         "ifMissing": "Contact the Registrar holding the register or the ULB CFC to confirm the correction application format.",
         "showIf": {
-          "serviceNeeded": ["correction", "notSure"]
+          "serviceNeeded": [
+            "correction",
+            "notSure"
+          ]
         },
         "source": "https://mahaulb.in/MahaULB/citizenservicepage?locale=en"
       },
@@ -6163,7 +6322,10 @@
         ],
         "ifMissing": "Ask the Registrar exactly which document proves the corrected detail before submitting the application.",
         "showIf": {
-          "serviceNeeded": ["correction", "notSure"]
+          "serviceNeeded": [
+            "correction",
+            "notSure"
+          ]
         },
         "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
       },
@@ -6178,8 +6340,16 @@
         ],
         "ifMissing": "Do not guess which document is needed; respond to the official query or ask the Registrar directly.",
         "showIf": {
-          "marriageLaw": ["stateAct", "specialAct", "notSure"],
-          "serviceNeeded": ["registration", "correction", "notSure"]
+          "marriageLaw": [
+            "stateAct",
+            "specialAct",
+            "notSure"
+          ],
+          "serviceNeeded": [
+            "registration",
+            "correction",
+            "notSure"
+          ]
         },
         "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
       }
@@ -6563,7 +6733,11 @@
         ],
         "ifMissing": "Ask the Registrar, Gram Sevak, ULB CFC or hospital for the current 2026 Form No. 2. Do not use an old form that omits the first-middle-last name format, dd-mm-yyyy date format, full address with PIN code or the current declaration.",
         "showIf": {
-          "applicationType": ["newRegistration", "delayedRegistration", "notSure"]
+          "applicationType": [
+            "newRegistration",
+            "delayedRegistration",
+            "notSure"
+          ]
         },
         "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
       },
@@ -6578,8 +6752,14 @@
         ],
         "ifMissing": "Ask the hospital's medical records section or Medical Superintendent to issue Form No. 4 and confirm it is sent to the Registrar with Form No. 2. Do not fill in the cause of death yourself.",
         "showIf": {
-          "applicationType": ["newRegistration", "delayedRegistration", "notSure"],
-          "placeOfDeath": ["institution"]
+          "applicationType": [
+            "newRegistration",
+            "delayedRegistration",
+            "notSure"
+          ],
+          "placeOfDeath": [
+            "institution"
+          ]
         },
         "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
       },
@@ -6595,8 +6775,16 @@
         ],
         "ifMissing": "Ask the treating doctor, hospital or Registrar whether Form No. 4A is required for this death. Do not guess or invent a medical cause of death.",
         "showIf": {
-          "applicationType": ["newRegistration", "delayedRegistration", "notSure"],
-          "placeOfDeath": ["home", "other", "notSure"]
+          "applicationType": [
+            "newRegistration",
+            "delayedRegistration",
+            "notSure"
+          ],
+          "placeOfDeath": [
+            "home",
+            "other",
+            "notSure"
+          ]
         },
         "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
       },
@@ -6612,8 +6800,13 @@
         ],
         "ifMissing": "Ask the Registrar for the current Form No. 14 and complete it in the required name, date and address formats before applying for written permission.",
         "showIf": {
-          "applicationType": ["delayedRegistration", "notSure"],
-          "reportingDelay": ["day31To1yr"]
+          "applicationType": [
+            "delayedRegistration",
+            "notSure"
+          ],
+          "reportingDelay": [
+            "day31To1yr"
+          ]
         },
         "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
       },
@@ -6629,8 +6822,13 @@
         ],
         "ifMissing": "Ask your Registrar which officer is currently authorised to give written permission in your district or local body, and apply for it before submitting the delayed registration.",
         "showIf": {
-          "applicationType": ["delayedRegistration", "notSure"],
-          "reportingDelay": ["day31To1yr"]
+          "applicationType": [
+            "delayedRegistration",
+            "notSure"
+          ],
+          "reportingDelay": [
+            "day31To1yr"
+          ]
         },
         "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
       },
@@ -6647,8 +6845,13 @@
         ],
         "ifMissing": "Ask the Registrar and the competent magistrate's office for the current application format and documents. Do not rely only on an application to the Registrar without the required order.",
         "showIf": {
-          "applicationType": ["delayedRegistration", "notSure"],
-          "reportingDelay": ["oneToTwoYears"]
+          "applicationType": [
+            "delayedRegistration",
+            "notSure"
+          ],
+          "reportingDelay": [
+            "oneToTwoYears"
+          ]
         },
         "source": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf"
       },
@@ -6664,8 +6867,13 @@
         ],
         "ifMissing": "Contact the Registrar first to confirm whether your application must go to the Judicial Magistrate of the First Class or another magistrate, and carry the order before submitting the delayed registration.",
         "showIf": {
-          "applicationType": ["delayedRegistration", "notSure"],
-          "reportingDelay": ["overTwoYears"]
+          "applicationType": [
+            "delayedRegistration",
+            "notSure"
+          ],
+          "reportingDelay": [
+            "overTwoYears"
+          ]
         },
         "source": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf"
       },
@@ -6681,8 +6889,14 @@
         ],
         "ifMissing": "Apply to the Registrar for the non-availability certificate and pay the ₹20 fee, or ask whether the Registrar will accept the delayed-registration papers without it.",
         "showIf": {
-          "applicationType": ["delayedRegistration", "notSure"],
-          "existingRegistration": ["notRegistered", "notSure"]
+          "applicationType": [
+            "delayedRegistration",
+            "notSure"
+          ],
+          "existingRegistration": [
+            "notRegistered",
+            "notSure"
+          ]
         },
         "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
       },
@@ -6698,7 +6912,11 @@
         ],
         "ifMissing": "Complete Form No. 2 with the details available, including Aadhaar number only if available, and contact your Registrar or the 24x7 call centre to ask what document, if any, is required.",
         "showIf": {
-          "applicationType": ["newRegistration", "delayedRegistration", "notSure"]
+          "applicationType": [
+            "newRegistration",
+            "delayedRegistration",
+            "notSure"
+          ]
         },
         "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2480"
       },
@@ -6714,7 +6932,11 @@
         ],
         "ifMissing": "Ask the Registrar or ULB CFC how to search the register for the entry; the official search fee is ₹20 for the first year and ₹20 for each additional year.",
         "showIf": {
-          "applicationType": ["certifiedCopy", "correction", "notSure"]
+          "applicationType": [
+            "certifiedCopy",
+            "correction",
+            "notSure"
+          ]
         },
         "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
       },
@@ -6730,7 +6952,10 @@
         ],
         "ifMissing": "Ask the Registrar holding the death register or the ULB CFC for the current correction application format and whether a two-person declaration is needed.",
         "showIf": {
-          "applicationType": ["correction", "notSure"]
+          "applicationType": [
+            "correction",
+            "notSure"
+          ]
         },
         "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
       },
@@ -6746,7 +6971,10 @@
         ],
         "ifMissing": "Ask the Registrar exactly which record or declaration proves the correction before submitting the application; do not rely on an unofficial affidavit format.",
         "showIf": {
-          "applicationType": ["correction", "notSure"]
+          "applicationType": [
+            "correction",
+            "notSure"
+          ]
         },
         "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
       }
@@ -6846,6 +7074,398 @@
       "TODO: verify whether any additional local fee, postal charge or service-centre charge applies at ULBs or Gram Panchayats beyond the 2026 state fee schedule.",
       "TODO: verify separate timelines for delayed death registration, correction, search and certified-copy requests; the official notifications checked only list five days rural and three days urban for issuing the death certificate.",
       "TODO: verify whether any authority requires a recently issued death certificate instead of an older certificate or certified copy, and whether electronic certificate download is available for all Maharashtra ULBs."
+    ]
+  },
+  {
+    "id": "senior-citizen-certificate",
+    "name": "Senior Citizen Certificate (Maharashtra)",
+    "nameHi": "ज्येष्ठ नागरिक प्रमाणपत्र (महाराष्ट्र)",
+    "icon": "ScrollText",
+    "category": "certificates",
+    "description": "Maharashtra Revenue Department route for a Senior Citizen Certificate from the Tehsildar, with the notified 7-day timeline, first and second appeal officers, and online and offline application steps.",
+    "descriptionHi": "तहसीलदार से ज्येष्ठ नागरिक प्रमाणपत्र के लिए महाराष्ट्र राजस्व विभाग की प्रक्रिया, 7 दिन की अधिसूचित समय-सीमा, प्रथम और द्वितीय अपील अधिकारी तथा ऑनलाइन और ऑफलाइन आवेदन के चरण।",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255",
+    "whereToApply": "Apply to the Tehsildar of the taluka where you live through the Revenue Department's Senior Citizen Certificate service. The Maharashtra Right to Public Services notified list gives 7 days, Tehsildar as designated officer, Sub Divisional Officer as first appellate officer and Additional Collector as second appellate officer, and marks the service as available on the Aaple Sarkar portal. The Aaple Sarkar service page (ServiceId 1255) also displays a banner stating that listed services have moved to the MAITRI portal, so confirm the active submission channel (Aaple Sarkar, MAITRI or the Tehsildar office) before filing (TODO: verify).",
+    "fee": {
+      "summary": "The official Aaple Sarkar service page (ServiceId 1255) and the notified services list checked do not state a fee for the Senior Citizen Certificate. Do not rely on unofficial fee figures; confirm the current fee with the Tehsildar, an Aaple Sarkar Seva Kendra or the 24x7 call centre before paying (TODO: verify).",
+      "note": "Pay only through the official portal or office counter and keep a receipt. Unofficial websites may quote amounts that are not confirmed by the official sources checked.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255"
+    },
+    "processingTime": {
+      "summary": "The Maharashtra Right to Public Services notified services list gives 7 days for the Senior Citizen Certificate, handled by the Revenue Department with the Tehsildar as designated officer, the Sub Divisional Officer as first appellate officer and the Additional Collector as second appellate officer. The Aaple Sarkar service page (ServiceId 1255) shows the same service name, 7-day limit and officers. The page also displays a banner that specified services have moved to the MAITRI portal, so confirm the active submission channel (TODO: verify).",
+      "note": "The 7-day limit is the notified service timeline and is not a guarantee where documents or verification are pending. No separate timeline for correction, duplicate or reissue requests was found in the official sources checked (TODO: verify).",
+      "source": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices"
+    },
+    "validity": {
+      "summary": "No validity or expiry period for the Maharashtra Senior Citizen Certificate was stated on the official Aaple Sarkar service page or notified services list checked. Confirm with the issuing Tehsildar whether the certificate is issued for life or for a fixed period, and whether the department or scheme requesting it needs a recently issued copy (TODO: verify).",
+      "note": "The official sources checked do not mention renewal. Ask the requesting department or scheme whether it accepts a certificate issued earlier.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255"
+    },
+    "help": {
+      "intro": "Use the official Aaple Sarkar service page, the notified services list, the MAITRI portal or your Tehsildar office for current forms, fees, documents and application status. Papers Ready cannot submit or track a government application.",
+      "channels": [
+        {
+          "label": "Maharashtra 24x7 Citizen Call Center",
+          "value": "1800 120 8040 (toll free)",
+          "detail": "The Aaple Sarkar service page displays this number for Right to Services Act application and service queries.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255",
+          "phone": "18001208040"
+        },
+        {
+          "label": "Tehsildar office (designated officer)",
+          "value": "Tehsildar, Revenue Department",
+          "detail": "The notified services list gives the Tehsildar as designated officer for the Senior Citizen Certificate and a 7-day timeline. The first appellate officer is the Sub Divisional Officer and the second appellate officer is the Additional Collector.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices"
+        },
+        {
+          "label": "Aaple Sarkar portal - Track your Application / Verify Your Authenticated Certificate",
+          "value": "Track with Application ID; verify with 18-digit barcode",
+          "detail": "The official Aaple Sarkar service page provides application tracking and certificate verification tools. Keep the Application ID and acknowledgement safe after applying.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Login"
+        },
+        {
+          "label": "MAITRI portal (Government of Maharashtra)",
+          "detail": "The Aaple Sarkar service page displays a banner stating that listed services have moved to the MAITRI portal. Confirm whether the Senior Citizen Certificate is currently being accepted on MAITRI before applying (TODO: verify).",
+          "url": "https://maitri.maharashtra.gov.in/"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to the Government of Maharashtra, Aaple Sarkar, MAITRI, the Revenue Department or any Tehsildar office. Do not share your application details or documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-17",
+    "prerequisites": [
+      "The applicant should be a senior citizen; the official Aaple Sarkar page and notified services list checked do not state the exact age or other eligibility criteria, so confirm the current eligibility rule with the Tehsildar office (TODO: verify).",
+      "Identify the Tehsildar of the taluka where the applicant lives. The service is notified under the Maharashtra Right to Public Services Act with the Tehsildar as designated officer and a 7-day timeline.",
+      "Check the active application channel before filing. The notified services list marks the Senior Citizen Certificate as available on the Aaple Sarkar portal, while the ServiceId 1255 page displays a banner that listed services have moved to the MAITRI portal (TODO: verify).",
+      "Although the Aaple Sarkar ServiceId 1255 page currently says 'No Documents Required', keep age, identity, address and residence proofs ready in case the Tehsildar or Seva Kendra asks for them. The official accepted-document list is not published on the sources checked (TODO: verify).",
+      "Keep the applicant's mobile number, email and address details ready for portal registration, application tracking and certificate verification.",
+      "Confirm the current fee and validity with the Tehsildar office, Aaple Sarkar Seva Kendra or the 24x7 call centre before paying; the official sources checked do not state a fee or validity period (TODO: verify).",
+      "If applying through an Aaple Sarkar Seva Kendra, ask for a receipt and Application ID. Do not hand over original documents to an unofficial agent."
+    ],
+    "steps": {
+      "online": [
+        "First confirm whether the service is currently accepted on the Aaple Sarkar Senior Citizen Certificate page (ServiceId 1255) or has moved to the MAITRI portal, as shown in the banner on the Aaple Sarkar page (TODO: verify).",
+        "Register or log in on the active official portal with your mobile number and open the Revenue Department's Senior Citizen Certificate service.",
+        "Fill the applicant's details accurately, including full name, date of birth or age, address, taluka and mobile number. Check that the name and date of birth match the age proof you will rely on.",
+        "Upload or enter only the documents the active portal asks for. The Aaple Sarkar ServiceId 1255 page currently states 'No Documents Required', but keep age, identity and address proofs ready in case the portal or Tehsildar asks for them (TODO: verify).",
+        "Pay the fee only if the official portal shows one, and save the payment receipt. The official sources checked do not state a fee (TODO: verify).",
+        "Submit the application and save the Application ID or acknowledgement. Track the status on the Aaple Sarkar portal using the Application ID, and verify an issued certificate using the 18-digit barcode where that facility applies.",
+        "The notified timeline is 7 days. If the application is delayed or refused without adequate justification, use the appeal route shown on the portal: first appeal to the Sub Divisional Officer, second appeal to the Additional Collector, and third appeal to the Right to Services Commission as described on the Aaple Sarkar page."
+      ],
+      "offline": [
+        "Visit the Tehsildar office of the taluka where the applicant lives or an authorised Aaple Sarkar Seva Kendra. Carry the applicant's age, identity, address and residence documents for verification even though the official page says 'No Documents Required' (TODO: verify exact local checklist).",
+        "Ask the Tehsildar office or Seva Kendra for the current application form or format and confirm whether any fee, photograph or affidavit is required. Official sources checked do not publish these details (TODO: verify).",
+        "Submit the application with accurate details and attach only the documents asked for by the Tehsildar office. Get a written acknowledgement or receipt for the application and any payment.",
+        "The notified processing time is 7 days with the Tehsildar as designated officer. Follow up with the Tehsildar office or call the 24x7 Citizen Call Center at 1800 120 8040 if the application is delayed.",
+        "If the application is delayed or denied without adequate justification, file the first appeal with the Sub Divisional Officer and the second appeal with the Additional Collector. The Aaple Sarkar page also describes a third and final appeal before the Right to Services Commission.",
+        "Collect the certificate or download it from the portal, and check the name, date of birth or age, address and barcode or signature before leaving. Keep the original certificate and copies safe.",
+        "For any correction, duplicate or reissue, ask the Tehsildar office for the current procedure and documents; the official sources checked do not publish a separate process or timeline (TODO: verify)."
+      ]
+    },
+    "questions": [
+      {
+        "id": "applicantAge",
+        "label": "Is the applicant 60 years of age or older?",
+        "labelHi": "क्या आवेदक की आयु 60 वर्ष या उससे अधिक है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes, 60 years or older",
+            "labelHi": "हाँ, 60 वर्ष या अधिक"
+          },
+          {
+            "value": "no",
+            "label": "No, younger than 60",
+            "labelHi": "नहीं, 60 वर्ष से कम"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "residenceStatus",
+        "label": "Is the applicant a resident of Maharashtra?",
+        "labelHi": "क्या आवेदक महाराष्ट्र का निवासी है?",
+        "options": [
+          {
+            "value": "domicile",
+            "label": "Yes, permanent resident of Maharashtra",
+            "labelHi": "हाँ, महाराष्ट्र का स्थायी निवासी"
+          },
+          {
+            "value": "resident",
+            "label": "Yes, currently residing in Maharashtra",
+            "labelHi": "हाँ, वर्तमान में महाराष्ट्र में रहता/रहती हूँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "applicationNeed",
+        "label": "Why do you need the Senior Citizen Certificate?",
+        "labelHi": "आपको ज्येष्ठ नागरिक प्रमाणपत्र की आवश्यकता क्यों है?",
+        "options": [
+          {
+            "value": "scheme",
+            "label": "For a government scheme or benefit",
+            "labelHi": "सरकारी योजना या लाभ के लिए"
+          },
+          {
+            "value": "ageProof",
+            "label": "As proof of age or senior citizen status",
+            "labelHi": "आयु या ज्येष्ठ नागरिक स्थिति के प्रमाण के लिए"
+          },
+          {
+            "value": "concession",
+            "label": "For a concession or facility",
+            "labelHi": "छूट या सुविधा के लिए"
+          },
+          {
+            "value": "other",
+            "label": "Other reason",
+            "labelHi": "अन्य कारण"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "applicationHistory",
+        "label": "Have you applied for or received this certificate before?",
+        "labelHi": "क्या आपने पहले इस प्रमाणपत्र के लिए आवेदन किया है या यह प्राप्त किया है?",
+        "options": [
+          {
+            "value": "new",
+            "label": "No, this is a new application",
+            "labelHi": "नहीं, यह नया आवेदन है"
+          },
+          {
+            "value": "correction",
+            "label": "Yes, I need a correction",
+            "labelHi": "हाँ, मुझे सुधार करवाना है"
+          },
+          {
+            "value": "duplicate",
+            "label": "Yes, I need a duplicate or fresh copy",
+            "labelHi": "हाँ, मुझे दोहरी या नई प्रति चाहिए"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "preferredChannel",
+        "label": "Where would you prefer to apply?",
+        "labelHi": "आप कहाँ से आवेदन करना पसंद करेंगे?",
+        "options": [
+          {
+            "value": "aapleSarkar",
+            "label": "Aaple Sarkar portal",
+            "labelHi": "आपले सरकार पोर्टल"
+          },
+          {
+            "value": "maitri",
+            "label": "MAITRI portal",
+            "labelHi": "मैत्री पोर्टल"
+          },
+          {
+            "value": "tehsil",
+            "label": "Tehsildar office",
+            "labelHi": "तहसीलदार कार्यालय"
+          },
+          {
+            "value": "sevaKendra",
+            "label": "Aaple Sarkar Seva Kendra",
+            "labelHi": "आपले सरकार सेवा केंद्र"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "applicationForm",
+        "name": "Application for Senior Citizen Certificate",
+        "nameHi": "ज्येष्ठ नागरिक प्रमाणपत्र के लिए आवेदन",
+        "requirement": "mandatory",
+        "why": "A written or online application is needed so the Tehsildar can process the Senior Citizen Certificate request. The official Aaple Sarkar service page (ServiceId 1255) does not publish a separate application form or checklist, so use the form or fields shown on the active portal or given by the Tehsildar office (TODO: verify exact format).",
+        "alternatives": [
+          "Online application form on the active Aaple Sarkar or MAITRI portal, if the service is available there",
+          "Written application in the format provided by the Tehsildar office"
+        ],
+        "ifMissing": "Ask the Tehsildar office or an authorised Aaple Sarkar Seva Kendra for the current application format before submitting. Do not rely on an unofficial agent's form without checking it at the official office.",
+        "showIf": {
+          "applicationHistory": [
+            "new",
+            "correction",
+            "duplicate",
+            "notSure"
+          ]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255"
+      },
+      {
+        "id": "ageProof",
+        "name": "Proof of age showing 60 years or above",
+        "nameHi": "आयु का प्रमाण (60 वर्ष या उससे अधिक)",
+        "requirement": "either-or",
+        "why": "The certificate is for senior citizens, so the Tehsildar may ask for proof of age or date of birth. However, the official Aaple Sarkar service page (ServiceId 1255) currently says 'No Documents Required' and does not publish an accepted-document list, so the exact age limit and accepted proofs must be confirmed with the Tehsildar (TODO: verify).",
+        "alternatives": [
+          "Aadhaar card showing date of birth (TODO: verify acceptance)",
+          "Voter ID card or PAN card showing date of birth (TODO: verify acceptance)",
+          "Birth certificate, school leaving certificate, passport or other official age proof (TODO: verify acceptance)"
+        ],
+        "ifMissing": "Ask the Tehsildar which age proof is accepted and whether an alternative proof or declaration is allowed. Do not submit fabricated documents.",
+        "showIf": {
+          "applicantAge": [
+            "yes",
+            "notSure"
+          ]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255"
+      },
+      {
+        "id": "identityAddressProof",
+        "name": "Identity and address proof",
+        "nameHi": "पहचान और निवास का प्रमाण",
+        "requirement": "either-or",
+        "why": "The Tehsildar may need to verify the applicant's identity and address, although the official Aaple Sarkar page states 'No Documents Required' and does not list accepted documents. Confirm the exact requirement locally (TODO: verify).",
+        "alternatives": [
+          "Aadhaar card (TODO: verify acceptance)",
+          "Voter ID card, driving licence or passport (TODO: verify acceptance)",
+          "Ration card, electricity bill, water bill or other official address proof (TODO: verify acceptance)"
+        ],
+        "ifMissing": "Contact the Tehsildar office or the 24x7 call centre to ask which identity and address proof, if any, is accepted for this service.",
+        "showIf": {
+          "residenceStatus": [
+            "domicile",
+            "resident",
+            "notSure"
+          ]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255"
+      },
+      {
+        "id": "residenceProof",
+        "name": "Proof of Maharashtra residence",
+        "nameHi": "महाराष्ट्र निवास का प्रमाण",
+        "requirement": "either-or",
+        "why": "The service is issued by the Maharashtra Revenue Department through the Tehsildar, so residence in Maharashtra and the taluka may be checked. The official Aaple Sarkar page says 'No Documents Required' and does not publish a residence-proof list, so confirm with the Tehsildar (TODO: verify).",
+        "alternatives": [
+          "Aadhaar card or voter ID showing a Maharashtra address (TODO: verify acceptance)",
+          "Ration card, electricity bill, water bill or property tax receipt (TODO: verify acceptance)",
+          "Rent agreement or other official residence proof (TODO: verify acceptance)"
+        ],
+        "ifMissing": "Ask the Tehsildar office what residence proof is accepted, if any, and whether a self-declaration is sufficient.",
+        "showIf": {
+          "residenceStatus": [
+            "domicile",
+            "resident",
+            "notSure"
+          ]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255"
+      },
+      {
+        "id": "photograph",
+        "name": "Passport-size photograph",
+        "nameHi": "पासपोर्ट आकार का फोटो",
+        "requirement": "optional",
+        "why": "The official sources checked do not list a photograph, but a Tehsildar office or Seva Kendra may ask for one for the application record. Confirm whether it is needed (TODO: verify).",
+        "alternatives": [
+          "Recent passport-size photograph, if asked by the Tehsildar office or Seva Kendra (TODO: verify)",
+          "No photograph if the active online portal does not ask for one (TODO: verify)"
+        ],
+        "ifMissing": "Ask the Tehsildar office whether a photograph is required before visiting, and keep a recent copy ready if applying offline.",
+        "showIf": {
+          "preferredChannel": [
+            "tehsil",
+            "sevaKendra",
+            "notSure"
+          ]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Applicant is below the eligible age or age is not established",
+        "fix": "Check the current age eligibility with the Tehsildar office; the official sources checked do not state the exact age rule (TODO: verify). Arrange authentic age proof and ensure the name and date of birth match the application before submitting.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255"
+      },
+      {
+        "title": "Applied to the wrong office or wrong portal",
+        "fix": "The notified service is handled by the Tehsildar of the relevant taluka, with the Sub Divisional Officer as first appellate officer and the Additional Collector as second appellate officer. Confirm whether to apply on the Aaple Sarkar portal, the MAITRI portal or at the Tehsildar office before submitting (TODO: verify).",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices"
+      },
+      {
+        "title": "Application details do not match the documents or are incomplete",
+        "fix": "Enter the name, date of birth, address and mobile number exactly as shown in the official proofs. Although the Aaple Sarkar ServiceId 1255 page says 'No Documents Required', keep age, identity and address proofs ready and ask the Tehsildar for the current checklist (TODO: verify).",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255"
+      },
+      {
+        "title": "Application delayed beyond the notified 7-day timeline without an appeal",
+        "fix": "The notified service timeline is 7 days. If the application is delayed or denied without adequate justification, file the first appeal with the Sub Divisional Officer and the second appeal with the Additional Collector. The Aaple Sarkar page also describes a third and final appeal before the Right to Services Commission.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices"
+      },
+      {
+        "title": "Paying an unconfirmed fee or using an unofficial agent",
+        "fix": "The official sources checked do not state a fee for the Senior Citizen Certificate. Confirm the fee with the Tehsildar office, an authorised Aaple Sarkar Seva Kendra or the 24x7 call centre before paying, pay only through the official portal or office counter, and keep the receipt (TODO: verify).",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aaple Sarkar - Senior Citizen Certificate service page (ServiceId 1255; service table with 7 days, Tehsildar, Sub Divisional Officer, Additional Collector; 'No Documents Required'; MAITRI banner; call centre)",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1255",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Aaple Sarkar - Department Notified Services list (Revenue and Forest Department, Revenue: Senior Citizen Certificate, 7 days, Tehsildar, Sub Divisional Officer, Additional Collector, available on Aaple Sarkar portal: Yes)",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "MAITRI portal - Government of Maharashtra portal linked from the Aaple Sarkar service page banner for services moved to MAITRI",
+        "url": "https://maitri.maharashtra.gov.in/",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Aaple Sarkar portal - login, application tracking, certificate verification and service directory",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Login",
+        "checked": "2026-12-17"
+      }
+    ],
+    "unverified": [
+      "TODO: verify the current age eligibility and any other criteria for the Maharashtra Senior Citizen Certificate; the official Aaple Sarkar pages checked did not state the age or eligibility rule.",
+      "TODO: verify the exact document checklist with the Tehsildar or active portal; the Aaple Sarkar ServiceId 1255 page says 'No Documents Required', while the Tehsildar may ask for age, identity, address, residence proof or a photograph.",
+      "TODO: verify the current fee for the Senior Citizen Certificate; it was not stated on the official sources checked.",
+      "TODO: verify the active submission channel after the MAITRI migration; the notified services list marks the service as available on the Aaple Sarkar portal, while the ServiceId 1255 page displays a banner that listed services have moved to MAITRI.",
+      "TODO: verify the validity or expiry period and whether renewal is required; the official sources checked did not state validity.",
+      "TODO: verify the form and upload requirements on the active portal, and whether any Seva Kendra service charge applies.",
+      "TODO: verify the procedure, documents and timeline for correction, duplicate or reissue of a Senior Citizen Certificate; not found in the official sources checked.",
+      "TODO: verify the specific appeal forms and deadlines for the first, second and third appeals under the Maharashtra Right to Public Services Act; the Aaple Sarkar page describes the appeal officers but not the forms or deadlines."
     ]
   }
 ]
