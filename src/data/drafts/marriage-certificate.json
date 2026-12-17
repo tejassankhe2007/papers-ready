@@ -1,0 +1,707 @@
+{
+  "id": "marriage-certificate",
+  "name": "Marriage Registration Certificate (Maharashtra)",
+  "nameHi": "विवाह नोंदणी प्रमाणपत्र (महाराष्ट्र)",
+  "icon": "ScrollText",
+  "category": "certificates",
+  "description": "Maharashtra routes for registering a marriage under the state Act or the Special Marriage Act, getting a certificate or copy, late registration and corrections.",
+  "descriptionHi": "महाराष्ट्र में राज्य अधिनियम या विशेष विवाह अधिनियम के तहत विवाह नोंदणी, प्रमाणपत्र या प्रतिलिपि, विलंबित नोंदणी और सुधार के मार्ग।",
+  "officialLink": "https://igrmaharashtra.gov.in/Home/marriage_registration",
+  "whereToApply": "Maharashtra has two different routes. For a marriage registered under the Maharashtra Regulation of Marriage Bureaus and Registration of Marriages Act, 1998 (state route), the official Aaple Sarkar procedure note names the Registrar as the Gram Sevak (Gram Panchayat), Chief Officer (Municipal Council), Medical Superintendent (rural or sub-district hospital), Ward Officer (Municipal Corporation ward office) or Medical Officer (Cantonment Board); the application goes to the Registrar where the husband or either party ordinarily resides. The Aaple Sarkar rural Marriage Certificate service (ServiceId 2495) lists the Gram Sevak with a five-day timeline, and the Mumbai urban Marriage Registration service (ServiceId 8249) lists the Medical Officer of Health with a three-day timeline. MahaULB also lists marriage registration, correction, re-issue and extract services for Urban Local Bodies. For a marriage under the Special Marriage Act, 1954, use the Department of Registration and Stamps' eMarriage 2.0 portal (https://adjudication.igrmaharashtra.gov.in/eMarriage2.0) to submit the notice or application; the marriage is still solemnized or registered before the Marriage Officer. Confirm the active local route with your Registrar or Marriage Officer (TODO: verify).",
+  "fee": {
+    "summary": "Two fee schedules apply. State route: the official Aaple Sarkar procedure note lists ₹50 when the memorandum is submitted within 90 days of the marriage, ₹100 after 90 days but before one year, and a higher penalty after one year; it also lists ₹20 for a marriage certificate with the application and ₹5 for inspection of the register. Section 6(2) of the 1998 Act caps the late penalty at ₹100 within one year and ₹500 after that. Special Marriage Act route: the Revenue Department checklist lists ₹100 for the application, ₹150 for solemnization at the Marriage Registrar's office, ₹1,000 at another venue and ₹25 for the certificate. The eMarriage 2.0 portal separately lists ₹50 for a section 6 notice, ₹100 for a section 15 application, ₹25 for registration or objections, ₹150 or ₹1,000 for solemnization, ₹25 for a certified copy and smaller search fees.",
+    "note": "The scanned Aaple Sarkar procedure note is unclear about the exact state-route fee after one year and the register-inspection fee; confirm both with the Registrar before paying (TODO: verify). The two official Special Marriage Act fee tables are worded differently, so confirm which amount applies to your application. Pay only through the official portal or at the office counter and keep a receipt.",
+    "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+  },
+  "processingTime": {
+    "summary": "The Aaple Sarkar rural Marriage Certificate service lists five days with the Gram Sevak, and the Mumbai urban Marriage Registration service lists three days with the Medical Officer of Health. The Revenue Department checklist for Special Marriage Act certificates lists one hour when the marriage is solemnized at the Registrar's office after 30 days' prior intimation, and 15 days otherwise. eMarriage 2.0 requires notice at least 30 days before the intended marriage.",
+    "note": "These are notified service timelines, not guarantees. Queries, identity or police verification can delay an application, and eMarriage 2.0 says an application may be rejected automatically if queries are not answered within 15 days. Separate timelines for state-route corrections and late registration were not found in the official sources checked (TODO: verify).",
+    "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2495"
+  },
+  "validity": {
+    "summary": "No fixed expiry period for a marriage registration certificate was found in the Maharashtra Act 1998, the Special Marriage Act 1954 guidance or the official portals checked. Non-registration does not by itself invalidate a marriage under section 10 of the state Act, but section 11 requires employers and authorities to see a certified copy before changing marital-status records. Treat the registration as permanent and follow the requesting authority's instructions if it asks for a fresh copy.",
+    "note": "The Special Marriage Act certificate book is open to inspection and certified extracts are given on payment of the prescribed fee. Whether any authority requires a recently issued copy was not confirmed in the sources checked (TODO: verify).",
+    "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+  },
+  "help": {
+    "intro": "Use the official IGR eMarriage 2.0 portal, the Aaple Sarkar service page, MahaULB or your Registrar's office for current forms, fees and application status. Papers Ready cannot register a marriage, amend a record or check government status.",
+    "channels": [
+      {
+        "label": "IGR SARATHI helpline",
+        "value": "8888 00 7777 (all days, 7 AM to 9 PM)",
+        "detail": "The Department of Registration and Stamps publishes this helpline for stamp and registration assistance, including marriage registration services.",
+        "url": "https://igrmaharashtra.gov.in/Home/footer_contact_us",
+        "phone": "8888007777"
+      },
+      {
+        "label": "eMarriage 2.0 portal assistance",
+        "value": "8888 00 7777",
+        "detail": "The eMarriage 2.0 portal gives this number for assistance or queries about online notice or application entries.",
+        "url": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0",
+        "phone": "8888007777"
+      },
+      {
+        "label": "eMarriage helpdesk email",
+        "value": "helpdesk.igronlineservices@gmail.com",
+        "detail": "Helpdesk address published by the Department of Registration and Stamps on the eMarriage 2.0 portal for online-service queries.",
+        "url": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0"
+      },
+      {
+        "label": "Maharashtra 24x7 Citizen Call Center",
+        "value": "1800 120 8040 (toll free)",
+        "detail": "Aaple Sarkar publishes this number for Right to Services Act services, including the rural Marriage Certificate service and application queries.",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ContactUs",
+        "phone": "18001208040"
+      },
+      {
+        "label": "IGR complaint and grievance portal",
+        "detail": "Official Department of Registration and Stamps portal for complaints and grievances about registration services.",
+        "url": "https://crm.igrmaharashtra.gov.in/"
+      },
+      {
+        "label": "MahaULB contact",
+        "value": "info@mahait.org",
+        "detail": "Contact address published on the MahaULB citizen service portal for Urban Local Body services.",
+        "url": "https://mahaulb.in/MahaULB/home/contactus?locale=en"
+      }
+    ],
+    "note": "Papers Ready is independent and is not connected to the Government of Maharashtra, the Department of Registration and Stamps, any Marriage Officer, ULB or Gram Panchayat. Do not share your application details or documents with anyone claiming to represent Papers Ready."
+  },
+  "lastVerified": "2026-12-17",
+  "prerequisites": [
+    "Decide which law applies. The Maharashtra Act 1998 covers every marriage in the state through a Registrar; the Special Marriage Act 1954 is a separate route through a Marriage Officer. The documents, fees and steps differ, so confirm the route before applying (TODO: verify if your local office accepts both routes in the same way).",
+    "For the state route, the husband must present the memorandum within 90 days of solemnization to the Registrar having jurisdiction where the husband or either party ordinarily resides. The parties and three witnesses must appear in person and sign it.",
+    "For a state-route application after 90 days, the Act allows registration up to one year with a penalty capped at ₹100 and at any later time with a penalty capped at ₹500. Confirm the current penalty amount with the Registrar (TODO: verify).",
+    "For the Special Marriage Act route, give notice at least 30 days before the intended marriage, or, if already married, apply under section 15 after residing in the Marriage Officer's district for at least 30 days before the application.",
+    "The eMarriage 2.0 online notice facility requires both parties to have Aadhaar numbers and to consent to identity verification through UIDAI. The portal says age and address proof scans must be under 5 MB, while the user manual says uploaded PDFs must be under 3 MB (TODO: verify the current size limit).",
+    "Keep originals ready for verification at solemnization. The eMarriage portal says acceptance of a notice or application is subject to verification of the original proofs at the time of solemnization.",
+    "If a Registrar refuses registration, section 8 allows an appeal to the Registrar General and section 9 allows an appeal to the District Court within 30 days of the Registrar General's order. The Aaple Sarkar procedure note also describes a state-level appeal in Form G.",
+    "Failure to register does not invalidate the marriage under section 10 of the state Act, but employers and authorities are required by section 11 to see a certified registration certificate before recording a change in marital status.",
+    "Check the current fee with your Registrar or Marriage Officer before paying. Fee tables on the official portals may differ and local offices can confirm which one applies."
+  ],
+  "steps": {
+    "online": [
+      "Choose the route: the Aaple Sarkar or MahaULB service for a state-route marriage, or the Department of Registration and Stamps' eMarriage 2.0 portal (https://adjudication.igrmaharashtra.gov.in/eMarriage2.0) for a Special Marriage Act notice or application. Confirm the active local channel with your Registrar (TODO: verify).",
+      "On eMarriage 2.0, register and log in, select 'Special Marriage' for an intended marriage or 'Form 16 Marriage' if already married, then choose the district and Marriage Office.",
+      "Enter the bride's and groom's details, add at least three witnesses with their ID details, capture photographs and thumb impressions, and complete Aadhaar/UID verification for both parties.",
+      "Upload the identity, age and residence proofs as PDF scans within the portal's size limit, preview the notice or application and submit it. Note the reference number shown in the notice summary.",
+      "Check the status with the reference number and respond to any query from the Marriage Officer. eMarriage 2.0 says an application can be rejected automatically if queries are not complied with within 15 days, so a fresh entry would then be needed.",
+      "After the Marriage Officer accepts the notice in principle, pay the notice or application fee online and download the digitally signed receipt. If needed, request a visit of the Marriage Officer to a place other than the office.",
+      "After 30 days from the receipt, attend the Marriage Office or the approved place of visit for solemnization or registration, pay the certificate fee to the Marriage Officer and download the certificate from the 'Download Marriage Certificate' tab.",
+      "For the state route, submit the memorandum and documents through the Aaple Sarkar or MahaULB service, pay the fee online where offered, book the appointment and download the digitally signed certificate when it is uploaded. For a copy, re-issue, extract or correction, use the corresponding MahaULB service and keep the acknowledgement."
+    ],
+    "offline": [
+      "For a rural state-route marriage, visit the Aaple Sarkar service centre with the memorandum and documents; the notified service lists the Gram Sevak as the designated officer with a five-day timeline.",
+      "For an urban state-route marriage, visit the ULB or Municipal Corporation office. The Mumbai Aaple Sarkar service lists the Medical Officer of Health as the designated officer, with the Ward Officer and Deputy Executive Health Officer as appellate officers and a three-day timeline.",
+      "Submit the memorandum in the prescribed form with the bride, groom and three witnesses appearing in person; the Registrar verifies identities before registering and issuing the certificate.",
+      "For a late state-route registration, carry the memorandum, proofs and the required penalty payment, and confirm the current authority and amount at the Registrar's office (TODO: verify).",
+      "For a Special Marriage Act notice or application, submit it to the concerned Marriage Officer with the original proofs, attend after the 30-day notice period and collect the certificate after paying the fee. Solemnization at the Marriage Officer's office and at another venue have different fees.",
+      "Keep originals safe, take a receipt for every payment and do not give documents or money to an unofficial agent."
+    ]
+  },
+  "questions": [
+    {
+      "id": "marriageLaw",
+      "label": "Which registration route applies to your marriage?",
+      "labelHi": "आपके विवाह के लिए कौन सा नोंदणी मार्ग लागू है?",
+      "options": [
+        {
+          "value": "stateAct",
+          "label": "Maharashtra Act 1998 (most marriages)",
+          "labelHi": "महाराष्ट्र अधिनियम 1998 (अधिकांश विवाह)"
+        },
+        {
+          "value": "specialAct",
+          "label": "Special Marriage Act 1954",
+          "labelHi": "विशेष विवाह अधिनियम 1954"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "serviceNeeded",
+      "label": "What do you need to do?",
+      "labelHi": "आपको क्या करना है?",
+      "options": [
+        {
+          "value": "registration",
+          "label": "Register a marriage or obtain its certificate",
+          "labelHi": "विवाह नोंदणी कराना या उसका प्रमाणपत्र लेना"
+        },
+        {
+          "value": "copy",
+          "label": "Get a certified copy or extract of an existing registration",
+          "labelHi": "पहले से नोंदणीकृत विवाह की प्रमाणित प्रतिलिपि या उतारा लेना"
+        },
+        {
+          "value": "correction",
+          "label": "Correct an entry in an existing marriage record",
+          "labelHi": "मौजूदा विवाह नोंद में प्रविष्टि सुधारना"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "timeSinceMarriage",
+      "label": "How long after the marriage are you applying?",
+      "labelHi": "विवाह के कितने समय बाद आवेदन कर रहे हैं?",
+      "options": [
+        {
+          "value": "within90",
+          "label": "Within 90 days",
+          "labelHi": "90 दिनों के भीतर"
+        },
+        {
+          "value": "day91To1yr",
+          "label": "More than 90 days but within one year",
+          "labelHi": "90 दिन से अधिक परंतु एक वर्ष के भीतर"
+        },
+        {
+          "value": "over1yr",
+          "label": "More than one year",
+          "labelHi": "एक वर्ष से अधिक"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "areaType",
+      "label": "Where do the parties ordinarily reside or where was the marriage registered?",
+      "labelHi": "पक्ष सामान्यतः कहाँ रहते हैं या विवाह कहाँ नोंदणीकृत हुआ?",
+      "options": [
+        {
+          "value": "rural",
+          "label": "Rural / Gram Panchayat area",
+          "labelHi": "ग्रामीण / ग्राम पंचायत क्षेत्र"
+        },
+        {
+          "value": "urban",
+          "label": "Urban / Municipal Corporation, Council, Nagar Panchayat or Cantonment area",
+          "labelHi": "शहरी / महानगरपालिका, नगरपालिका, नगर पंचायत या छावनी क्षेत्र"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "previousMarriage",
+      "label": "Has either party been married before?",
+      "labelHi": "क्या किसी पक्ष का पहले विवाह हुआ है?",
+      "options": [
+        {
+          "value": "never",
+          "label": "No, neither party has been married before",
+          "labelHi": "नहीं, किसी पक्ष का पहले विवाह नहीं हुआ"
+        },
+        {
+          "value": "divorced",
+          "label": "Yes, one party is divorced",
+          "labelHi": "हाँ, एक पक्ष तलाकशुदा है"
+        },
+        {
+          "value": "widowed",
+          "label": "Yes, one party is widowed",
+          "labelHi": "हाँ, एक पक्ष विधवा या विधुर है"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "memorandumForm",
+      "name": "Memorandum for registration of marriage in the prescribed form",
+      "nameHi": "विवाह नोंदणी का निर्धारित प्रपत्र में ज्ञापन",
+      "requirement": "mandatory",
+      "why": "Section 6(1) of the Maharashtra Act 1998 requires the husband to present a memorandum in the prescribed form within 90 days of solemnization; the IGR Forms page publishes this memorandum.",
+      "alternatives": [
+        "Memorandum for registration of marriage under the Maharashtra Marriage Registration Act from the IGR Forms page",
+        "A printed copy of the memorandum signed by the bride, groom and three witnesses for the Registrar's appointment"
+      ],
+      "ifMissing": "Download the memorandum from the IGR Forms page or ask the Registrar for the current prescribed form.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://igrmaharashtra.gov.in/Home/forms"
+    },
+    {
+      "id": "photoIdState",
+      "name": "Photo identity proof of the bride and groom",
+      "nameHi": "वधू और वर की फ़ोटो पहचान प्रमाण",
+      "requirement": "either-or",
+      "why": "The Aaple Sarkar procedure note under the 1998 Act and 1999 Rules lists photo identity proof of the bride and groom; section 6(1)(d) requires the Registrar to verify the identity of the parties.",
+      "alternatives": [
+        "Aadhaar card",
+        "Voter ID card",
+        "Driving licence"
+      ],
+      "ifMissing": "Ask the Registrar which of the listed photo IDs is accepted for your application before visiting.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+    },
+    {
+      "id": "ageProofState",
+      "name": "Proof of age of the bride and groom",
+      "nameHi": "वधू और वर की आयु प्रमाण",
+      "requirement": "either-or",
+      "why": "The Aaple Sarkar procedure note under the 1998 Act and 1999 Rules lists proof of age for the parties.",
+      "alternatives": [
+        "Birth certificate",
+        "School leaving certificate"
+      ],
+      "ifMissing": "Ask the Registrar which age proof is accepted if neither of the listed documents is available.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+    },
+    {
+      "id": "residenceProofState",
+      "name": "Proof of residence of the parties",
+      "nameHi": "पक्षों का निवास प्रमाण",
+      "requirement": "either-or",
+      "why": "The Aaple Sarkar procedure note under the 1998 Act and 1999 Rules lists residence proof, and section 6 decides the Registrar based on where the husband or a party ordinarily resides.",
+      "alternatives": [
+        "Ration card",
+        "Electricity bill",
+        "Telephone bill",
+        "Passport"
+      ],
+      "ifMissing": "Confirm an acceptable residence proof with the Registrar before submitting the memorandum.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+    },
+    {
+      "id": "marriageProofState",
+      "name": "Marriage invitation card or affidavit",
+      "nameHi": "विवाह आमंत्रण पत्रिका या शपथपत्र",
+      "requirement": "either-or",
+      "why": "The Aaple Sarkar procedure note under the 1998 Act and 1999 Rules asks for the marriage invitation card, or an affidavit on ₹100 stamp paper if no card is available.",
+      "alternatives": [
+        "Marriage invitation card",
+        "Affidavit on ₹100 stamp paper when there is no invitation card"
+      ],
+      "ifMissing": "If there is no invitation card, ask the Registrar for the current affidavit format on stamp paper.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+    },
+    {
+      "id": "photographsState",
+      "name": "Photographs of the bride, groom and witnesses",
+      "nameHi": "वधू, वर और साक्षियों की तस्वीरें",
+      "requirement": "mandatory",
+      "why": "The Aaple Sarkar procedure note lists photographs of the bride and groom together and with the witnesses on the memorandum, along with their signatures and thumb impressions.",
+      "alternatives": [
+        "Photographs of the bride and groom together and with the witnesses, affixed to the memorandum with signatures and thumb impressions"
+      ],
+      "ifMissing": "Ask the Registrar how many photographs are required and whether they must be affixed to the memorandum.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+    },
+    {
+      "id": "witnessesState",
+      "name": "Three witnesses with identity proof",
+      "nameHi": "पहचान प्रमाण सहित तीन साक्षी",
+      "requirement": "mandatory",
+      "why": "Section 6(1)(b) of the 1998 Act requires the parties and three witnesses to appear in person and sign the memorandum; section 6(1)(d) requires the Registrar to verify the identity of the witnesses.",
+      "alternatives": [
+        "Three witnesses who can attend in person with photo identity proof"
+      ],
+      "ifMissing": "Arrange three witnesses who meet the Registrar's identity requirements before booking the appointment.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+    },
+    {
+      "id": "lateJurisdictionProof",
+      "name": "Evidence of residence in the Registrar's jurisdiction",
+      "nameHi": "रजिस्ट्रार के क्षेत्राधिकार में निवास का प्रमाण",
+      "requirement": "either-or",
+      "why": "Section 6(2) of the 1998 Act says a late registration is handled by the Registrar within whose jurisdiction the parties ordinarily reside.",
+      "alternatives": [
+        "Residence proof showing the parties' ordinary place of residence",
+        "Any other proof of jurisdiction accepted by the Registrar"
+      ],
+      "ifMissing": "Confirm with the Registrar which document establishes ordinary residence in that jurisdiction.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "notSure"],
+        "serviceNeeded": ["registration"],
+        "timeSinceMarriage": ["day91To1yr", "over1yr", "notSure"]
+      },
+      "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+    },
+    {
+      "id": "aadhaarSpm",
+      "name": "Aadhaar card for identity verification",
+      "nameHi": "पहचान सत्यापन के लिए आधार कार्ड",
+      "requirement": "mandatory",
+      "why": "The Revenue Department's Special Marriage Act checklist lists Aadhaar as proof of identity, and the official procedure note says the online notice facility can be used only if both parties have Aadhaar numbers and consent to UIDAI verification.",
+      "alternatives": [
+        "Aadhaar card of the bride and groom with consent for UID verification"
+      ],
+      "ifMissing": "If either party cannot complete UID verification, ask the Marriage Officer whether a manual notice can be submitted (TODO: verify).",
+      "showIf": {
+        "marriageLaw": ["specialAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf"
+    },
+    {
+      "id": "ageProofSpm",
+      "name": "Proof of age for the Special Marriage Act application",
+      "nameHi": "विशेष विवाह अधिनियम आवेदन के लिए आयु प्रमाण",
+      "requirement": "either-or",
+      "why": "The Revenue Department's Special Marriage Act checklist lists these documents as proof of age (any one).",
+      "alternatives": [
+        "Birth certificate",
+        "SSC Exam Certificate",
+        "SSC School Leaving Certificate",
+        "Passport",
+        "Bonafide certificate",
+        "Driving licence",
+        "Domicile certificate"
+      ],
+      "ifMissing": "Ask the Marriage Officer which of the listed age proofs is accepted for your application.",
+      "showIf": {
+        "marriageLaw": ["specialAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf"
+    },
+    {
+      "id": "residenceProofSpm",
+      "name": "Proof of residence for the Special Marriage Act application",
+      "nameHi": "विशेष विवाह अधिनियम आवेदन के लिए निवास प्रमाण",
+      "requirement": "either-or",
+      "why": "The Revenue Department's Special Marriage Act checklist lists these documents as proof of residence (any one).",
+      "alternatives": [
+        "Election card",
+        "Leave and licence agreement",
+        "Passport",
+        "Ration card",
+        "Company residential proof",
+        "Society certificate",
+        "Electricity bill",
+        "Government employer ID",
+        "Telephone bill"
+      ],
+      "ifMissing": "Ask the Marriage Officer which residence proof is accepted, especially if you are relying on the 30-day district residence condition.",
+      "showIf": {
+        "marriageLaw": ["specialAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf"
+    },
+    {
+      "id": "marriageProofSpm",
+      "name": "Proof of marriage for the certificate application",
+      "nameHi": "प्रमाणपत्र आवेदन के लिए विवाह प्रमाण",
+      "requirement": "either-or",
+      "why": "The Revenue Department's checklist for a certificate under the Special Marriage Act lists a marriage invitation card or a marriage declaration as proof of marriage; this applies at the certificate stage and to the already-married Form 16 route.",
+      "alternatives": [
+        "Marriage invitation card",
+        "Marriage declaration"
+      ],
+      "ifMissing": "Ask the Marriage Officer what proof is required where there is no invitation card.",
+      "showIf": {
+        "marriageLaw": ["specialAct", "notSure"],
+        "serviceNeeded": ["registration"]
+      },
+      "source": "https://igrmaharashtra.gov.in/pdf/Fees_Procedure_Checklist_Marriage_Certificate.pdf"
+    },
+    {
+      "id": "noticeReference",
+      "name": "Notice or application reference number and receipt",
+      "nameHi": "सूचना या आवेदन संदर्भ क्रमांक और रसीद",
+      "requirement": "mandatory",
+      "why": "eMarriage 2.0 generates a reference number in the notice summary for status checks and a digitally signed receipt after payment; the portal also has a Download Marriage Certificate tab.",
+      "alternatives": [
+        "Notice or application reference number from the eMarriage 2.0 summary",
+        "Digitally signed receipt downloaded after paying the notice or application fee"
+      ],
+      "ifMissing": "Retrieve the number through the portal's status or forgot-password options, or ask the Marriage Officer's office how to recover it.",
+      "showIf": {
+        "marriageLaw": ["specialAct", "notSure"],
+        "serviceNeeded": ["registration", "copy", "notSure"]
+      },
+      "source": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0"
+    },
+    {
+      "id": "divorceOrder",
+      "name": "Divorce order of the court",
+      "nameHi": "न्यायालय का तलाक आदेश",
+      "requirement": "mandatory",
+      "why": "The Aaple Sarkar procedure note requires a divorce order if either the bride or groom is divorced; Rule 15 of the Maharashtra Special Marriage Rules 1964 also allows the Marriage Officer to require a certified copy of a divorce decree.",
+      "alternatives": [
+        "Certified copy of the court's divorce order or decree"
+      ],
+      "ifMissing": "Obtain a certified copy of the divorce order from the court before submitting the application.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "specialAct", "notSure"],
+        "serviceNeeded": ["registration"],
+        "previousMarriage": ["divorced"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+    },
+    {
+      "id": "deathCertificate",
+      "name": "Death certificate of the earlier spouse",
+      "nameHi": "पूर्व पति या पत्नी का मृत्यु प्रमाणपत्र",
+      "requirement": "mandatory",
+      "why": "The Aaple Sarkar procedure note requires a death certificate where the bride or groom is a widow or widower.",
+      "alternatives": [
+        "Death certificate of the earlier spouse"
+      ],
+      "ifMissing": "Apply to the Registrar of Births and Deaths for a certified copy of the death certificate before submitting the application.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "specialAct", "notSure"],
+        "serviceNeeded": ["registration"],
+        "previousMarriage": ["widowed"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+    },
+    {
+      "id": "existingRegistrationDetails",
+      "name": "Details or number of the existing marriage registration",
+      "nameHi": "मौजूदा विवाह नोंदणी के विवरण या क्रमांक",
+      "requirement": "either-or",
+      "why": "To obtain a certified copy, re-issue, extract or correction, the office first has to locate the existing entry; MahaULB lists separate services for these requests.",
+      "alternatives": [
+        "Marriage registration number or existing certificate",
+        "Date and place of marriage and the parties' names so the register can be searched"
+      ],
+      "ifMissing": "Use MahaULB's 'Know Your Marriage Registration Number' service or ask the Registrar how to search for the entry.",
+      "showIf": {
+        "serviceNeeded": ["copy", "correction", "notSure"]
+      },
+      "source": "https://mahaulb.in/MahaULB/citizenservicepage?locale=en"
+    },
+    {
+      "id": "correctionApplication",
+      "name": "Application for correction of the marriage record",
+      "nameHi": "विवाह नोंद सुधार का आवेदन",
+      "requirement": "mandatory",
+      "why": "MahaULB lists a Marriage Registration Correction service for Urban Local Bodies; ask the Registrar for the current format and whether a separate application is also needed for a rural entry (TODO: verify).",
+      "alternatives": [
+        "Correction application in the format accepted by the Registrar or ULB"
+      ],
+      "ifMissing": "Contact the Registrar holding the register or the ULB CFC to confirm the correction application format.",
+      "showIf": {
+        "serviceNeeded": ["correction", "notSure"]
+      },
+      "source": "https://mahaulb.in/MahaULB/citizenservicepage?locale=en"
+    },
+    {
+      "id": "correctionProof",
+      "name": "Document supporting the requested correction",
+      "nameHi": "अपेक्षित सुधार का समर्थन दस्तावेज़",
+      "requirement": "either-or",
+      "why": "Section 7(1) of the 1998 Act allows the Registrar to call for further information or documents to verify an entry; the official sources do not publish a fixed list for every type of correction (TODO: verify).",
+      "alternatives": [
+        "Official record showing the correct entry",
+        "Affidavit or other proof specifically requested by the Registrar"
+      ],
+      "ifMissing": "Ask the Registrar exactly which document proves the corrected detail before submitting the application.",
+      "showIf": {
+        "serviceNeeded": ["correction", "notSure"]
+      },
+      "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+    },
+    {
+      "id": "furtherVerificationDocument",
+      "name": "Further document or police verification required by the Registrar",
+      "nameHi": "रजिस्ट्रार द्वारा अपेक्षित अतिरिक्त दस्तावेज़ या पुलिस सत्यापन",
+      "requirement": "optional",
+      "why": "Section 7(1) of the 1998 Act allows the Registrar to seek further documents or refer the papers to the local police station when identity or marital status is not established; eMarriage 2.0 also allows the Marriage Officer to raise a query.",
+      "alternatives": [
+        "Any additional document or police verification specifically requested by the Registrar or Marriage Officer"
+      ],
+      "ifMissing": "Do not guess which document is needed; respond to the official query or ask the Registrar directly.",
+      "showIf": {
+        "marriageLaw": ["stateAct", "specialAct", "notSure"],
+        "serviceNeeded": ["registration", "correction", "notSure"]
+      },
+      "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+    }
+  ],
+  "rejectionTips": [
+    {
+      "title": "Wrong registration route",
+      "fix": "Choose the state Act 1998 memorandum route for an ordinary marriage and eMarriage 2.0 under the Special Marriage Act 1954 only for that Act. Confirm with the Registrar or Marriage Officer before submitting.",
+      "source": "https://igrmaharashtra.gov.in/Home/marriage_registration"
+    },
+    {
+      "title": "Memorandum filed late without the penalty",
+      "fix": "The state Act requires the memorandum within 90 days; later registration carries a penalty capped at ₹100 within one year and ₹500 after that. Confirm the amount payable with the Registrar.",
+      "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+    },
+    {
+      "title": "Fewer than three witnesses or witnesses absent",
+      "fix": "Section 6(1)(b) of the state Act requires the parties and three witnesses to appear in person and sign the memorandum; the Registrar verifies their identity.",
+      "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+    },
+    {
+      "title": "Special Marriage Act notice or application filed too late",
+      "fix": "Give notice at least 30 days before the intended marriage. For the already-married Form 16 route, the parties must have resided in the Marriage Officer's district for at least 30 days before applying.",
+      "source": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0"
+    },
+    {
+      "title": "Query from the Marriage Officer not answered in time",
+      "fix": "eMarriage 2.0 says an application can be rejected automatically if queries are not complied with within 15 days of the query date, and a fresh entry would then be needed. Check the status with your reference number.",
+      "source": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0"
+    },
+    {
+      "title": "Documents uploaded in the wrong format or size",
+      "fix": "The eMarriage portal accepts PDF scans of age and address proofs under 5 MB, while the user manual says uploaded PDFs must be under 3 MB; confirm the current limit before uploading (TODO: verify).",
+      "source": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0/img/Marriage_Manual_2.0.pdf"
+    },
+    {
+      "title": "Divorce or death proof missing",
+      "fix": "If a party is divorced, carry the court's divorce order; if widowed, carry the earlier spouse's death certificate. The Special Marriage Rules 1964 also allow the Marriage Officer to require a certified divorce decree.",
+      "source": "https://igrmaharashtra.gov.in/pdf/documents/SPM-Rules1964.pdf"
+    },
+    {
+      "title": "Fee paid through an unofficial channel",
+      "fix": "Pay only through the official eMarriage, Aaple Sarkar or MahaULB portal or at the office counter, and keep the receipt. Official fee tables differ between the state and Special Marriage Act routes.",
+      "source": "https://igrmaharashtra.gov.in/pdf/Fees_Procedure_Checklist_Marriage_Certificate.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Maharashtra Regulation of Marriage Bureaus and Registration of Marriages Act, 1998 (text as on 28 March 2025)",
+      "url": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Aaple Sarkar — procedure note for marriage registration under the 1998 Act and 1999 Rules",
+      "url": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Aaple Sarkar — Certificate of Registration of Marriage, rural service (ServiceId 2495)",
+      "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2495",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Aaple Sarkar — Marriage Registration, urban/Mumbai service (ServiceId 8249)",
+      "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=8249",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Aaple Sarkar — Contact Us and 24x7 citizen call centre",
+      "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ContactUs",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "MahaULB — citizen services (registration, correction, re-issue, extract, registration-number search)",
+      "url": "https://mahaulb.in/MahaULB/citizenservicepage?locale=en",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Directorate of Municipal Administration — Marriage Registration Certificate service",
+      "url": "https://mahadma.maharashtra.gov.in/en/services/marriage-registration-certificate",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Department of Registration and Stamps — Marriage Registration page and forms",
+      "url": "https://igrmaharashtra.gov.in/Home/marriage_registration",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Department of Registration and Stamps — Forms (memorandum, notice, application, certified copy)",
+      "url": "https://igrmaharashtra.gov.in/Home/forms",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Revenue Department — Fees, Procedure and Document Checklist for Marriage Certificate under Special Marriage Act 1954",
+      "url": "https://igrmaharashtra.gov.in/pdf/Fees_Procedure_Checklist_Marriage_Certificate.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Revenue Department — Document Checklist for Marriage Certificate under Special Marriage Act 1954",
+      "url": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "eMarriage 2.0 portal — Department of Registration and Stamps, Maharashtra",
+      "url": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "eMarriage 2.0 — official user manual",
+      "url": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0/img/Marriage_Manual_2.0.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Maharashtra Special Marriage Rules, 1964",
+      "url": "https://igrmaharashtra.gov.in/pdf/documents/SPM-Rules1964.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Maharashtra Marriage Rules, 1999",
+      "url": "https://igrmaharashtra.gov.in/pdf/documents/%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9%20%E0%A4%A8%E0%A5%8B%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80%20%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE,%201999.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Department of Registration and Stamps — Contact Us (SARATHI helpline 8888007777)",
+      "url": "https://igrmaharashtra.gov.in/Home/footer_contact_us",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Department of Registration and Stamps — complaint and grievance portal",
+      "url": "https://crm.igrmaharashtra.gov.in/",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "MahaULB — Contact Us",
+      "url": "https://mahaulb.in/MahaULB/home/contactus?locale=en",
+      "checked": "2026-12-17"
+    }
+  ],
+  "unverified": [
+    "TODO: verify which of the Aaple Sarkar, MahaULB and eMarriage 2.0 channels is currently active for each district and for each type of marriage in Maharashtra.",
+    "TODO: verify the exact state-route fee after one year and the register-inspection fee; the Aaple Sarkar procedure note is a poor scan at those lines.",
+    "TODO: verify which of the two official Special Marriage Act fee tables applies to a given application, and the current amounts at the Marriage Officer's office.",
+    "TODO: verify the current PDF size limit for eMarriage 2.0 document uploads; the portal says under 5 MB and the user manual says under 3 MB.",
+    "TODO: verify whether a manual notice or application can be filed when a party cannot complete Aadhaar/UID verification on eMarriage 2.0.",
+    "TODO: verify the exact number and placement of photographs required on the state-route memorandum.",
+    "TODO: verify the current format of the correction application and the documents required for each type of correction, including rural entries.",
+    "TODO: verify separate timelines for state-route late registration, corrections and certified copies; the official sources only publish the three-day and five-day Right to Services timelines.",
+    "TODO: verify whether any authority requires a recently issued marriage registration certificate instead of an older certificate or certified extract."
+  ]
+}

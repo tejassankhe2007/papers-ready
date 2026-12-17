@@ -114,7 +114,7 @@ run('The catalogue keeps every service with a Hindi description', () => {
   const ids = [...catalogSource.matchAll(/^\s{4}id: '([a-z0-9-]+)',$/gm)].map(
     (match) => match[1],
   )
-  assert.equal(ids.length, 15, `expected 15 catalogue entries, found ${ids.length}`)
+  assert.equal(ids.length, 17, `expected 17 catalogue entries, found ${ids.length}`)
   for (const id of ids) {
     const block = catalogSource.split(`id: '${id}'`)[1] ?? ''
     assert.match(

@@ -160,6 +160,15 @@ const catalog = [
     descriptionHi: 'महाराष्ट्र: नोंदणी, प्रतिलिपि, विलंबित नोंदणी, नाव जोड़ना और सुधार।',
   },
   {
+    id: 'marriage-certificate',
+    name: 'Marriage Registration Certificate (Maharashtra)',
+    nameHi: 'विवाह नोंदणी प्रमाणपत्र (महाराष्ट्र)',
+    icon: ScrollText,
+    category: 'certificates',
+    description: 'Maharashtra: state Act and Special Marriage Act registration, copies and corrections.',
+    descriptionHi: 'महाराष्ट्र: राज्य अधिनियम और विशेष विवाह अधिनियम नोंदणी, प्रतिलिपि और सुधार।',
+  },
+  {
     id: 'scholarship',
     name: 'Scholarship',
     nameHi: 'छात्रवृत्ति',
@@ -167,6 +176,15 @@ const catalog = [
     category: 'education',
     description: 'State and central scholarship document checklists.',
     descriptionHi: 'राज्य और केंद्रीय छात्रवृत्ति के दस्तावेज़।',
+  },
+  {
+    id: 'death-certificate',
+    name: 'Death Certificate (Maharashtra)',
+    nameHi: 'मृत्यु प्रमाणपत्र (महाराष्ट्र)',
+    icon: ScrollText,
+    category: 'certificates',
+    description: 'Maharashtra: death registration, copies, delayed registration, non-availability and corrections.',
+    descriptionHi: 'महाराष्ट्र: मृत्यु नोंदणी, प्रतिलिपि, विलंबित नोंदणी, अनुपलब्धता और सुधार।',
   },
 ]
 

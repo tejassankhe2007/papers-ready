@@ -5622,5 +5622,1230 @@
       "TODO: verify how Maharashtra implements the 12 June 2025 central circular on issuing birth certificates before maternal discharge in hospitals.",
       "TODO: verify the certified-copy route for urban births if the applicant has only registration details and no Application Reference Number."
     ]
+  },
+  {
+    "id": "marriage-certificate",
+    "name": "Marriage Registration Certificate (Maharashtra)",
+    "nameHi": "विवाह नोंदणी प्रमाणपत्र (महाराष्ट्र)",
+    "icon": "ScrollText",
+    "category": "certificates",
+    "description": "Maharashtra routes for registering a marriage under the state Act or the Special Marriage Act, getting a certificate or copy, late registration and corrections.",
+    "descriptionHi": "महाराष्ट्र में राज्य अधिनियम या विशेष विवाह अधिनियम के तहत विवाह नोंदणी, प्रमाणपत्र या प्रतिलिपि, विलंबित नोंदणी और सुधार के मार्ग।",
+    "officialLink": "https://igrmaharashtra.gov.in/Home/marriage_registration",
+    "whereToApply": "Maharashtra has two different routes. For a marriage registered under the Maharashtra Regulation of Marriage Bureaus and Registration of Marriages Act, 1998 (state route), the official Aaple Sarkar procedure note names the Registrar as the Gram Sevak (Gram Panchayat), Chief Officer (Municipal Council), Medical Superintendent (rural or sub-district hospital), Ward Officer (Municipal Corporation ward office) or Medical Officer (Cantonment Board); the application goes to the Registrar where the husband or either party ordinarily resides. The Aaple Sarkar rural Marriage Certificate service (ServiceId 2495) lists the Gram Sevak with a five-day timeline, and the Mumbai urban Marriage Registration service (ServiceId 8249) lists the Medical Officer of Health with a three-day timeline. MahaULB also lists marriage registration, correction, re-issue and extract services for Urban Local Bodies. For a marriage under the Special Marriage Act, 1954, use the Department of Registration and Stamps' eMarriage 2.0 portal (https://adjudication.igrmaharashtra.gov.in/eMarriage2.0) to submit the notice or application; the marriage is still solemnized or registered before the Marriage Officer. Confirm the active local route with your Registrar or Marriage Officer (TODO: verify).",
+    "fee": {
+      "summary": "Two fee schedules apply. State route: the official Aaple Sarkar procedure note lists ₹50 when the memorandum is submitted within 90 days of the marriage, ₹100 after 90 days but before one year, and a higher penalty after one year; it also lists ₹20 for a marriage certificate with the application and ₹5 for inspection of the register. Section 6(2) of the 1998 Act caps the late penalty at ₹100 within one year and ₹500 after that. Special Marriage Act route: the Revenue Department checklist lists ₹100 for the application, ₹150 for solemnization at the Marriage Registrar's office, ₹1,000 at another venue and ₹25 for the certificate. The eMarriage 2.0 portal separately lists ₹50 for a section 6 notice, ₹100 for a section 15 application, ₹25 for registration or objections, ₹150 or ₹1,000 for solemnization, ₹25 for a certified copy and smaller search fees.",
+      "note": "The scanned Aaple Sarkar procedure note is unclear about the exact state-route fee after one year and the register-inspection fee; confirm both with the Registrar before paying (TODO: verify). The two official Special Marriage Act fee tables are worded differently, so confirm which amount applies to your application. Pay only through the official portal or at the office counter and keep a receipt.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+    },
+    "processingTime": {
+      "summary": "The Aaple Sarkar rural Marriage Certificate service lists five days with the Gram Sevak, and the Mumbai urban Marriage Registration service lists three days with the Medical Officer of Health. The Revenue Department checklist for Special Marriage Act certificates lists one hour when the marriage is solemnized at the Registrar's office after 30 days' prior intimation, and 15 days otherwise. eMarriage 2.0 requires notice at least 30 days before the intended marriage.",
+      "note": "These are notified service timelines, not guarantees. Queries, identity or police verification can delay an application, and eMarriage 2.0 says an application may be rejected automatically if queries are not answered within 15 days. Separate timelines for state-route corrections and late registration were not found in the official sources checked (TODO: verify).",
+      "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2495"
+    },
+    "validity": {
+      "summary": "No fixed expiry period for a marriage registration certificate was found in the Maharashtra Act 1998, the Special Marriage Act 1954 guidance or the official portals checked. Non-registration does not by itself invalidate a marriage under section 10 of the state Act, but section 11 requires employers and authorities to see a certified copy before changing marital-status records. Treat the registration as permanent and follow the requesting authority's instructions if it asks for a fresh copy.",
+      "note": "The Special Marriage Act certificate book is open to inspection and certified extracts are given on payment of the prescribed fee. Whether any authority requires a recently issued copy was not confirmed in the sources checked (TODO: verify).",
+      "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+    },
+    "help": {
+      "intro": "Use the official IGR eMarriage 2.0 portal, the Aaple Sarkar service page, MahaULB or your Registrar's office for current forms, fees and application status. Papers Ready cannot register a marriage, amend a record or check government status.",
+      "channels": [
+        {
+          "label": "IGR SARATHI helpline",
+          "value": "8888 00 7777 (all days, 7 AM to 9 PM)",
+          "detail": "The Department of Registration and Stamps publishes this helpline for stamp and registration assistance, including marriage registration services.",
+          "url": "https://igrmaharashtra.gov.in/Home/footer_contact_us",
+          "phone": "8888007777"
+        },
+        {
+          "label": "eMarriage 2.0 portal assistance",
+          "value": "8888 00 7777",
+          "detail": "The eMarriage 2.0 portal gives this number for assistance or queries about online notice or application entries.",
+          "url": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0",
+          "phone": "8888007777"
+        },
+        {
+          "label": "eMarriage helpdesk email",
+          "value": "helpdesk.igronlineservices@gmail.com",
+          "detail": "Helpdesk address published by the Department of Registration and Stamps on the eMarriage 2.0 portal for online-service queries.",
+          "url": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0"
+        },
+        {
+          "label": "Maharashtra 24x7 Citizen Call Center",
+          "value": "1800 120 8040 (toll free)",
+          "detail": "Aaple Sarkar publishes this number for Right to Services Act services, including the rural Marriage Certificate service and application queries.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ContactUs",
+          "phone": "18001208040"
+        },
+        {
+          "label": "IGR complaint and grievance portal",
+          "detail": "Official Department of Registration and Stamps portal for complaints and grievances about registration services.",
+          "url": "https://crm.igrmaharashtra.gov.in/"
+        },
+        {
+          "label": "MahaULB contact",
+          "value": "info@mahait.org",
+          "detail": "Contact address published on the MahaULB citizen service portal for Urban Local Body services.",
+          "url": "https://mahaulb.in/MahaULB/home/contactus?locale=en"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to the Government of Maharashtra, the Department of Registration and Stamps, any Marriage Officer, ULB or Gram Panchayat. Do not share your application details or documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-17",
+    "prerequisites": [
+      "Decide which law applies. The Maharashtra Act 1998 covers every marriage in the state through a Registrar; the Special Marriage Act 1954 is a separate route through a Marriage Officer. The documents, fees and steps differ, so confirm the route before applying (TODO: verify if your local office accepts both routes in the same way).",
+      "For the state route, the husband must present the memorandum within 90 days of solemnization to the Registrar having jurisdiction where the husband or either party ordinarily resides. The parties and three witnesses must appear in person and sign it.",
+      "For a state-route application after 90 days, the Act allows registration up to one year with a penalty capped at ₹100 and at any later time with a penalty capped at ₹500. Confirm the current penalty amount with the Registrar (TODO: verify).",
+      "For the Special Marriage Act route, give notice at least 30 days before the intended marriage, or, if already married, apply under section 15 after residing in the Marriage Officer's district for at least 30 days before the application.",
+      "The eMarriage 2.0 online notice facility requires both parties to have Aadhaar numbers and to consent to identity verification through UIDAI. The portal says age and address proof scans must be under 5 MB, while the user manual says uploaded PDFs must be under 3 MB (TODO: verify the current size limit).",
+      "Keep originals ready for verification at solemnization. The eMarriage portal says acceptance of a notice or application is subject to verification of the original proofs at the time of solemnization.",
+      "If a Registrar refuses registration, section 8 allows an appeal to the Registrar General and section 9 allows an appeal to the District Court within 30 days of the Registrar General's order. The Aaple Sarkar procedure note also describes a state-level appeal in Form G.",
+      "Failure to register does not invalidate the marriage under section 10 of the state Act, but employers and authorities are required by section 11 to see a certified registration certificate before recording a change in marital status.",
+      "Check the current fee with your Registrar or Marriage Officer before paying. Fee tables on the official portals may differ and local offices can confirm which one applies."
+    ],
+    "steps": {
+      "online": [
+        "Choose the route: the Aaple Sarkar or MahaULB service for a state-route marriage, or the Department of Registration and Stamps' eMarriage 2.0 portal (https://adjudication.igrmaharashtra.gov.in/eMarriage2.0) for a Special Marriage Act notice or application. Confirm the active local channel with your Registrar (TODO: verify).",
+        "On eMarriage 2.0, register and log in, select 'Special Marriage' for an intended marriage or 'Form 16 Marriage' if already married, then choose the district and Marriage Office.",
+        "Enter the bride's and groom's details, add at least three witnesses with their ID details, capture photographs and thumb impressions, and complete Aadhaar/UID verification for both parties.",
+        "Upload the identity, age and residence proofs as PDF scans within the portal's size limit, preview the notice or application and submit it. Note the reference number shown in the notice summary.",
+        "Check the status with the reference number and respond to any query from the Marriage Officer. eMarriage 2.0 says an application can be rejected automatically if queries are not complied with within 15 days, so a fresh entry would then be needed.",
+        "After the Marriage Officer accepts the notice in principle, pay the notice or application fee online and download the digitally signed receipt. If needed, request a visit of the Marriage Officer to a place other than the office.",
+        "After 30 days from the receipt, attend the Marriage Office or the approved place of visit for solemnization or registration, pay the certificate fee to the Marriage Officer and download the certificate from the 'Download Marriage Certificate' tab.",
+        "For the state route, submit the memorandum and documents through the Aaple Sarkar or MahaULB service, pay the fee online where offered, book the appointment and download the digitally signed certificate when it is uploaded. For a copy, re-issue, extract or correction, use the corresponding MahaULB service and keep the acknowledgement."
+      ],
+      "offline": [
+        "For a rural state-route marriage, visit the Aaple Sarkar service centre with the memorandum and documents; the notified service lists the Gram Sevak as the designated officer with a five-day timeline.",
+        "For an urban state-route marriage, visit the ULB or Municipal Corporation office. The Mumbai Aaple Sarkar service lists the Medical Officer of Health as the designated officer, with the Ward Officer and Deputy Executive Health Officer as appellate officers and a three-day timeline.",
+        "Submit the memorandum in the prescribed form with the bride, groom and three witnesses appearing in person; the Registrar verifies identities before registering and issuing the certificate.",
+        "For a late state-route registration, carry the memorandum, proofs and the required penalty payment, and confirm the current authority and amount at the Registrar's office (TODO: verify).",
+        "For a Special Marriage Act notice or application, submit it to the concerned Marriage Officer with the original proofs, attend after the 30-day notice period and collect the certificate after paying the fee. Solemnization at the Marriage Officer's office and at another venue have different fees.",
+        "Keep originals safe, take a receipt for every payment and do not give documents or money to an unofficial agent."
+      ]
+    },
+    "questions": [
+      {
+        "id": "marriageLaw",
+        "label": "Which registration route applies to your marriage?",
+        "labelHi": "आपके विवाह के लिए कौन सा नोंदणी मार्ग लागू है?",
+        "options": [
+          {
+            "value": "stateAct",
+            "label": "Maharashtra Act 1998 (most marriages)",
+            "labelHi": "महाराष्ट्र अधिनियम 1998 (अधिकांश विवाह)"
+          },
+          {
+            "value": "specialAct",
+            "label": "Special Marriage Act 1954",
+            "labelHi": "विशेष विवाह अधिनियम 1954"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "serviceNeeded",
+        "label": "What do you need to do?",
+        "labelHi": "आपको क्या करना है?",
+        "options": [
+          {
+            "value": "registration",
+            "label": "Register a marriage or obtain its certificate",
+            "labelHi": "विवाह नोंदणी कराना या उसका प्रमाणपत्र लेना"
+          },
+          {
+            "value": "copy",
+            "label": "Get a certified copy or extract of an existing registration",
+            "labelHi": "पहले से नोंदणीकृत विवाह की प्रमाणित प्रतिलिपि या उतारा लेना"
+          },
+          {
+            "value": "correction",
+            "label": "Correct an entry in an existing marriage record",
+            "labelHi": "मौजूदा विवाह नोंद में प्रविष्टि सुधारना"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "timeSinceMarriage",
+        "label": "How long after the marriage are you applying?",
+        "labelHi": "विवाह के कितने समय बाद आवेदन कर रहे हैं?",
+        "options": [
+          {
+            "value": "within90",
+            "label": "Within 90 days",
+            "labelHi": "90 दिनों के भीतर"
+          },
+          {
+            "value": "day91To1yr",
+            "label": "More than 90 days but within one year",
+            "labelHi": "90 दिन से अधिक परंतु एक वर्ष के भीतर"
+          },
+          {
+            "value": "over1yr",
+            "label": "More than one year",
+            "labelHi": "एक वर्ष से अधिक"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "areaType",
+        "label": "Where do the parties ordinarily reside or where was the marriage registered?",
+        "labelHi": "पक्ष सामान्यतः कहाँ रहते हैं या विवाह कहाँ नोंदणीकृत हुआ?",
+        "options": [
+          {
+            "value": "rural",
+            "label": "Rural / Gram Panchayat area",
+            "labelHi": "ग्रामीण / ग्राम पंचायत क्षेत्र"
+          },
+          {
+            "value": "urban",
+            "label": "Urban / Municipal Corporation, Council, Nagar Panchayat or Cantonment area",
+            "labelHi": "शहरी / महानगरपालिका, नगरपालिका, नगर पंचायत या छावनी क्षेत्र"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "previousMarriage",
+        "label": "Has either party been married before?",
+        "labelHi": "क्या किसी पक्ष का पहले विवाह हुआ है?",
+        "options": [
+          {
+            "value": "never",
+            "label": "No, neither party has been married before",
+            "labelHi": "नहीं, किसी पक्ष का पहले विवाह नहीं हुआ"
+          },
+          {
+            "value": "divorced",
+            "label": "Yes, one party is divorced",
+            "labelHi": "हाँ, एक पक्ष तलाकशुदा है"
+          },
+          {
+            "value": "widowed",
+            "label": "Yes, one party is widowed",
+            "labelHi": "हाँ, एक पक्ष विधवा या विधुर है"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "memorandumForm",
+        "name": "Memorandum for registration of marriage in the prescribed form",
+        "nameHi": "विवाह नोंदणी का निर्धारित प्रपत्र में ज्ञापन",
+        "requirement": "mandatory",
+        "why": "Section 6(1) of the Maharashtra Act 1998 requires the husband to present a memorandum in the prescribed form within 90 days of solemnization; the IGR Forms page publishes this memorandum.",
+        "alternatives": [
+          "Memorandum for registration of marriage under the Maharashtra Marriage Registration Act from the IGR Forms page",
+          "A printed copy of the memorandum signed by the bride, groom and three witnesses for the Registrar's appointment"
+        ],
+        "ifMissing": "Download the memorandum from the IGR Forms page or ask the Registrar for the current prescribed form.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://igrmaharashtra.gov.in/Home/forms"
+      },
+      {
+        "id": "photoIdState",
+        "name": "Photo identity proof of the bride and groom",
+        "nameHi": "वधू और वर की फ़ोटो पहचान प्रमाण",
+        "requirement": "either-or",
+        "why": "The Aaple Sarkar procedure note under the 1998 Act and 1999 Rules lists photo identity proof of the bride and groom; section 6(1)(d) requires the Registrar to verify the identity of the parties.",
+        "alternatives": [
+          "Aadhaar card",
+          "Voter ID card",
+          "Driving licence"
+        ],
+        "ifMissing": "Ask the Registrar which of the listed photo IDs is accepted for your application before visiting.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+      },
+      {
+        "id": "ageProofState",
+        "name": "Proof of age of the bride and groom",
+        "nameHi": "वधू और वर की आयु प्रमाण",
+        "requirement": "either-or",
+        "why": "The Aaple Sarkar procedure note under the 1998 Act and 1999 Rules lists proof of age for the parties.",
+        "alternatives": [
+          "Birth certificate",
+          "School leaving certificate"
+        ],
+        "ifMissing": "Ask the Registrar which age proof is accepted if neither of the listed documents is available.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+      },
+      {
+        "id": "residenceProofState",
+        "name": "Proof of residence of the parties",
+        "nameHi": "पक्षों का निवास प्रमाण",
+        "requirement": "either-or",
+        "why": "The Aaple Sarkar procedure note under the 1998 Act and 1999 Rules lists residence proof, and section 6 decides the Registrar based on where the husband or a party ordinarily resides.",
+        "alternatives": [
+          "Ration card",
+          "Electricity bill",
+          "Telephone bill",
+          "Passport"
+        ],
+        "ifMissing": "Confirm an acceptable residence proof with the Registrar before submitting the memorandum.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+      },
+      {
+        "id": "marriageProofState",
+        "name": "Marriage invitation card or affidavit",
+        "nameHi": "विवाह आमंत्रण पत्रिका या शपथपत्र",
+        "requirement": "either-or",
+        "why": "The Aaple Sarkar procedure note under the 1998 Act and 1999 Rules asks for the marriage invitation card, or an affidavit on ₹100 stamp paper if no card is available.",
+        "alternatives": [
+          "Marriage invitation card",
+          "Affidavit on ₹100 stamp paper when there is no invitation card"
+        ],
+        "ifMissing": "If there is no invitation card, ask the Registrar for the current affidavit format on stamp paper.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+      },
+      {
+        "id": "photographsState",
+        "name": "Photographs of the bride, groom and witnesses",
+        "nameHi": "वधू, वर और साक्षियों की तस्वीरें",
+        "requirement": "mandatory",
+        "why": "The Aaple Sarkar procedure note lists photographs of the bride and groom together and with the witnesses on the memorandum, along with their signatures and thumb impressions.",
+        "alternatives": [
+          "Photographs of the bride and groom together and with the witnesses, affixed to the memorandum with signatures and thumb impressions"
+        ],
+        "ifMissing": "Ask the Registrar how many photographs are required and whether they must be affixed to the memorandum.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+      },
+      {
+        "id": "witnessesState",
+        "name": "Three witnesses with identity proof",
+        "nameHi": "पहचान प्रमाण सहित तीन साक्षी",
+        "requirement": "mandatory",
+        "why": "Section 6(1)(b) of the 1998 Act requires the parties and three witnesses to appear in person and sign the memorandum; section 6(1)(d) requires the Registrar to verify the identity of the witnesses.",
+        "alternatives": [
+          "Three witnesses who can attend in person with photo identity proof"
+        ],
+        "ifMissing": "Arrange three witnesses who meet the Registrar's identity requirements before booking the appointment.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+      },
+      {
+        "id": "lateJurisdictionProof",
+        "name": "Evidence of residence in the Registrar's jurisdiction",
+        "nameHi": "रजिस्ट्रार के क्षेत्राधिकार में निवास का प्रमाण",
+        "requirement": "either-or",
+        "why": "Section 6(2) of the 1998 Act says a late registration is handled by the Registrar within whose jurisdiction the parties ordinarily reside.",
+        "alternatives": [
+          "Residence proof showing the parties' ordinary place of residence",
+          "Any other proof of jurisdiction accepted by the Registrar"
+        ],
+        "ifMissing": "Confirm with the Registrar which document establishes ordinary residence in that jurisdiction.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "notSure"],
+          "serviceNeeded": ["registration"],
+          "timeSinceMarriage": ["day91To1yr", "over1yr", "notSure"]
+        },
+        "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+      },
+      {
+        "id": "aadhaarSpm",
+        "name": "Aadhaar card for identity verification",
+        "nameHi": "पहचान सत्यापन के लिए आधार कार्ड",
+        "requirement": "mandatory",
+        "why": "The Revenue Department's Special Marriage Act checklist lists Aadhaar as proof of identity, and the official procedure note says the online notice facility can be used only if both parties have Aadhaar numbers and consent to UIDAI verification.",
+        "alternatives": [
+          "Aadhaar card of the bride and groom with consent for UID verification"
+        ],
+        "ifMissing": "If either party cannot complete UID verification, ask the Marriage Officer whether a manual notice can be submitted (TODO: verify).",
+        "showIf": {
+          "marriageLaw": ["specialAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf"
+      },
+      {
+        "id": "ageProofSpm",
+        "name": "Proof of age for the Special Marriage Act application",
+        "nameHi": "विशेष विवाह अधिनियम आवेदन के लिए आयु प्रमाण",
+        "requirement": "either-or",
+        "why": "The Revenue Department's Special Marriage Act checklist lists these documents as proof of age (any one).",
+        "alternatives": [
+          "Birth certificate",
+          "SSC Exam Certificate",
+          "SSC School Leaving Certificate",
+          "Passport",
+          "Bonafide certificate",
+          "Driving licence",
+          "Domicile certificate"
+        ],
+        "ifMissing": "Ask the Marriage Officer which of the listed age proofs is accepted for your application.",
+        "showIf": {
+          "marriageLaw": ["specialAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf"
+      },
+      {
+        "id": "residenceProofSpm",
+        "name": "Proof of residence for the Special Marriage Act application",
+        "nameHi": "विशेष विवाह अधिनियम आवेदन के लिए निवास प्रमाण",
+        "requirement": "either-or",
+        "why": "The Revenue Department's Special Marriage Act checklist lists these documents as proof of residence (any one).",
+        "alternatives": [
+          "Election card",
+          "Leave and licence agreement",
+          "Passport",
+          "Ration card",
+          "Company residential proof",
+          "Society certificate",
+          "Electricity bill",
+          "Government employer ID",
+          "Telephone bill"
+        ],
+        "ifMissing": "Ask the Marriage Officer which residence proof is accepted, especially if you are relying on the 30-day district residence condition.",
+        "showIf": {
+          "marriageLaw": ["specialAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf"
+      },
+      {
+        "id": "marriageProofSpm",
+        "name": "Proof of marriage for the certificate application",
+        "nameHi": "प्रमाणपत्र आवेदन के लिए विवाह प्रमाण",
+        "requirement": "either-or",
+        "why": "The Revenue Department's checklist for a certificate under the Special Marriage Act lists a marriage invitation card or a marriage declaration as proof of marriage; this applies at the certificate stage and to the already-married Form 16 route.",
+        "alternatives": [
+          "Marriage invitation card",
+          "Marriage declaration"
+        ],
+        "ifMissing": "Ask the Marriage Officer what proof is required where there is no invitation card.",
+        "showIf": {
+          "marriageLaw": ["specialAct", "notSure"],
+          "serviceNeeded": ["registration"]
+        },
+        "source": "https://igrmaharashtra.gov.in/pdf/Fees_Procedure_Checklist_Marriage_Certificate.pdf"
+      },
+      {
+        "id": "noticeReference",
+        "name": "Notice or application reference number and receipt",
+        "nameHi": "सूचना या आवेदन संदर्भ क्रमांक और रसीद",
+        "requirement": "mandatory",
+        "why": "eMarriage 2.0 generates a reference number in the notice summary for status checks and a digitally signed receipt after payment; the portal also has a Download Marriage Certificate tab.",
+        "alternatives": [
+          "Notice or application reference number from the eMarriage 2.0 summary",
+          "Digitally signed receipt downloaded after paying the notice or application fee"
+        ],
+        "ifMissing": "Retrieve the number through the portal's status or forgot-password options, or ask the Marriage Officer's office how to recover it.",
+        "showIf": {
+          "marriageLaw": ["specialAct", "notSure"],
+          "serviceNeeded": ["registration", "copy", "notSure"]
+        },
+        "source": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0"
+      },
+      {
+        "id": "divorceOrder",
+        "name": "Divorce order of the court",
+        "nameHi": "न्यायालय का तलाक आदेश",
+        "requirement": "mandatory",
+        "why": "The Aaple Sarkar procedure note requires a divorce order if either the bride or groom is divorced; Rule 15 of the Maharashtra Special Marriage Rules 1964 also allows the Marriage Officer to require a certified copy of a divorce decree.",
+        "alternatives": [
+          "Certified copy of the court's divorce order or decree"
+        ],
+        "ifMissing": "Obtain a certified copy of the divorce order from the court before submitting the application.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "specialAct", "notSure"],
+          "serviceNeeded": ["registration"],
+          "previousMarriage": ["divorced"]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+      },
+      {
+        "id": "deathCertificate",
+        "name": "Death certificate of the earlier spouse",
+        "nameHi": "पूर्व पति या पत्नी का मृत्यु प्रमाणपत्र",
+        "requirement": "mandatory",
+        "why": "The Aaple Sarkar procedure note requires a death certificate where the bride or groom is a widow or widower.",
+        "alternatives": [
+          "Death certificate of the earlier spouse"
+        ],
+        "ifMissing": "Apply to the Registrar of Births and Deaths for a certified copy of the death certificate before submitting the application.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "specialAct", "notSure"],
+          "serviceNeeded": ["registration"],
+          "previousMarriage": ["widowed"]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf"
+      },
+      {
+        "id": "existingRegistrationDetails",
+        "name": "Details or number of the existing marriage registration",
+        "nameHi": "मौजूदा विवाह नोंदणी के विवरण या क्रमांक",
+        "requirement": "either-or",
+        "why": "To obtain a certified copy, re-issue, extract or correction, the office first has to locate the existing entry; MahaULB lists separate services for these requests.",
+        "alternatives": [
+          "Marriage registration number or existing certificate",
+          "Date and place of marriage and the parties' names so the register can be searched"
+        ],
+        "ifMissing": "Use MahaULB's 'Know Your Marriage Registration Number' service or ask the Registrar how to search for the entry.",
+        "showIf": {
+          "serviceNeeded": ["copy", "correction", "notSure"]
+        },
+        "source": "https://mahaulb.in/MahaULB/citizenservicepage?locale=en"
+      },
+      {
+        "id": "correctionApplication",
+        "name": "Application for correction of the marriage record",
+        "nameHi": "विवाह नोंद सुधार का आवेदन",
+        "requirement": "mandatory",
+        "why": "MahaULB lists a Marriage Registration Correction service for Urban Local Bodies; ask the Registrar for the current format and whether a separate application is also needed for a rural entry (TODO: verify).",
+        "alternatives": [
+          "Correction application in the format accepted by the Registrar or ULB"
+        ],
+        "ifMissing": "Contact the Registrar holding the register or the ULB CFC to confirm the correction application format.",
+        "showIf": {
+          "serviceNeeded": ["correction", "notSure"]
+        },
+        "source": "https://mahaulb.in/MahaULB/citizenservicepage?locale=en"
+      },
+      {
+        "id": "correctionProof",
+        "name": "Document supporting the requested correction",
+        "nameHi": "अपेक्षित सुधार का समर्थन दस्तावेज़",
+        "requirement": "either-or",
+        "why": "Section 7(1) of the 1998 Act allows the Registrar to call for further information or documents to verify an entry; the official sources do not publish a fixed list for every type of correction (TODO: verify).",
+        "alternatives": [
+          "Official record showing the correct entry",
+          "Affidavit or other proof specifically requested by the Registrar"
+        ],
+        "ifMissing": "Ask the Registrar exactly which document proves the corrected detail before submitting the application.",
+        "showIf": {
+          "serviceNeeded": ["correction", "notSure"]
+        },
+        "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+      },
+      {
+        "id": "furtherVerificationDocument",
+        "name": "Further document or police verification required by the Registrar",
+        "nameHi": "रजिस्ट्रार द्वारा अपेक्षित अतिरिक्त दस्तावेज़ या पुलिस सत्यापन",
+        "requirement": "optional",
+        "why": "Section 7(1) of the 1998 Act allows the Registrar to seek further documents or refer the papers to the local police station when identity or marital status is not established; eMarriage 2.0 also allows the Marriage Officer to raise a query.",
+        "alternatives": [
+          "Any additional document or police verification specifically requested by the Registrar or Marriage Officer"
+        ],
+        "ifMissing": "Do not guess which document is needed; respond to the official query or ask the Registrar directly.",
+        "showIf": {
+          "marriageLaw": ["stateAct", "specialAct", "notSure"],
+          "serviceNeeded": ["registration", "correction", "notSure"]
+        },
+        "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Wrong registration route",
+        "fix": "Choose the state Act 1998 memorandum route for an ordinary marriage and eMarriage 2.0 under the Special Marriage Act 1954 only for that Act. Confirm with the Registrar or Marriage Officer before submitting.",
+        "source": "https://igrmaharashtra.gov.in/Home/marriage_registration"
+      },
+      {
+        "title": "Memorandum filed late without the penalty",
+        "fix": "The state Act requires the memorandum within 90 days; later registration carries a penalty capped at ₹100 within one year and ₹500 after that. Confirm the amount payable with the Registrar.",
+        "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+      },
+      {
+        "title": "Fewer than three witnesses or witnesses absent",
+        "fix": "Section 6(1)(b) of the state Act requires the parties and three witnesses to appear in person and sign the memorandum; the Registrar verifies their identity.",
+        "source": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf"
+      },
+      {
+        "title": "Special Marriage Act notice or application filed too late",
+        "fix": "Give notice at least 30 days before the intended marriage. For the already-married Form 16 route, the parties must have resided in the Marriage Officer's district for at least 30 days before applying.",
+        "source": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0"
+      },
+      {
+        "title": "Query from the Marriage Officer not answered in time",
+        "fix": "eMarriage 2.0 says an application can be rejected automatically if queries are not complied with within 15 days of the query date, and a fresh entry would then be needed. Check the status with your reference number.",
+        "source": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0"
+      },
+      {
+        "title": "Documents uploaded in the wrong format or size",
+        "fix": "The eMarriage portal accepts PDF scans of age and address proofs under 5 MB, while the user manual says uploaded PDFs must be under 3 MB; confirm the current limit before uploading (TODO: verify).",
+        "source": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0/img/Marriage_Manual_2.0.pdf"
+      },
+      {
+        "title": "Divorce or death proof missing",
+        "fix": "If a party is divorced, carry the court's divorce order; if widowed, carry the earlier spouse's death certificate. The Special Marriage Rules 1964 also allow the Marriage Officer to require a certified divorce decree.",
+        "source": "https://igrmaharashtra.gov.in/pdf/documents/SPM-Rules1964.pdf"
+      },
+      {
+        "title": "Fee paid through an unofficial channel",
+        "fix": "Pay only through the official eMarriage, Aaple Sarkar or MahaULB portal or at the office counter, and keep the receipt. Official fee tables differ between the state and Special Marriage Act routes.",
+        "source": "https://igrmaharashtra.gov.in/pdf/Fees_Procedure_Checklist_Marriage_Certificate.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maharashtra Regulation of Marriage Bureaus and Registration of Marriages Act, 1998 (text as on 28 March 2025)",
+        "url": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/1999.20.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Aaple Sarkar — procedure note for marriage registration under the 1998 Act and 1999 Rules",
+        "url": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_BRAP2022%20302_MarriageRegistrationunder1998Act_Procedure.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Aaple Sarkar — Certificate of Registration of Marriage, rural service (ServiceId 2495)",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2495",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Aaple Sarkar — Marriage Registration, urban/Mumbai service (ServiceId 8249)",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=8249",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Aaple Sarkar — Contact Us and 24x7 citizen call centre",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ContactUs",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "MahaULB — citizen services (registration, correction, re-issue, extract, registration-number search)",
+        "url": "https://mahaulb.in/MahaULB/citizenservicepage?locale=en",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Directorate of Municipal Administration — Marriage Registration Certificate service",
+        "url": "https://mahadma.maharashtra.gov.in/en/services/marriage-registration-certificate",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Department of Registration and Stamps — Marriage Registration page and forms",
+        "url": "https://igrmaharashtra.gov.in/Home/marriage_registration",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Department of Registration and Stamps — Forms (memorandum, notice, application, certified copy)",
+        "url": "https://igrmaharashtra.gov.in/Home/forms",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Revenue Department — Fees, Procedure and Document Checklist for Marriage Certificate under Special Marriage Act 1954",
+        "url": "https://igrmaharashtra.gov.in/pdf/Fees_Procedure_Checklist_Marriage_Certificate.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Revenue Department — Document Checklist for Marriage Certificate under Special Marriage Act 1954",
+        "url": "https://igrmaharashtra.gov.in/pdf/Checklist_Marriage%20Registration%20Certificate.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "eMarriage 2.0 portal — Department of Registration and Stamps, Maharashtra",
+        "url": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "eMarriage 2.0 — official user manual",
+        "url": "https://adjudication.igrmaharashtra.gov.in/eMarriage2.0/img/Marriage_Manual_2.0.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Maharashtra Special Marriage Rules, 1964",
+        "url": "https://igrmaharashtra.gov.in/pdf/documents/SPM-Rules1964.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Maharashtra Marriage Rules, 1999",
+        "url": "https://igrmaharashtra.gov.in/pdf/documents/%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9%20%E0%A4%A8%E0%A5%8B%E0%A4%82%E0%A4%A6%E0%A4%A3%E0%A5%80%20%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE,%201999.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Department of Registration and Stamps — Contact Us (SARATHI helpline 8888007777)",
+        "url": "https://igrmaharashtra.gov.in/Home/footer_contact_us",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Department of Registration and Stamps — complaint and grievance portal",
+        "url": "https://crm.igrmaharashtra.gov.in/",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "MahaULB — Contact Us",
+        "url": "https://mahaulb.in/MahaULB/home/contactus?locale=en",
+        "checked": "2026-12-17"
+      }
+    ],
+    "unverified": [
+      "TODO: verify which of the Aaple Sarkar, MahaULB and eMarriage 2.0 channels is currently active for each district and for each type of marriage in Maharashtra.",
+      "TODO: verify the exact state-route fee after one year and the register-inspection fee; the Aaple Sarkar procedure note is a poor scan at those lines.",
+      "TODO: verify which of the two official Special Marriage Act fee tables applies to a given application, and the current amounts at the Marriage Officer's office.",
+      "TODO: verify the current PDF size limit for eMarriage 2.0 document uploads; the portal says under 5 MB and the user manual says under 3 MB.",
+      "TODO: verify whether a manual notice or application can be filed when a party cannot complete Aadhaar/UID verification on eMarriage 2.0.",
+      "TODO: verify the exact number and placement of photographs required on the state-route memorandum.",
+      "TODO: verify the current format of the correction application and the documents required for each type of correction, including rural entries.",
+      "TODO: verify separate timelines for state-route late registration, corrections and certified copies; the official sources only publish the three-day and five-day Right to Services timelines.",
+      "TODO: verify whether any authority requires a recently issued marriage registration certificate instead of an older certificate or certified extract."
+    ]
+  },
+  {
+    "id": "death-certificate",
+    "name": "Death Certificate (Maharashtra)",
+    "nameHi": "मृत्यु प्रमाणपत्र (महाराष्ट्र)",
+    "icon": "ScrollText",
+    "category": "certificates",
+    "description": "Maharashtra routes for registering a death, getting a certified copy, delayed registration after 21 days, a non-availability certificate and correcting a death record.",
+    "descriptionHi": "महाराष्ट्र में मृत्यु नोंदणी, प्रमाणित प्रतिलिपि, 21 दिनों के बाद विलंबित नोंदणी, अनुपलब्धता प्रमाणपत्र और मृत्यु नोंद में सुधार के मार्ग।",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2480",
+    "whereToApply": "Apply to the Registrar of Births and Deaths for the local body where the death took place. For a rural death, the Aaple Sarkar rural Death Certificate service (ServiceId 2480) lists the Gram Sevak as the designated officer, with a five-day timeline and 'No Documents Required'; the notified services list gives five days for the rural 'Death registration certificate' service. For an urban death, the Directorate of Municipal Administration FAQ says to visit the Citizen Facilitation Centre (CFC) of the Urban Local Body to obtain the certificate; the Aaple Sarkar notified services list shows a three-day 'Issue of death certificate' service with the Deputy Registrar and a three-day BMC 'Issuance of death certificate' service, both marked not available online. Institutional deaths are normally reported by the hospital or health institution to the Registrar. The rural Aaple Sarkar page shows a generic banner saying services have moved to the MAITRI portal, but the checked MAITRI moved-services list contained no death service, so confirm the active submission channel with your Registrar or ULB (TODO: verify).",
+    "fee": {
+      "summary": "No fee is payable if the death is reported within 21 days, and the certificate given to the informant under section 12 is free; copies under section 17 are charged. Under the Maharashtra Registration of Births and Deaths (Amendment) Rules, 2026, published on 31 July 2026, the section 17 fees are: search for a single entry in the first year ₹20 and every additional year ₹20; death certificate ₹50 per death; non-availability certificate ₹20. A certificate may be issued electronically or otherwise in Form 5 or 6, or sent by post on payment of postal charges. The amended rule 9 late fees are: ₹20 for information given after 21 days but within 30 days; ₹50, plus written permission of the District Registrar or the prescribed officer and a self-attested Form 14 declaration, for information given after 30 days but within one year; and ₹100, plus an order of the District Magistrate, Sub-Divisional Magistrate or an Executive Magistrate authorised by the District Magistrate, for information given after one year. The central Registration of Births and Deaths (Amendment) Act, 2026, in force from 1 October 2026, separately provides for a DM/SDM/authorised Executive Magistrate order after one year but within two years and a Judicial Magistrate of the First Class order after two years, each with the prescribed fee. This conflicts with the Maharashtra rule 9(3) wording for delays after one year; confirm the current authority and fee with your Registrar (TODO: verify).",
+      "note": "Use the 2026 Maharashtra figures above. The old Maharashtra Rules 2000 amounts (₹2, ₹5 and ₹10) were superseded by the 31 July 2026 amendment rules, and the central CRS pricing page says its Model Rules 2024 table is only indicative because state fees vary. Pay only through the official portal or office counter and keep a receipt.",
+      "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+    },
+    "processingTime": {
+      "summary": "The Aaple Sarkar notified services list gives five days for the rural 'Death registration certificate' service handled by the Gram Sevak, with the Assistant Group Development Officer / Assistant Block Development Officer and Group Development Officer / Block Development Officer shown as appellate officers in the two Aaple Sarkar tables. It gives three days for the urban 'Issue of death certificate' service with the Deputy Registrar as designated officer, Assistant Health Executive Officer as first appellate officer and Health Executive Officer as second appellate officer, marked not available online. The BMC 'Issuance of death certificate' service also lists three days, with the Divisional Medical Health Officer (Deputy Registrar) as designated officer.",
+      "note": "These are notified service timelines for issuing the death certificate, not guarantees for delayed registration, correction or a register search. Separate timelines for those requests were not found in the official sources checked (TODO: verify).",
+      "source": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices"
+    },
+    "validity": {
+      "summary": "No fixed expiry period for a death certificate was found in the official Act, Rules or Civil Registration System guidance checked. The central CRS FAQ describes civil registration as continuous, permanent and compulsory. The 2026 Maharashtra Rules provide for a certificate in Form 5 or 6, issued electronically or otherwise and certified under the Bharatiya Sakshya Adhiniyam, 2023; a certificate may also be sent by post on payment of postal charges. Follow the requesting authority's instructions if it asks for a fresh copy.",
+      "note": "Whether any particular department or scheme requires a recently issued copy was not confirmed in the sources checked (TODO: verify).",
+      "source": "https://dc.crsorgi.gov.in/assets/download/FAQ_of_CRS_Latest.pdf"
+    },
+    "help": {
+      "intro": "Use the official Aaple Sarkar rural Death Certificate service page, the central CRS portal or your ULB CFC/Registrar for current forms, fees and application status. Papers Ready cannot register a death, amend a record or check government status.",
+      "channels": [
+        {
+          "label": "Maharashtra 24x7 Citizen Call Center",
+          "value": "1800 120 8040 (toll free)",
+          "detail": "Aaple Sarkar displays this number on the rural Death Certificate service page for Right to Services Act application and service queries.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2480",
+          "phone": "18001208040"
+        },
+        {
+          "label": "CRS portal contact (Registrar General, India)",
+          "value": "drg-crs.rgi@gov.in · srocrs.rgi@nic.in",
+          "detail": "Official email addresses published on the Civil Registration System home page for CRS portal and policy guidance. For a local death record, contact the Registrar or ULB handling it.",
+          "url": "https://dc.crsorgi.gov.in/crs/home"
+        },
+        {
+          "label": "Directorate of Municipal Administration — FAQ",
+          "detail": "Official urban guidance: visit the CFC Centre in the Urban Local Body to obtain a birth or death certificate, and submit correction applications to the Registrar at the ULB.",
+          "url": "https://mahadma.maharashtra.gov.in/en/faq"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to the Registrar General of India, the Government of Maharashtra, any ULB, Gram Panchayat or hospital. Do not share your application details or documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-17",
+    "prerequisites": [
+      "Identify where the death occurred and the correct Registrar. Deaths are registered at the place of occurrence, not necessarily the deceased's permanent address; use the Gram Panchayat/Gram Sevak route for a rural death and the ULB Citizen Facilitation Centre (CFC)/Registrar route for an urban death. Institutional deaths are normally reported by the hospital or health institution.",
+      "Confirm whether the death is already registered. If an entry exists, apply for a certified copy or correction instead of filing a fresh registration; if no entry exists, follow the delayed-registration route and ask whether a non-availability certificate in Form 10A/10B is needed (TODO: verify local practice).",
+      "Check how long after the death you are applying. Reporting within 21 days is free. Delayed reporting after 21 days attracts the rule 9 late fee and, after 30 days, written permission and Form 14; after one year a magistrate's order is required.",
+      "For a delay of more than one year, note the conflict between the Maharashtra Amendment Rules 2026 (rule 9(3)) and the central Registration of Births and Deaths (Amendment) Act, 2026 in force from 1 October 2026. The central Act requires a DM/SDM/authorised Executive Magistrate order for one to two years and a Judicial Magistrate of the First Class order after two years; confirm the current authority, form and fee with your Registrar (TODO: verify).",
+      "Fill Form 2 Death Report in the 2026 format: names as first name, middle name and last name without abbreviations; dates as dd-mm-yyyy; full address with PIN code; place of death ticked; and the informant's signature or left thumb mark. Aadhaar numbers are asked only 'if available' in the form.",
+      "For a hospital in-patient death, ask the hospital for Form 4 Medical Certificate of Cause of Death and confirm it is sent to the Registrar with Form 2; a copy is to be provided to the nearest relative. For medically attended deaths outside hospital, ask the treating doctor or Registrar about Form 4A.",
+      "Keep the correct fee ready and pay only through the official portal or office counter. Within 21 days there is no fee; section 17 copies cost ₹50 each, a search costs ₹20 for the first year plus ₹20 for each additional year, and a non-availability certificate costs ₹20.",
+      "If an application is rejected or an order is received, an appeal under section 25A is made in Form 15 to the District Registrar or Chief Registrar within 30 days of the action or receipt of the order. For corrections, apply to the Registrar under section 15 with proof and follow Rule 11."
+    ],
+    "steps": {
+      "online": [
+        "First confirm whether your Registrar, ULB or hospital accepts online death registration or certificate requests. The Aaple Sarkar notified list marks urban death certificate services as not available online, while the rural service page displays a MAITRI banner; do not assume online filing is available until the local office confirms it (TODO: verify).",
+        "If the Registrar directs you online, keep the Form 2 particulars ready: deceased's full name in first-middle-last format, date of death in dd-mm-yyyy, age, sex, parents'/spouse's details, addresses with PIN code, place of death and informant details. Keep the medical certificate details if the death was medically certified.",
+        "Complete the application on the official portal specified by your Registrar, upload or enter only the particulars and documents it asks for, pay the prescribed fee online where offered and save the acknowledgement or Application ID.",
+        "On the Aaple Sarkar rural service page, track the application with the Application ID and verify an issued certificate using the 18-digit barcode value in the 'Verify Your Authenticated Certificate' box where that facility applies.",
+        "For a certified copy or non-availability certificate after registration, check whether your Registrar or ULB accepts an online request; the 2026 Rules allow a certificate or non-availability certificate to be issued electronically or otherwise, or sent by post on payment of postal charges. Keep the payment receipt and acknowledgement."
+      ],
+      "offline": [
+        "For a rural death, go to the Gram Panchayat/Gram Sevak or the notified Aaple Sarkar service centre. The notified service lists five days, Gram Sevak as designated officer, and 'No Documents Required'; still carry Form 2 particulars and any document the Registrar specifically asks for.",
+        "For an urban death, visit the Citizen Facilitation Centre (CFC) at the Urban Local Body or the Registrar's office. The notified service lists three days for 'Issue of death certificate' with the Deputy Registrar; municipal corporation and BMC offices may follow the same CFC route.",
+        "For a hospital or health-institution death, ask the hospital to submit Form 2 Death Report and Form 4 Medical Certificate of Cause of Death to the Registrar, and give you the copy of Form 4 meant for the nearest relative. For a medically attended death outside hospital, ask the treating doctor about Form 4A.",
+        "Submit Form 2 Death Report in the 2026 format with the informant's signature or thumb mark. If reporting after 30 days but within one year, attach the self-attested Form 14 declaration, obtain the written permission of the District Registrar or prescribed officer and pay the ₹50 late fee. For a delay of more than one year, carry the required magistrate's order and confirm whether the fee is ₹100 or the fee prescribed under the central 2026 Act (TODO: verify).",
+        "Pay the fee at the official counter and keep the receipt. Collect the death certificate in Form 5/6 or ask for it by post on payment of postal charges; check spelling, date, place and other particulars before leaving.",
+        "For a correction under section 15, submit a written correction application with proof to the Registrar holding the register; if the error is in substance, Rule 11 of the Maharashtra Rules 2000 requires a declaration by two credible persons having knowledge of the facts. If aggrieved by an action or order, submit Form 15 appeal to the District Registrar or Chief Registrar within 30 days.",
+        "Keep originals safe, take a receipt for every payment and do not give documents or money to an unofficial agent."
+      ]
+    },
+    "questions": [
+      {
+        "id": "applicationType",
+        "label": "What do you need to do with the death certificate?",
+        "labelHi": "मृत्यु प्रमाणपत्र के लिए आपको क्या करना है?",
+        "options": [
+          {
+            "value": "newRegistration",
+            "label": "Register a new death",
+            "labelHi": "नई मृत्यु नोंदणी कराना"
+          },
+          {
+            "value": "certifiedCopy",
+            "label": "Get a certified copy of an existing registration",
+            "labelHi": "पहले से नोंदणीकृत मृत्यु की प्रमाणित प्रतिलिपि लेना"
+          },
+          {
+            "value": "delayedRegistration",
+            "label": "Register a death after the normal 21-day period",
+            "labelHi": "सामान्य 21 दिनों की अवधि के बाद मृत्यु नोंदणी कराना"
+          },
+          {
+            "value": "correction",
+            "label": "Correct an entry in an existing death record",
+            "labelHi": "मौजूदा मृत्यु नोंद में प्रविष्टि सुधारना"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "placeOfDeath",
+        "label": "Where did the death take place?",
+        "labelHi": "मृत्यु कहाँ हुई थी?",
+        "options": [
+          {
+            "value": "institution",
+            "label": "Hospital, clinic or other health institution",
+            "labelHi": "अस्पताल, क्लिनिक या अन्य स्वास्थ्य संस्थान"
+          },
+          {
+            "value": "home",
+            "label": "Home or other non-institutional place",
+            "labelHi": "घर या अन्य गैर-संस्थागत स्थान"
+          },
+          {
+            "value": "other",
+            "label": "Another place (for example a public place)",
+            "labelHi": "अन्य स्थान (जैसे सार्वजनिक स्थान)"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "reportingDelay",
+        "label": "How long after the death are you applying?",
+        "labelHi": "मृत्यु के कितने समय बाद आवेदन कर रहे हैं?",
+        "options": [
+          {
+            "value": "within21",
+            "label": "Within 21 days",
+            "labelHi": "21 दिनों के भीतर"
+          },
+          {
+            "value": "day22To30",
+            "label": "22–30 days",
+            "labelHi": "22–30 दिन"
+          },
+          {
+            "value": "day31To1yr",
+            "label": "31 days to one year",
+            "labelHi": "31 दिन से एक वर्ष तक"
+          },
+          {
+            "value": "oneToTwoYears",
+            "label": "More than one year but within two years",
+            "labelHi": "एक वर्ष से अधिक परंतु दो वर्ष के भीतर"
+          },
+          {
+            "value": "overTwoYears",
+            "label": "More than two years",
+            "labelHi": "दो वर्ष से अधिक"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "areaType",
+        "label": "Was the place of death in a rural or urban area?",
+        "labelHi": "मृत्यु स्थान ग्रामीण है या शहरी?",
+        "options": [
+          {
+            "value": "rural",
+            "label": "Rural / Gram Panchayat area",
+            "labelHi": "ग्रामीण / ग्राम पंचायत क्षेत्र"
+          },
+          {
+            "value": "urban",
+            "label": "Urban / Municipal Corporation, Council, Nagar Panchayat or Cantonment area",
+            "labelHi": "शहरी / महानगरपालिका, नगरपालिका, नगर पंचायत या छावनी क्षेत्र"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "existingRegistration",
+        "label": "What is the status of the death entry?",
+        "labelHi": "मृत्यु प्रविष्टि की क्या स्थिति है?",
+        "options": [
+          {
+            "value": "registered",
+            "label": "Already registered with the Registrar",
+            "labelHi": "रजिस्ट्रार के पास पहले से नोंदणीकृत है"
+          },
+          {
+            "value": "notRegistered",
+            "label": "Not registered yet",
+            "labelHi": "अभी नोंदणी नहीं हुई"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "form2DeathReport",
+        "name": "Form No. 2 — Death Report",
+        "nameHi": "फ़ॉर्म क्रमांक 2 — मृत्यु रिपोर्ट",
+        "requirement": "mandatory",
+        "why": "Rule 5 of the Maharashtra Rules 2000 and the substituted Form No. 2 in the 2026 Amendment Rules require a Death Report from the informant. The 2026 form requires names in first name, middle name and last name format without abbreviations, dates as dd-mm-yyyy, full address with PIN code, place of death and the informant's signature or left thumb mark; Aadhaar numbers are marked 'if available'.",
+        "alternatives": [
+          "Form No. 2 Death Report in the 2026 format, filled and signed or thumb-marked by the informant",
+          "Institutional death report in Form No. 2 submitted by the hospital or health institution"
+        ],
+        "ifMissing": "Ask the Registrar, Gram Sevak, ULB CFC or hospital for the current 2026 Form No. 2. Do not use an old form that omits the first-middle-last name format, dd-mm-yyyy date format, full address with PIN code or the current declaration.",
+        "showIf": {
+          "applicationType": ["newRegistration", "delayedRegistration", "notSure"]
+        },
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "id": "form4MedicalCause",
+        "name": "Form No. 4 — Medical Certificate of Cause of Death (hospital in-patient)",
+        "nameHi": "फ़ॉर्म क्रमांक 4 — मृत्यु के कारण का चिकित्सा प्रमाणपत्र (अस्पताल में भर्ती रोगी)",
+        "requirement": "mandatory",
+        "why": "Rule 7 as substituted by the 2026 Amendment Rules prescribes Form No. 4 for the cause-of-death certificate under section 10(2). The Form No. 4 in the gazette is headed 'Hospital In-patients. Not to be used for still births', says it is to be sent to the Registrar along with Form No. 2 Death Report, and says a copy is to be provided to the nearest relative of the deceased.",
+        "alternatives": [
+          "Form No. 4 Medical Certificate of Cause of Death issued by the hospital's medical practitioner and sent to the Registrar with Form No. 2"
+        ],
+        "ifMissing": "Ask the hospital's medical records section or Medical Superintendent to issue Form No. 4 and confirm it is sent to the Registrar with Form No. 2. Do not fill in the cause of death yourself.",
+        "showIf": {
+          "applicationType": ["newRegistration", "delayedRegistration", "notSure"],
+          "placeOfDeath": ["institution"]
+        },
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "id": "form4aMedicalCause",
+        "name": "Form No. 4A — Medical Certificate of Cause of Death for other medical attention (as applicable)",
+        "nameHi": "फ़ॉर्म क्रमांक 4A — अन्य चिकित्सा सहायता के लिए मृत्यु के कारण का चिकित्सा प्रमाणपत्र (यथानुसार)",
+        "requirement": "optional",
+        "why": "Rule 7 refers to Forms No. 4 and 4A for the cause-of-death certificate under section 10(2) and 10(3), and Form No. 2 asks whether the cause of death was medically certified. If the death occurred at home or another place after medical attention, the Registrar may require Form No. 4A from the treating doctor; if there was no medical attention, the informant gives the cause in Form No. 2 and any proof the Registrar asks for (TODO: verify local practice).",
+        "alternatives": [
+          "Form No. 4A certificate from the doctor who attended the deceased, where the death was medically attended outside a hospital or institution",
+          "Informant's declaration in Form No. 2 and any proof the Registrar specifically asks for, where there was no medical attention or the cause was not medically certified"
+        ],
+        "ifMissing": "Ask the treating doctor, hospital or Registrar whether Form No. 4A is required for this death. Do not guess or invent a medical cause of death.",
+        "showIf": {
+          "applicationType": ["newRegistration", "delayedRegistration", "notSure"],
+          "placeOfDeath": ["home", "other", "notSure"]
+        },
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "id": "form14SelfAttestedDeclaration",
+        "name": "Form No. 14 — Self-attested declaration for delayed reporting",
+        "nameHi": "फ़ॉर्म क्रमांक 14 — विलंबित सूचना के लिए स्व-प्रमाणित घोषणापत्र",
+        "requirement": "mandatory",
+        "why": "Amended rule 9(2) requires delayed information given after thirty days but within one year to be registered only with the written permission of the District Registrar or prescribed officer, on payment of a ₹50 late fee, and on production of a self-attested document, electronically or otherwise, in Form No. 14. The 2026 Form No. 14 declaration asks for the informant's details, deceased's details, date and place of death, reason for delay and purpose for which the certificate is needed.",
+        "alternatives": [
+          "Self-attested Form No. 14 declaration signed or thumb-marked by the informant",
+          "Electronic self-attested copy of Form No. 14 where the Registrar accepts electronic production"
+        ],
+        "ifMissing": "Ask the Registrar for the current Form No. 14 and complete it in the required name, date and address formats before applying for written permission.",
+        "showIf": {
+          "applicationType": ["delayedRegistration", "notSure"],
+          "reportingDelay": ["day31To1yr"]
+        },
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "id": "districtRegistrarPermission",
+        "name": "Written permission of the District Registrar or prescribed officer",
+        "nameHi": "जिला रजिस्ट्रार या निर्धारित अधिकारी की लिखित अनुमति",
+        "requirement": "mandatory",
+        "why": "Amended rule 9(2) says a death reported after thirty days but within one year shall be registered only with the written permission of the District Registrar or the officer prescribed in this behalf, along with the ₹50 late fee and self-attested Form No. 14.",
+        "alternatives": [
+          "Written permission of the District Registrar having jurisdiction",
+          "Written permission of the officer prescribed for this purpose by the State Government"
+        ],
+        "ifMissing": "Ask your Registrar which officer is currently authorised to give written permission in your district or local body, and apply for it before submitting the delayed registration.",
+        "showIf": {
+          "applicationType": ["delayedRegistration", "notSure"],
+          "reportingDelay": ["day31To1yr"]
+        },
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "id": "oneToTwoYearsOrder",
+        "name": "Magistrate's order for a delay of more than one year but within two years",
+        "nameHi": "एक वर्ष से अधिक परंतु दो वर्ष के भीतर विलंब के लिए मजिस्ट्रेट का आदेश",
+        "requirement": "mandatory",
+        "why": "The central Registration of Births and Deaths (Amendment) Act, 2026, in force from 1 October 2026, substituted section 13(3) to require an order of the District Magistrate, Sub-Divisional Magistrate or an Executive Magistrate authorised by the District Magistrate for delayed information given after one year but within two years, with the prescribed fee. The Maharashtra Amendment Rules 2026 also require an order of these authorities after one year, with a ₹100 state late fee (TODO: verify which fee applies).",
+        "alternatives": [
+          "Order of the District Magistrate having jurisdiction",
+          "Order of the Sub-Divisional Magistrate having jurisdiction",
+          "Order of an Executive Magistrate authorised by the District Magistrate"
+        ],
+        "ifMissing": "Ask the Registrar and the competent magistrate's office for the current application format and documents. Do not rely only on an application to the Registrar without the required order.",
+        "showIf": {
+          "applicationType": ["delayedRegistration", "notSure"],
+          "reportingDelay": ["oneToTwoYears"]
+        },
+        "source": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf"
+      },
+      {
+        "id": "overTwoYearsOrder",
+        "name": "Court or Magistrate order for a delay of more than two years",
+        "nameHi": "दो वर्ष से अधिक विलंब के लिए न्यायालय या मजिस्ट्रेट का आदेश",
+        "requirement": "either-or",
+        "why": "The central Registration of Births and Deaths (Amendment) Act, 2026 inserted section 13(3A), requiring an order of a Judicial Magistrate of the First Class having jurisdiction after verifying the death for information given after two years, with the prescribed fee. The Maharashtra Amendment Rules 2026, published on 31 July 2026, still word rule 9(3) as requiring an order of the District Magistrate, Sub-Divisional Magistrate or an Executive Magistrate authorised by the District Magistrate for any delay after one year. Confirm which authority and fee your Registrar is currently applying (TODO: verify).",
+        "alternatives": [
+          "Order of the Judicial Magistrate of the First Class having jurisdiction under section 13(3A) of the central Act",
+          "Order of the District Magistrate, Sub-Divisional Magistrate or an Executive Magistrate authorised by the District Magistrate under the Maharashtra rule 9(3) wording, if the local Registrar is still following it"
+        ],
+        "ifMissing": "Contact the Registrar first to confirm whether your application must go to the Judicial Magistrate of the First Class or another magistrate, and carry the order before submitting the delayed registration.",
+        "showIf": {
+          "applicationType": ["delayedRegistration", "notSure"],
+          "reportingDelay": ["overTwoYears"]
+        },
+        "source": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf"
+      },
+      {
+        "id": "nonAvailabilityCertificate",
+        "name": "Non-availability certificate (Form 10A or 10B)",
+        "nameHi": "अनुपलब्धता प्रमाणपत्र (फ़ॉर्म 10A या 10B)",
+        "requirement": "optional",
+        "why": "Amended rule 13(3) provides that if a death is not found registered in the register, or the register is not available, the Registrar shall issue a non-availability certificate in Form No. 10(a) or 10(b). The fee is ₹20. Whether your Registrar requires this certificate before accepting a delayed registration is not stated in the gazette rules and should be confirmed (TODO: verify).",
+        "alternatives": [
+          "Form No. 10(a) or 10(b) non-availability certificate issued by the Registrar",
+          "Written confirmation from the Registrar that Form No. 14 and the required permission or order are sufficient without a separate non-availability certificate"
+        ],
+        "ifMissing": "Apply to the Registrar for the non-availability certificate and pay the ₹20 fee, or ask whether the Registrar will accept the delayed-registration papers without it.",
+        "showIf": {
+          "applicationType": ["delayedRegistration", "notSure"],
+          "existingRegistration": ["notRegistered", "notSure"]
+        },
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "id": "informantSupportingDocument",
+        "name": "Additional document requested by the Registrar, if any",
+        "nameHi": "रजिस्ट्रार द्वारा मांगा गया अतिरिक्त दस्तावेज़, यदि कोई हो",
+        "requirement": "optional",
+        "why": "The Aaple Sarkar rural Death Certificate service page states 'No Documents Required' under Required Documents. Even so, an urban ULB, hospital or Registrar may ask for a specific identity, address or supporting document; the official sources checked do not publish a fixed death-certificate document list (TODO: verify with your Registrar).",
+        "alternatives": [
+          "No separate document for the Aaple Sarkar rural Death Certificate service, whose page states 'No Documents Required'",
+          "Any specific document asked for by your Registrar, ULB CFC or hospital (exact list not published in the sources checked — TODO: verify)"
+        ],
+        "ifMissing": "Complete Form No. 2 with the details available, including Aadhaar number only if available, and contact your Registrar or the 24x7 call centre to ask what document, if any, is required.",
+        "showIf": {
+          "applicationType": ["newRegistration", "delayedRegistration", "notSure"]
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2480"
+      },
+      {
+        "id": "existingDeathEntryProof",
+        "name": "Details or proof of the existing death entry",
+        "nameHi": "मौजूदा मृत्यु प्रविष्टि के विवरण या प्रमाण",
+        "requirement": "either-or",
+        "why": "To issue a certified copy or correct an entry, the Registrar must locate the existing death record. The 2026 Rules provide for a search of a single entry in the first year for ₹20 and ₹20 for every additional year searched, and for a certificate in Form No. 5 or 6 under section 17.",
+        "alternatives": [
+          "Existing death certificate or death registration number",
+          "Date and place of death and the deceased's full name and other details sufficient for the Registrar to search the register"
+        ],
+        "ifMissing": "Ask the Registrar or ULB CFC how to search the register for the entry; the official search fee is ₹20 for the first year and ₹20 for each additional year.",
+        "showIf": {
+          "applicationType": ["certifiedCopy", "correction", "notSure"]
+        },
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "id": "correctionApplication",
+        "name": "Application for correction or cancellation of the death entry",
+        "nameHi": "मृत्यु प्रविष्टि में सुधार या रद्दीकरण का आवेदन",
+        "requirement": "mandatory",
+        "why": "Section 15 of the Registration of Births and Deaths Act, 1969 read with Rule 11 of the Maharashtra Rules 2000 provides for correction or cancellation of a clerical or formal error in the register. The 2026 Amendment Rules changed the reporting and countersignature authority in Rule 11 to the District Registrar, Additional District Registrar or the officer appointed for the relevant area, as the case may be.",
+        "alternatives": [
+          "Written correction application to the Registrar identifying the death entry and the exact correction requested",
+          "Declaration by two credible persons having knowledge of the facts, where the error is asserted to be in substance under Rule 11(4)"
+        ],
+        "ifMissing": "Ask the Registrar holding the death register or the ULB CFC for the current correction application format and whether a two-person declaration is needed.",
+        "showIf": {
+          "applicationType": ["correction", "notSure"]
+        },
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "id": "correctionSupportingProof",
+        "name": "Document supporting the requested correction",
+        "nameHi": "अपेक्षित सुधार का समर्थन करने वाला दस्तावेज़",
+        "requirement": "either-or",
+        "why": "Rule 11 requires the Registrar to enquire into the alleged error, and Rule 11(4) requires a declaration by two credible persons having knowledge of the facts where an entry is asserted to be erroneous in substance. The official sources do not publish a fixed list of proof for every type of death-record correction (TODO: verify with the Registrar).",
+        "alternatives": [
+          "Official record showing the correct name, date, place or other detail",
+          "Declaration or other supporting proof specifically requested by the Registrar"
+        ],
+        "ifMissing": "Ask the Registrar exactly which record or declaration proves the correction before submitting the application; do not rely on an unofficial affidavit format.",
+        "showIf": {
+          "applicationType": ["correction", "notSure"]
+        },
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Applied to the wrong Registrar",
+        "fix": "A death is registered at the place where it occurred, not necessarily the deceased's permanent address. For a rural death use the Gram Panchayat/Gram Sevak route; for an urban death use the ULB Citizen Facilitation Centre (CFC) or Registrar for that area.",
+        "source": "https://dc.crsorgi.gov.in/assets/download/FAQ_of_CRS_Latest.pdf"
+      },
+      {
+        "title": "Delayed reporting without the required permission, declaration or order",
+        "fix": "After 21 days but within 30 days, pay the ₹20 late fee. After 30 days but within one year, attach self-attested Form 14, obtain written permission of the District Registrar or prescribed officer and pay ₹50. After one year, obtain the required magistrate's order and confirm whether the state ₹100 fee or the fee under the central 2026 Act applies (TODO: verify).",
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "title": "Form 2 filled in an old or incomplete format",
+        "fix": "Use the 2026 Form No. 2: names as first name, middle name and last name without abbreviations; dates as dd-mm-yyyy; full address with State, district, sub-district, town/village, ward, locality, house number and PIN code; place of death ticked; informant's signature or left thumb mark.",
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "title": "Missing medical cause-of-death certificate for a hospital death",
+        "fix": "Ask the hospital to issue Form No. 4 and send it to the Registrar with Form No. 2; a copy is to be given to the nearest relative of the deceased. For a medically attended death outside hospital, ask the treating doctor or Registrar about Form No. 4A. Do not invent a cause of death.",
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "title": "Aadhaar number not available or no supporting document",
+        "fix": "Form No. 2 asks for Aadhaar numbers only 'if available', and the rural Aaple Sarkar service page states 'No Documents Required'. Complete the form with the details available and ask your Registrar which alternative document, if any, they will accept (TODO: verify local practice).",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2480"
+      },
+      {
+        "title": "Overpaying or relying on old fee amounts",
+        "fix": "Within 21 days there is no fee. The 2026 Maharashtra Amendment Rules set section 17 fees at ₹20 for a first-year search, ₹20 per additional year, ₹50 per death certificate and ₹20 for a non-availability certificate; old Rules 2000 amounts of ₹2, ₹5 and ₹10 no longer apply. Pay only at the official counter or portal.",
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "title": "Filing a fresh registration when an entry already exists",
+        "fix": "If a death record already exists, apply for a certified copy under section 17 or a correction under section 15 with supporting proof. A fresh delayed registration is for an unregistered death and needs the applicable late fee and permission or order.",
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      },
+      {
+        "title": "Missing the appeal deadline after rejection or an adverse order",
+        "fix": "An appeal under section 25A must be made in Form No. 15 to the District Registrar or Chief Registrar within 30 days of the action or receipt of the order. Keep a copy of Form 15 for your records and attach the order or details of the action appealed against.",
+        "source": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maharashtra Government e-Gazette — Gazette Search (search Extra-Ordinary Part 4-A No. 324 dated 31 July 2026 for the Maharashtra Registration of Births and Deaths (Amendment) Rules, 2026, Notification No. RBD: 2024/16/CR 70/F.W.-2)",
+        "url": "https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Aaple Sarkar — rural Death Certificate service (ServiceId 2480; 5 days, Gram Sevak, no documents required, call centre, track/verify)",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2480",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Aaple Sarkar — Notified Services list (rural 5-day and urban/BMC 3-day death certificate entries)",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/ViewAllServices",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "CRS portal — Home (contact emails for Registrar General, India)",
+        "url": "https://dc.crsorgi.gov.in/crs/home",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "CRS procedural FAQ (21-day reporting, place of occurrence, free copy, section 17 copies, corrections, 30-day appeal)",
+        "url": "https://dc.crsorgi.gov.in/assets/download/FAQ_of_CRS_Latest.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "CRS portal — Pricing and state-wise fee note (no fee within 21 days; Model Rules 2024 indicative only)",
+        "url": "https://dc.crsorgi.gov.in/crs/pricing",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Registration of Births and Deaths (Amendment) Act, 2026 and commencement notification S.O. 5081(E)",
+        "url": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Directorate of Municipal Administration — FAQ (urban birth/death certificate at ULB CFC Centre; Registrar corrections)",
+        "url": "https://mahadma.maharashtra.gov.in/en/faq",
+        "checked": "2026-12-17"
+      }
+    ],
+    "unverified": [
+      "TODO: verify how Maharashtra is implementing the central Registration of Births and Deaths (Amendment) Act, 2026 from 1 October 2026 alongside the Maharashtra Amendment Rules 2026 for delays after one year: the central Act requires a DM/SDM/authorised Executive Magistrate order for one to two years and a Judicial Magistrate of the First Class order after two years, while the state rule 9(3) wording still requires only a DM/SDM/authorised Executive Magistrate order after one year and a ₹100 fee.",
+      "TODO: verify the current fee for delayed registration after one year and after two years, because the state rule 9(3) says ₹100 while the central 2026 Act refers to the prescribed fee.",
+      "TODO: verify which online channel is currently active for filing a death registration or certificate request in each district and ULB; the urban Aaple Sarkar notification marks online availability as 'No', while the rural service page displays a MAITRI portal banner and the checked MAITRI moved-services list contained no death service.",
+      "TODO: verify whether the central CRS portal accepts public death reporting for Maharashtra and whether any ULB or hospital uses it for death registration.",
+      "TODO: verify whether a non-availability certificate in Form 10A/10B is required before delayed death registration in each district or ULB, and the exact local document checklist; no death-specific official checklist PDF was found in the sources checked.",
+      "TODO: verify the exact documents an urban ULB, hospital or Registrar may ask for identity, address or relationship proof; the rural Aaple Sarkar page says 'No Documents Required' and Form 2 marks Aadhaar 'if available', but local practice was not confirmed.",
+      "TODO: verify how Form 4A is used for medically attended deaths at home or other places, and what the Registrar requires when there was no medical attention or the cause was not medically certified.",
+      "TODO: verify whether any additional local fee, postal charge or service-centre charge applies at ULBs or Gram Panchayats beyond the 2026 state fee schedule.",
+      "TODO: verify separate timelines for delayed death registration, correction, search and certified-copy requests; the official notifications checked only list five days rural and three days urban for issuing the death certificate.",
+      "TODO: verify whether any authority requires a recently issued death certificate instead of an older certificate or certified copy, and whether electronic certificate download is available for all Maharashtra ULBs."
+    ]
   }
 ]
