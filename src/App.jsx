@@ -8,6 +8,7 @@ import Home from './pages/Home.jsx'
 import HowItWorks from './pages/HowItWorks.jsx'
 import NotFound from './pages/NotFound.jsx'
 import PhotoCheck from './pages/PhotoCheck.jsx'
+import FixGuide from './pages/FixGuide.jsx'
 import Privacy from './pages/Privacy.jsx'
 import Questions from './pages/Questions.jsx'
 import Services from './pages/Services.jsx'
@@ -26,6 +27,7 @@ function App() {
           <Route path="task/:id/checklist" element={<Checklist />} />
           <Route path="details-check" element={<DetailsCheck />} />
           <Route path="photo-check" element={<PhotoCheck />} />
+          <Route path="fix-guide" element={<FixGuide />} />
           <Route path="how-it-works" element={<HowItWorks />} />
           <Route path="sources" element={<Sources />} />
           <Route path="about" element={<About />} />

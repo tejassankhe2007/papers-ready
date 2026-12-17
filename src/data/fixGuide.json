@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "lastChecked": "2026-12-17",
+  "note": "Fix-It Guide data is recorded only from official sources. Each document's rule and fix-it step come from the same official source. Anything with verified: false must be shown as \"Not verified\" in Papers Ready.",
+  "services": {
+    "pan": {
+      "id": "pan",
+      "name": "PAN Card",
+      "nameHi": "पैन कार्ड",
+      "lastChecked": "2026-12-17",
+      "verified": true,
+      "documents": [
+        {
+          "id": "size",
+          "name": "Photograph size",
+          "nameHi": "फ़ोटो का आकार",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "rule": "3.5 cm × 2.5 cm",
+          "fixStep": "Use a photograph of 3.5 cm × 2.5 cm.",
+          "fixStepHi": "3.5 सेमी × 2.5 सेमी की फ़ोटो इस्तेमाल करें।",
+          "affectsOverall": true
+        },
+        {
+          "id": "photoType",
+          "name": "Photograph type",
+          "nameHi": "फ़ोटो का प्रकार",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "rule": "Recent colour photograph",
+          "fixStep": "Use a recent colour photograph.",
+          "fixStepHi": "हाल की रंगीन फ़ोटो इस्तेमाल करें।",
+          "affectsOverall": true
+        },
+        {
+          "id": "background",
+          "name": "Background",
+          "nameHi": "पृष्ठभूमि",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "rule": "White",
+          "fixStep": "Use a white background.",
+          "fixStepHi": "सफ़ेद पृष्ठभूमि इस्तेमाल करें।",
+          "affectsOverall": true
+        },
+        {
+          "id": "copies",
+          "name": "Number of photographs",
+          "nameHi": "फ़ोटो की संख्या",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "rule": "Two",
+          "fixStep": "Attach two photographs.",
+          "fixStepHi": "दो फ़ोटो लगाएँ।",
+          "affectsOverall": true
+        },
+        {
+          "id": "stapling",
+          "name": "Attaching to the form",
+          "nameHi": "फ़ॉर्म पर लगाना",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://incometaxindia.gov.in/w/what-documents-and-information-have-to-be-submitted-along-with-the-pan-application-in-form-49a/49aa-",
+          "rule": "Do not staple or clip the photographs to the form",
+          "fixStep": "Do not staple or clip the photographs to the form.",
+          "fixStepHi": "फ़ोटो को फ़ॉर्म पर स्टेपल या क्लिप न करें।",
+          "affectsOverall": true
+        }
+      ],
+      "unverified": [
+        {
+          "id": "appearanceRules",
+          "label": "Other appearance rules for PAN photographs (for example glasses, head covering or expression)",
+          "labelHi": "पैन फ़ोटो के अन्य दिखावट नियम (जैसे चश्मा, सिर ढकना या चेहरे का भाव)",
+          "verified": false,
+          "status": "Not verified",
+          "source": null,
+          "checkedOn": "2026-12-17",
+          "note": "Not listed on the official PAN pages checked. Check the official instructions before uploading.",
+          "affectsOverall": false
+        }
+      ]
+    },
+    "voter-id": {
+      "id": "voter-id",
+      "name": "Voter ID",
+      "nameHi": "वोटर आईडी",
+      "lastChecked": "2026-12-17",
+      "verified": true,
+      "documents": [
+        {
+          "id": "size",
+          "name": "Photograph size",
+          "nameHi": "फ़ोटो का आकार",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "rule": "4.5 cm × 3.5 cm",
+          "fixStep": "Use a photograph of 4.5 cm × 3.5 cm.",
+          "fixStepHi": "4.5 सेमी × 3.5 सेमी की फ़ोटो इस्तेमाल करें।",
+          "affectsOverall": true
+        },
+        {
+          "id": "photoType",
+          "name": "Photograph type",
+          "nameHi": "फ़ोटो का प्रकार",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "rule": "Recent good quality passport size unsigned colour photograph",
+          "fixStep": "Use a recent, good quality, unsigned colour photograph of passport size.",
+          "fixStepHi": "हाल की, अच्छी गुणवत्ता की, बिना हस्ताक्षर वाली पासपोर्ट आकार की रंगीन फ़ोटो इस्तेमाल करें।",
+          "affectsOverall": true
+        },
+        {
+          "id": "background",
+          "name": "Background",
+          "nameHi": "पृष्ठभूमि",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "rule": "White",
+          "fixStep": "Use a white background.",
+          "fixStepHi": "सफ़ेद पृष्ठभूमि इस्तेमाल करें।",
+          "affectsOverall": true
+        },
+        {
+          "id": "view",
+          "name": "View",
+          "nameHi": "दिखावट",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf",
+          "rule": "Frontal view of full face",
+          "fixStep": "Show the full face from the front.",
+          "fixStepHi": "पूरा चेहरा सामने से दिखाएँ।",
+          "affectsOverall": true
+        },
+        {
+          "id": "eyes",
+          "name": "Eyes",
+          "nameHi": "आँखें",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "rule": "Eyes must be open",
+          "fixStep": "Keep your eyes open in the photograph.",
+          "fixStepHi": "फ़ोटो में आँखें खुली रखें।",
+          "affectsOverall": true
+        },
+        {
+          "id": "faceEdges",
+          "name": "Face edges",
+          "nameHi": "चेहरे के किनारे",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "rule": "Both edges of the face must be clearly visible",
+          "fixStep": "Make sure both edges of the face are clearly visible.",
+          "fixStepHi": "चेहरे के दोनों किनारे साफ़ दिखाएँ।",
+          "affectsOverall": true
+        },
+        {
+          "id": "attach",
+          "name": "Attaching to the paper form",
+          "nameHi": "फ़ॉर्म पर लगाना",
+          "verified": true,
+          "status": "Official rule",
+          "checkedOn": "2026-12-17",
+          "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+          "rule": "Paste the photograph in the space provided on the form",
+          "fixStep": "Paste the photograph in the space provided on the form.",
+          "fixStepHi": "फ़ोटो को फ़ॉर्म पर दिए गए स्थान पर चिपकाएँ।",
+          "affectsOverall": true
+        }
+      ],
+      "unverified": [
+        {
+          "id": "onlineUploadLimits",
+          "label": "Online upload file type, file size, DPI and pixel dimensions for Form 6",
+          "labelHi": "फ़ॉर्म 6 के ऑनलाइन अपलोड की फ़ाइल प्रकार, फ़ाइल आकार, DPI और छवि के आयाम",
+          "verified": false,
+          "status": "Not verified",
+          "source": null,
+          "checkedOn": "2026-12-17",
+          "note": "Not found on the official ECI pages checked. Check the upload instructions on voters.eci.gov.in before uploading.",
+          "affectsOverall": true
+        }
+      ]
+    }
+  }
+}

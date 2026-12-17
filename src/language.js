@@ -395,6 +395,8 @@ export const hindi = {
     'आधिकारिक नियम का पाठ स्रोत में प्रकाशित अंग्रेज़ी रूप में ही दिखाया गया है।',
   'These items could not be verified from official sources. Check the official website before uploading.':
     'ये बातें आधिकारिक स्रोतों से सत्यापित नहीं हो सकीं। अपलोड करने से पहले आधिकारिक वेबसाइट जाँचें।',
+  'These items could not be verified from official sources. Check the official website before applying.':
+    'ये बातें आधिकारिक स्रोतों से सत्यापित नहीं हो सकीं। आवेदन से पहले आधिकारिक वेबसाइट जाँचें।',
 
   // Photo quality check: detailed results
   'Photo DPI': 'फ़ोटो DPI',
@@ -437,6 +439,32 @@ export const hindi = {
   'Look at your photo yourself': 'फ़ोटो को ख़ुद भी देखें',
   'These official rules cannot be checked automatically. Compare them with your photo before uploading or pasting it.':
     'ये आधिकारिक नियम अपने आप नहीं जाँचे जा सकते। अपलोड या चिपकाने से पहले इन्हें अपनी फ़ोटो से मिलाकर देखें।',
+
+  // Fix-It Guide
+  'Fix-It Guide': 'सुधार मार्गदर्शिका',
+  'Official rules and fix-it steps for government document photos':
+    'सरकारी दस्तावेज़ों की फ़ोटो के आधिकारिक नियम और सुधार के चरण',
+  'About this guide': 'इस मार्गदर्शिका के बारे में',
+  'Every fix-it step comes from an official source. Anything we could not verify is shown as Not verified.':
+    'हर सुधार चरण एक आधिकारिक स्रोत से आया है। जो बात सत्यापित नहीं हो सकी उसे “सत्यापित नहीं” दिखाया गया है।',
+  'This page was refreshed, so any earlier selections have been cleared. Please choose the service again.':
+    'यह पेज रीफ़्रेश हुआ है, इसलिए पहले चुने गए विकल्प हटा दिए गए हैं। कृपया सेवा फिर से चुनें।',
+  'Which service?': 'कौन-सी सेवा?',
+  'Choose a service to see its document roadmap.':
+    'दस्तावेज़ों की मार्गदर्शिका देखने के लिए कोई सेवा चुनें।',
+  'Document roadmap': 'दस्तावेज़ मार्गदर्शिका',
+  'Official rules and fix-it steps for {service}.':
+    '{service} के आधिकारिक नियम और सुधार के चरण।',
+  'Choose a document below to see its official rule and fix-it step.':
+    'आधिकारिक नियम और सुधार चरण देखने के लिए नीचे कोई दस्तावेज़ चुनें।',
+  'Official rule': 'आधिकारिक नियम',
+  'Fix-it step': 'सुधार का चरण',
+  'This guide is guidance only. It is not official approval.':
+    'यह मार्गदर्शिका केवल सहायता के लिए है। यह आधिकारिक मंज़ूरी नहीं है।',
+  'No fix-it steps available for this service yet.':
+    'इस सेवा के लिए अभी कोई सुधार चरण उपलब्ध नहीं है।',
+  'Always confirm the current rules on the official website before you apply.':
+    'आवेदन से पहले मौजूदा नियम हमेशा आधिकारिक वेबसाइट पर जाँचें।',
 
   // 404
   "We couldn't find that page": 'हमें वह पेज नहीं मिला',

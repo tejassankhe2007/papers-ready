@@ -89,6 +89,14 @@ function Footer({ bottomBarClass = '' }) {
             </li>
             <li>
               <Link
+                to="/fix-guide"
+                className="text-sm text-on-ink-muted transition-colors duration-300 ease-gsd hover:text-on-ink"
+              >
+                {t('common.fixGuide')}
+              </Link>
+            </li>
+            <li>
+              <Link
                 to="/sources"
                 className="text-sm text-on-ink-muted transition-colors duration-300 ease-gsd hover:text-on-ink"
               >

@@ -10,6 +10,7 @@ const navLinks = [
   { to: '/services', label: 'Services' },
   { to: '/details-check', label: 'common.detailsCheck' },
   { to: '/photo-check', label: 'common.photoCheck' },
+  { to: '/fix-guide', label: 'common.fixGuide' },
   { to: '/how-it-works', label: 'How it works' },
   { to: '/sources', label: 'Sources' },
   { to: '/about', label: 'About' },

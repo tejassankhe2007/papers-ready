@@ -26,6 +26,10 @@
     "test:image-dpi": "node scripts/test-image-dpi.mjs",
     "test:photo-integration": "node scripts/test-photo-integration.mjs",
     "test:photo": "node scripts/test-photo-checker.mjs",
+    "test:fix-guide-data": "node scripts/test-fix-guide-data.mjs",
+    "test:fix-guide-integration": "node scripts/test-fix-guide-integration.mjs",
+    "test:fix-guide": "node scripts/test-fix-guide-checker.mjs",
+    "test:audit": "node scripts/test-final-audit.mjs",
     "test:visual": "node scripts/visual-check.mjs",
     "docs:hindi": "node scripts/build-hindi-proofreading.mjs"
   },
