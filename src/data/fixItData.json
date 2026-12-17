@@ -1423,7 +1423,7 @@
             "Attach the specific proof for the field being corrected. Without it, the correction can be rejected. Check the official correction table for the exact document for your change.",
             "Accepted alternatives from the official source: Marriage certificate, marriage invitation card, gazette notification or passport showing the spouse's name (name change after marriage); Gazette notification or gazetted officer certificate (name change for other reasons); Correct proof of identity showing the correct date of birth (date of birth change); Gazette notification (change in father's or mother's name)."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [
             "correctionProof-proof-supporting-the-correction"
           ],
@@ -1436,21 +1436,21 @@
           "steps": [
             "TODO: verify"
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html",
           "sourceNote": "TODO: verify"
         },
         "mismatch": {
           "title": "Details do not match on Proof supporting the correction",
-          "reason": "TODO: verify",
+          "reason": "The proof must support the change requested. For minor corrections in core details (name, father's or mother's name, date of birth), any proof of identity in the applicant's name prescribed under Rule 114(4) of Income Tax Rules, 1962, indicating the correct details, may be provided.",
           "steps": [
-            "TODO: verify"
+            "Check the official correction table for the document accepted for your change and attach proof that shows the correct details. For minor corrections in core details, a proof of identity in the applicant's name indicating the correct details may be provided."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — Reprint/Change-Correction FAQ: proof in support of changes sought, including the minor-corrections note (checked 2026-12-17)."
         },
         "poor_quality": {
           "title": "Poor quality copy of Proof supporting the correction",
@@ -1458,7 +1458,7 @@
           "steps": [
             "TODO: verify"
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html",
           "sourceNote": "TODO: verify"
@@ -1904,7 +1904,7 @@
             "Only the PAN card or the PAN allotment letter is accepted as proof of PAN. If neither is available, the application may be accepted on a good-effort basis; confirm with the PAN centre.",
             "Accepted alternatives from the official source: Copy of the PAN card; Copy of the PAN allotment letter."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [
             "existingPan"
           ],
@@ -1917,32 +1917,32 @@
           "steps": [
             "TODO: verify"
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html",
           "sourceNote": "TODO: verify"
         },
         "mismatch": {
           "title": "Details do not match on Existing PAN card or allotment letter",
-          "reason": "TODO: verify",
+          "reason": "A correction application is used when you want to make changes or corrections in your existing PAN details, with proof supporting the change.",
           "steps": [
-            "TODO: verify"
+            "Fill the 'Request for New PAN Card or/and Changes or Correction in PAN data' form, tick the box(es) on the left margin of the item where the change or correction is needed, and attach proof supporting the requested change."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — Reprint/Change-Correction FAQ: when to use the form, ticking the change box and proof supporting changes (checked 2026-12-17)."
         },
         "poor_quality": {
           "title": "Poor quality copy of Existing PAN card or allotment letter",
-          "reason": "TODO: verify",
+          "reason": "Only a copy of the PAN card or the PAN allotment letter is accepted as proof of PAN. If the card is lost or you want a new card without any change in details, a reprint can be requested online.",
           "steps": [
-            "TODO: verify"
+            "Use a clear copy of the PAN card or PAN allotment letter. If the card is lost or you want a new PAN card without any change in details, apply online through Protean's reprint facility (available for PAN holders whose latest PAN application was processed through Protean e-Gov and/or the e-Filing portal); no application form or supporting documents are required for that reprint route. Alternatively, apply through the normal online PAN application mode without selecting any change check box."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — Reprint/Change-Correction FAQ: proof of PAN and online reprint of PAN card (checked 2026-12-17)."
         }
       }
     },
@@ -2858,7 +2858,7 @@
             "A minor's application needs a parent's or guardian's POI and POA. Carry the originals and copies, and make sure the names match the minor's application.",
             "Accepted alternatives from the official source: Parent's or guardian's Aadhaar card; Parent's or guardian's Indian passport; Parent's or guardian's voter ID or driving licence; Any other POI and POA from the official list in the parent's or guardian's name."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [
             "guardianDocs"
           ],
@@ -2867,25 +2867,25 @@
         },
         "expired": {
           "title": "Expired or outdated Parent or guardian's identity and address proof",
-          "reason": "TODO: verify",
+          "reason": "For a minor, the parent's or guardian's identity and address proof is deemed the minor's proof of identity and address. Address documents such as electricity, landline or broadband, water or piped gas bills and bank, depository or credit card statements must not be more than three months old; an allotment letter of accommodation must not be more than three years old.",
           "steps": [
-            "TODO: verify"
+            "Use a parent's or guardian's identity and address document from the official list that is current. A utility bill or bank, depository or credit card statement must not be more than three months old, and an allotment letter of accommodation must not be more than three years old."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — Form 93/94 documents table: POA validity periods and Notes 1 and 3 for minors (checked 2026-12-17)."
         },
         "mismatch": {
           "title": "Details do not match on Parent or guardian's identity and address proof",
-          "reason": "TODO: verify",
+          "reason": "For a minor, the parent's or guardian's identity and address documents are deemed the minor's POI and POA. The name in the application must match the name in the POI and POA, and the POA must contain the address mentioned in the application.",
           "steps": [
             "A minor's application needs a parent's or guardian's POI and POA. Carry the originals and copies, and make sure the names match the minor's application."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — Form 93/94 documents table Notes 1 and 3 and Do's and Don'ts: name must match POI/POA and POA must contain the application address (checked 2026-12-17)."
         },
         "poor_quality": {
           "title": "Poor quality copy of Parent or guardian's identity and address proof",
@@ -2893,7 +2893,7 @@
           "steps": [
             "TODO: verify"
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
           "sourceNote": "TODO: verify"
@@ -3995,7 +3995,7 @@
             "Use a recent bank statement from the country of residence or an NRE account statement. The address must match the address in the application.",
             "Accepted alternatives from the official source: Bank account statement in the country of residence, not more than 3 months old; NRE bank account statement, not more than 3 months old."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [
             "nriAddressProof"
           ],
@@ -4004,25 +4004,25 @@
         },
         "expired": {
           "title": "Expired or outdated Proof of address outside India",
-          "reason": "TODO: verify",
+          "reason": "An Indian citizen residing outside India must give a copy of a bank account statement in the country of residence or an NRE bank account statement, not more than three months old, as proof of address.",
           "steps": [
-            "TODO: verify"
+            "Get a fresh bank account statement from your country of residence or an NRE bank account statement that is not more than three months old, showing the address mentioned in the application."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — Form 93/94 documents table Note 2 and Reprint/Change-Correction FAQ: NRI address proof not more than three months old (checked 2026-12-17)."
         },
         "mismatch": {
           "title": "Details do not match on Proof of address outside India",
-          "reason": "TODO: verify",
+          "reason": "The bank account statement in the country of residence or NRE bank account statement must show the address mentioned in the application form.",
           "steps": [
             "Use a recent bank statement from the country of residence or an NRE account statement. The address must match the address in the application."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — Form 93/94 documents table Note 2 and Reprint/Change-Correction FAQ: proof of address must bear the address mentioned in the application (checked 2026-12-17)."
         },
         "poor_quality": {
           "title": "Poor quality copy of Proof of address outside India",
@@ -4030,7 +4030,7 @@
           "steps": [
             "TODO: verify"
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
           "sourceNote": "TODO: verify"
@@ -4858,7 +4858,7 @@
             "Get two recent colour passport-style photographs with a white background. Do not staple or clip them. Affix them to the form and sign across the left photograph so the signature touches both the photo and the form.",
             "Accepted alternatives from the official source: Two recent colour photographs, 3.5 cm × 2.5 cm, white background; A digital photograph for the online paperless route, if the portal asks for one."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [
             "photographs"
           ],
@@ -4867,36 +4867,36 @@
         },
         "expired": {
           "title": "Expired or outdated Two recent colour photographs",
-          "reason": "TODO: verify",
+          "reason": "Individual applicants must affix two recent colour photographs with a white background, size 3.5 cm × 2.5 cm, in the space provided on the form.",
           "steps": [
-            "TODO: verify"
+            "Use two recent colour photographs with a white background, size 3.5 cm × 2.5 cm. Affix them in the space provided on the form; do not staple or clip them."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — New PAN FAQ: two recent colour photographs, size and white background (checked 2026-12-17)."
         },
         "mismatch": {
           "title": "Details do not match on Two recent colour photographs",
-          "reason": "TODO: verify",
+          "reason": "The applicant must sign across the photograph affixed on the left side of the form so that part of the signature is on the photo and part on the form.",
           "steps": [
-            "TODO: verify"
+            "Affix the left photograph and sign across it so that part of the signature is on the photo and part is on the form. Use a recent colour photograph with a white background."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — New PAN FAQ: signing across the left photograph and photo specifications (checked 2026-12-17)."
         },
         "poor_quality": {
           "title": "Poor quality copy of Two recent colour photographs",
-          "reason": "TODO: verify",
+          "reason": "The clarity of the image on the PAN card will depend on the quality and clarity of the photograph affixed on the form.",
           "steps": [
-            "TODO: verify"
+            "Use two recent colour photographs with a white background, size 3.5 cm × 2.5 cm, that are clear. Affix them in the space provided on the form without stapling or clipping, and sign across the left photograph so that the signature is on both the photo and the form."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — New PAN FAQ: photo clarity determines image clarity on the PAN card (checked 2026-12-17)."
         }
       }
     },
@@ -5063,7 +5063,7 @@
             "Use another document from the official list that shows the applicant's name and full date of birth. For a birth on or after 01.10.2023, a municipal birth certificate is mandatory. An original affidavit sworn before a magistrate is also listed as an option.",
             "Accepted alternatives from the official source: Birth certificate issued by the municipal authority or Registrar of Births and Deaths; Matriculation certificate or mark sheet of a recognised board; Indian passport; Driving licence; Voter photo identity card; Domicile certificate issued by the Government; Government or PSU photo identity card; CGHS or ECHS photo card; Pension payment order; Marriage certificate issued by the Registrar of Marriages; Original affidavit sworn before a magistrate stating the date of birth."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [
             "podb"
           ],
@@ -5076,21 +5076,21 @@
           "steps": [
             "TODO: verify"
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
           "sourceNote": "TODO: verify"
         },
         "mismatch": {
           "title": "Details do not match on Proof of date of birth (PODB)",
-          "reason": "TODO: verify",
+          "reason": "The proof of date of birth must bear the name, date, month and year of birth of the applicant as mentioned in the application.",
           "steps": [
-            "TODO: verify"
+            "Use a document from the official PODB list that shows your name and full date of birth exactly as written in the application. If the date of birth in PAN data needs correction, attach relevant proof of identity having the correct date of birth; for minor corrections in core details, any proof of identity in the applicant's name prescribed under Rule 114(4) indicating the correct details may be provided."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — Form 93/94 documents table and Reprint/Change-Correction FAQ: PODB must match the application; proof for date of birth correction (checked 2026-12-17)."
         },
         "poor_quality": {
           "title": "Poor quality copy of Proof of date of birth (PODB)",
@@ -5098,7 +5098,7 @@
           "steps": [
             "TODO: verify"
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
           "sourceNote": "TODO: verify"
@@ -5147,7 +5147,7 @@
             "Use another document from the official Form 93 list, or get the identity certificate in the prescribed format signed by an MP, MLA, Municipal Councillor or Gazetted Officer. The name must match the application.",
             "Accepted alternatives from the official source: Aadhaar card; Indian passport; Voter photo identity card; Driving licence; Ration card with the applicant's photograph; Photo identity card issued by the Central Government, a State Government or a PSU; Pensioner card with photograph; CGHS or ECHS photo card; Identity certificate in the prescribed format signed by an MP, MLA, Municipal Councillor or Gazetted Officer (original)."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [
             "poi"
           ],
@@ -5160,21 +5160,21 @@
           "steps": [
             "TODO: verify"
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
           "sourceNote": "TODO: verify"
         },
         "mismatch": {
           "title": "Details do not match on Proof of identity (POI)",
-          "reason": "TODO: verify",
+          "reason": "The proof of identity must be in the applicant's name, and the name must match exactly the name mentioned in the application.",
           "steps": [
             "Use another document from the official Form 93 list, or get the identity certificate in the prescribed format signed by an MP, MLA, Municipal Councillor or Gazetted Officer. The name must match the application."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — Form 93/94 documents table and Reprint/Change-Correction FAQ: POI must bear the applicant's name as mentioned in the application (checked 2026-12-17)."
         },
         "poor_quality": {
           "title": "Poor quality copy of Proof of identity (POI)",
@@ -5182,7 +5182,7 @@
           "steps": [
             "TODO: verify"
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
           "sourceNote": "TODO: verify"
@@ -5878,7 +5878,7 @@
             "Do not leave the signature space blank. If the applicant cannot sign, use a left thumb impression in black ink and get it attested by a Magistrate, Notary Public or Gazetted Officer.",
             "Accepted alternatives from the official source: Signature in the space provided on the form or acknowledgement; Left thumb impression attested by a Magistrate, Notary Public or Gazetted Officer, if the applicant cannot sign."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [
             "signature"
           ],
@@ -5891,32 +5891,32 @@
           "steps": [
             "TODO: verify"
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html",
           "sourceNote": "TODO: verify"
         },
         "mismatch": {
           "title": "Details do not match on Signature on the form",
-          "reason": "TODO: verify",
+          "reason": "The signature must be provided within the box on the form; do not sign across the box or write any date, designation or rank with the signature.",
           "steps": [
-            "TODO: verify"
+            "Sign within the signature box on the form or acknowledgement. Do not sign across the box and do not add any date, designation or rank with the signature. If the applicant cannot sign, use a left thumb impression in black ink attested by a Magistrate, Notary Public or Gazetted Officer under official seal and stamp."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — Reprint/Change-Correction Do's and Don'ts and New PAN FAQ: signature within the box and attested thumb impression (checked 2026-12-17)."
         },
         "poor_quality": {
           "title": "Poor quality copy of Signature on the form",
-          "reason": "TODO: verify",
+          "reason": "If the applicant cannot sign, the left thumb impression should preferably be in black ink and must be attested by a Magistrate, Notary Public or Gazetted Officer under official seal and stamp.",
           "steps": [
-            "TODO: verify"
+            "For an unclear or poor thumb impression, put a fresh left thumb impression preferably in black ink at the place meant for signature and get it attested by a Magistrate, Notary Public or Gazetted Officer under official seal and stamp."
           ],
-          "whereToGo": "TODO: verify",
+          "whereToGo": "Apply online at tinpan.proteantech.in or visit any Protean TIN-Facilitation Centre or PAN Centre. If you applied online in physical mode, send the signed acknowledgement, photographs (for individuals) and supporting documents to Protean eGov Technologies Limited, Income Tax PAN Services Unit, 4th Floor, Sapphire Chambers, Baner Road, Baner, Pune - 411045, so they reach within 15 days. Paperless e-KYC/e-Sign or DSC applications do not need physical documents sent to Protean.",
           "documentsNeeded": [],
           "officialLink": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html",
-          "sourceNote": "TODO: verify"
+          "sourceNote": "Protean — New PAN FAQ and Do's and Don'ts: left thumb impression in black ink with attestation (checked 2026-12-17)."
         }
       }
     },

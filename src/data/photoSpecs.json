@@ -282,6 +282,640 @@
           "checkedOn": "2026-12-17"
         }
       ]
+    },
+    "driving-licence": {
+      "id": "driving-licence",
+      "name": "Driving Licence",
+      "nameHi": "ड्राइविंग लाइसेंस",
+      "lastChecked": "2026-12-17",
+      "verified": true,
+      "methods": [
+        {
+          "id": "sarathi-online",
+          "name": "Online application — Sarathi photo and signature upload",
+          "nameHi": "ऑनलाइन आवेदन — सारथी फ़ोटो और हस्ताक्षर अपलोड",
+          "specIds": [
+            "photoType",
+            "background",
+            "view",
+            "glasses",
+            "headwear",
+            "size",
+            "resolution",
+            "uploadFile"
+          ],
+          "unverifiedIds": [
+            "form2SizeConflict"
+          ]
+        },
+        {
+          "id": "form-2-paper",
+          "name": "Paper Form 2 application",
+          "nameHi": "कागज़ी फ़ॉर्म 2 आवेदन",
+          "specIds": [
+            "form2Photo"
+          ],
+          "unverifiedIds": [
+            "paperPhotoDetails"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "sarathi-photo-sign-guide",
+          "label": "Sarathi (Parivahan) — Photo and Signature Scan & Upload Process",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "parivahan-form-2",
+          "label": "Parivahan — Form 2 (application for learner's licence or driving licence)",
+          "url": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-2.pdf",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "specs": [
+        {
+          "id": "photoType",
+          "label": "Photograph type",
+          "value": "Recent (within 6 months) passport-size colour picture",
+          "recent": true,
+          "passportSize": true,
+          "colour": true,
+          "appliesTo": "Online application (Sarathi photo and signature upload)",
+          "verified": true,
+          "source": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "background",
+          "label": "Background",
+          "value": "Light-coloured, preferably white",
+          "expected": "light or white",
+          "appliesTo": "Online application (Sarathi photo and signature upload)",
+          "verified": true,
+          "source": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "view",
+          "label": "Pose and expression",
+          "value": "Look straight at the camera with a relaxed face",
+          "appliesTo": "Online application (Sarathi photo and signature upload)",
+          "verified": true,
+          "source": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "glasses",
+          "label": "Glasses",
+          "value": "If you wear glasses, there should be no reflections and your eyes must be clearly seen",
+          "appliesTo": "Online application (Sarathi photo and signature upload)",
+          "verified": true,
+          "source": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "headwear",
+          "label": "Caps, hats, dark glasses and religious headwear",
+          "value": "Caps, hats and dark glasses are not acceptable. Religious headwear is allowed but must not cover your face",
+          "appliesTo": "Online application (Sarathi photo and signature upload)",
+          "verified": true,
+          "source": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "size",
+          "label": "Photograph dimensions",
+          "value": "Width 35 mm (1.4 inches) × height 45 mm (1.75 inches); minimum 420 × 525 pixels; 420 × 525 pixels preferred",
+          "heightCm": 4.5,
+          "widthCm": 3.5,
+          "appliesTo": "Online application (Sarathi photo and signature upload)",
+          "verified": true,
+          "source": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "resolution",
+          "label": "Scanning resolution",
+          "value": "Digital camera or webcam pixel resolution minimum 118 ppcm (300 ppi); scan resolution minimum approximately 118 dpcm (300 dpi)",
+          "appliesTo": "Online application (Sarathi photo and signature upload)",
+          "verified": true,
+          "source": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "uploadFile",
+          "label": "Upload format and file size",
+          "value": "The image file should be JPG format. File size should be between 10 KB and 20 KB and not more than 20 KB.",
+          "fileFormat": "JPG",
+          "appliesTo": "Online application (Sarathi photo and signature upload)",
+          "verified": true,
+          "source": "https://sarathi.parivahan.gov.in/sarathiservice/pdf/PhotoSign.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "form2Photo",
+          "label": "Photograph on Form 2",
+          "value": "Recent passport-size photograph. For online application, upload the photo of size not more than 50 KB.",
+          "appliesTo": "Paper Form 2 application",
+          "verified": true,
+          "source": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-2.pdf",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "unverified": [
+        {
+          "id": "form2SizeConflict",
+          "label": "Online photo file size limit",
+          "value": null,
+          "verified": false,
+          "status": "Not verified",
+          "affectsOverall": true,
+          "note": "Form 2 says the online photo upload should be not more than 50 KB, while the Sarathi Photo and Signature Scan & Upload Process PDF says the file size should be between 10 KB and 20 KB. Check the limit shown on the Sarathi upload screen.",
+          "source": null,
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "paperPhotoDetails",
+          "label": "Paper Form 2 photograph size, background and appearance details",
+          "value": null,
+          "verified": false,
+          "status": "Not verified",
+          "affectsOverall": false,
+          "note": "Form 2 only asks for a recent passport-size photograph. It does not state the background, colour, exact dimensions or appearance rules for a photograph affixed to the paper form.",
+          "source": null,
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    "passport": {
+      "id": "passport",
+      "name": "Passport",
+      "nameHi": "पासपोर्ट",
+      "lastChecked": "2026-12-17",
+      "verified": true,
+      "methods": [
+        {
+          "id": "psk-popsK",
+          "name": "Application at PSK or POPSK",
+          "nameHi": "PSK या POPSK पर आवेदन",
+          "specIds": [
+            "centrePhoto"
+          ],
+          "unverifiedIds": []
+        },
+        {
+          "id": "minor-under-4",
+          "name": "Minor below 4 years — photograph to carry",
+          "nameHi": "4 वर्ष से कम आयु के बच्चे — साथ लाने वाली फ़ोटो",
+          "specIds": [
+            "minorSize",
+            "minorPhotoType",
+            "minorBackground",
+            "minorPose",
+            "minorLighting",
+            "minorHeadCover"
+          ],
+          "unverifiedIds": [
+            "minorOtherRules"
+          ]
+        },
+        {
+          "id": "dpc-spc-csc",
+          "name": "Paper application at DPC, SPC or CSC",
+          "nameHi": "DPC, SPC या CSC पर कागज़ी आवेदन",
+          "specIds": [
+            "dpcSize",
+            "dpcPhotoType",
+            "dpcBackground",
+            "dpcFraming",
+            "dpcExpression",
+            "dpcPrint",
+            "dpcRestrictions"
+          ],
+          "unverifiedIds": []
+        },
+        {
+          "id": "icao-photo",
+          "name": "ICAO compliant photograph (capturing or uploading for passport services)",
+          "nameHi": "आईसीएओ मानक फ़ोटो (पासपोर्ट सेवाओं के लिए कैप्चर या अपलोड)",
+          "specIds": [
+            "icaoSize",
+            "icaoPhotoType",
+            "icaoBackground",
+            "icaoFraming",
+            "icaoQuality",
+            "icaoHeadCover"
+          ],
+          "unverifiedIds": [
+            "icaoUploadLimits"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "passport-instruction-booklet",
+          "label": "Passport Seva — Instructions for filling of Passport Application Form and Supplementary Form (V3.0)",
+          "url": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "passport-minor-photo-guidelines",
+          "label": "Passport Seva — Guidelines for capturing photographs for minors below 4 years of age (v2.1)",
+          "url": "https://services1.passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "passport-icao-photo-guidelines",
+          "label": "Passport Seva — Guidelines for ICAO Compliant Photographs for Passport Applications",
+          "url": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "specs": [
+        {
+          "id": "centrePhoto",
+          "label": "Photograph at PSK or POPSK",
+          "value": "Photograph is NOT REQUIRED for applications submitted at Passport Seva Kendra (PSK) or Post Office Passport Seva Kendra (POPSK). Photographs are captured at the centre.",
+          "appliesTo": "Application at PSK or POPSK",
+          "verified": true,
+          "source": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "minorSize",
+          "label": "Photograph size (minor below 4 years)",
+          "value": "45 mm × 35 mm",
+          "heightCm": 4.5,
+          "widthCm": 3.5,
+          "appliesTo": "Minor below 4 years",
+          "verified": true,
+          "source": "https://services1.passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "minorPhotoType",
+          "label": "Photograph type (minor below 4 years)",
+          "value": "Colour photograph; close-up of the head and top of shoulders such that the face takes up 80–85% of the photograph",
+          "colour": true,
+          "appliesTo": "Minor below 4 years",
+          "verified": true,
+          "source": "https://services1.passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "minorBackground",
+          "label": "Background (minor below 4 years)",
+          "value": "White",
+          "expected": "white",
+          "appliesTo": "Minor below 4 years",
+          "verified": true,
+          "source": "https://services1.passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "minorPose",
+          "label": "Pose and framing (minor below 4 years)",
+          "value": "Show the applicant looking directly at the camera. Full face, front view, eyes open and clearly visible; no hair across the eyes; full head from top of hair to bottom of chin; head centred within frame; natural expression.",
+          "appliesTo": "Minor below 4 years",
+          "verified": true,
+          "source": "https://services1.passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "minorLighting",
+          "label": "Lighting and photo quality (minor below 4 years)",
+          "value": "Natural skin tones; appropriate brightness and contrast; uniform lighting with no shadows, flash reflections or red-eye; not blurred.",
+          "appliesTo": "Minor below 4 years",
+          "verified": true,
+          "source": "https://services1.passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "minorHeadCover",
+          "label": "Head coverings (minor below 4 years)",
+          "value": "Head coverings are not permitted except for religious reasons, but the facial features from bottom of chin to top of forehead and both edges of the face must be clearly shown.",
+          "appliesTo": "Minor below 4 years",
+          "verified": true,
+          "source": "https://services1.passportindia.gov.in/AppOnlineProject/pdf/GUIDELINES%20FOR%20CAPTURING%20PHOTOGRAPHS%20FOR%20MINORS_v2.1.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "dpcSize",
+          "label": "Photograph size (DPC/SPC/CSC)",
+          "value": "4.5 cm length × 3.5 cm width",
+          "heightCm": 4.5,
+          "widthCm": 3.5,
+          "appliesTo": "Paper application at DPC, SPC or CSC",
+          "verified": true,
+          "source": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "dpcPhotoType",
+          "label": "Photograph type (DPC/SPC/CSC)",
+          "value": "Paste ONLY ONE COLOUR photograph. Recent passport size photograph in colour, pasted in the box meant for affixing the photograph.",
+          "colour": true,
+          "recent": true,
+          "passportSize": true,
+          "appliesTo": "Paper application at DPC, SPC or CSC",
+          "verified": true,
+          "source": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "dpcBackground",
+          "label": "Background and dress (DPC/SPC/CSC)",
+          "value": "Background of the photograph should be plain white, and the dress should be in dark colour.",
+          "expected": "white",
+          "appliesTo": "Paper application at DPC, SPC or CSC",
+          "verified": true,
+          "source": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "dpcFraming",
+          "label": "Framing (DPC/SPC/CSC)",
+          "value": "Frontal view of the full face; eyes must be open; both edges of the face clearly visible; both ears visible; head in the centre of the frame; photograph should fit within the given box.",
+          "appliesTo": "Paper application at DPC, SPC or CSC",
+          "verified": true,
+          "source": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "dpcExpression",
+          "label": "Expression (DPC/SPC/CSC)",
+          "value": "Expression of the face should be natural (no grinning, frowning or raised eyebrows).",
+          "appliesTo": "Paper application at DPC, SPC or CSC",
+          "verified": true,
+          "source": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "dpcPrint",
+          "label": "Print quality, signature and condition (DPC/SPC/CSC)",
+          "value": "Printed on good quality photo paper; print should be clear and with continuous-tone quality; photograph is NOT to be signed; not damaged (for example torn, creased or marked); not cut from group photographs; computer prints are not accepted.",
+          "appliesTo": "Paper application at DPC, SPC or CSC",
+          "verified": true,
+          "source": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "dpcRestrictions",
+          "label": "Restrictions (DPC/SPC/CSC)",
+          "value": "Do not paste black and white photographs; dark background or uniform, or eyes hidden under coloured or dark glasses are not accepted; no distracting shadows; no hair covering the eyes; avoid glares on eyeglasses; head coverings only for religious reasons with facial features and both face edges clearly visible.",
+          "appliesTo": "Paper application at DPC, SPC or CSC",
+          "verified": true,
+          "source": "https://www.passportindia.gov.in/AppOnlineProject/pdf/ApplicationformInstructionBooklet-V3.0.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "icaoSize",
+          "label": "Photograph dimensions (ICAO)",
+          "value": "630 × 810 pixels",
+          "pixelWidth": 630,
+          "pixelHeight": 810,
+          "appliesTo": "ICAO compliant photograph for passport services",
+          "verified": true,
+          "source": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "icaoPhotoType",
+          "label": "Photograph type (ICAO)",
+          "value": "Colour photograph; close-up of the head and top of shoulders such that the face takes up 80–85% of the photograph",
+          "colour": true,
+          "appliesTo": "ICAO compliant photograph for passport services",
+          "verified": true,
+          "source": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "icaoBackground",
+          "label": "Background (ICAO)",
+          "value": "White",
+          "expected": "white",
+          "appliesTo": "ICAO compliant photograph for passport services",
+          "verified": true,
+          "source": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "icaoFraming",
+          "label": "Pose and framing (ICAO)",
+          "value": "Full face, front view, looking directly at the camera; eyes open and clearly visible; no hair across the eyes; mouth should not be open; full head from top of hair to bottom of chin; head centred within frame and not tilted; natural expression.",
+          "appliesTo": "ICAO compliant photograph for passport services",
+          "verified": true,
+          "source": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "icaoQuality",
+          "label": "Lighting, distance and alteration (ICAO)",
+          "value": "Photos should be unaltered by computer software; natural skin tones; appropriate brightness and contrast; uniform lighting with no shadows, flash reflections on the face or red eye; taken from a distance of 1.5 metres; should not be blurred; glasses to be taken off to avoid reflections.",
+          "appliesTo": "ICAO compliant photograph for passport services",
+          "verified": true,
+          "source": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "icaoHeadCover",
+          "label": "Head coverings (ICAO)",
+          "value": "Head coverings are not permitted except for religious reasons, but the facial features from bottom of chin to top of forehead and both edges of the face must be clearly shown.",
+          "appliesTo": "ICAO compliant photograph for passport services",
+          "verified": true,
+          "source": "https://mportal.passportindia.gov.in/pdf/Guidelines_for_ICAO_Compliant_Photographs_for_Passport_Applications.pdf",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "unverified": [
+        {
+          "id": "minorOtherRules",
+          "label": "Minor photograph recency and print details",
+          "value": null,
+          "verified": false,
+          "status": "Not verified",
+          "affectsOverall": false,
+          "note": "The official minor guidelines checked state the size, colour, background, framing and lighting. Whether the photo must be recent and its print quality are not stated there. Check with the PSK/POPSK.",
+          "source": null,
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "icaoUploadLimits",
+          "label": "File format, file size and DPI for uploading an ICAO compliant photograph",
+          "value": null,
+          "verified": false,
+          "status": "Not verified",
+          "affectsOverall": true,
+          "note": "The official ICAO photograph guidelines checked state the pixel dimensions and photo rules but not the upload file format, file size or DPI. Check the upload instructions on the passport portal before uploading.",
+          "source": null,
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    "ration-card": {
+      "id": "ration-card",
+      "name": "Ration Card",
+      "nameHi": "राशन कार्ड",
+      "lastChecked": "2026-12-17",
+      "verified": true,
+      "methods": [
+        {
+          "id": "rcms-new-card",
+          "name": "RCMS new ration card — photograph of members",
+          "nameHi": "RCMS नया राशन कार्ड — सदस्यों की फ़ोटो",
+          "specIds": [
+            "newCardPhotoFile",
+            "newCardWebcam"
+          ],
+          "unverifiedIds": [
+            "newCardPhotoDetails"
+          ]
+        },
+        {
+          "id": "rcms-member-modify",
+          "name": "RCMS existing member details — photograph of member",
+          "nameHi": "RCMS मौजूदा सदस्य विवरण — सदस्य की फ़ोटो",
+          "specIds": [
+            "memberPhotoFile"
+          ],
+          "unverifiedIds": [
+            "memberPhotoDetails"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "rcms-new-ration-card",
+          "label": "RCMS Maharashtra — Ration Card Family Details (new ration card)",
+          "url": "https://rcms.mahafood.gov.in/frmNewRCMember.aspx",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "rcms-modify-member",
+          "label": "RCMS Maharashtra — Ration Card and Member Personal Details (modify member)",
+          "url": "https://rcms.mahafood.gov.in/PublicLogin/frmRCMemberModify.aspx",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "specs": [
+        {
+          "id": "newCardPhotoFile",
+          "label": "Photograph of members — file type and size",
+          "value": "File type: jpeg/png/jpg, File size: 0-20 kb",
+          "maxFileSizeKb": 20,
+          "appliesTo": "RCMS new ration card — photograph of members",
+          "verified": true,
+          "source": "https://rcms.mahafood.gov.in/frmNewRCMember.aspx",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "newCardWebcam",
+          "label": "Photo capture option",
+          "value": "The form also provides an option to capture the picture with a webcam / live camera.",
+          "appliesTo": "RCMS new ration card — photograph of members",
+          "verified": true,
+          "source": "https://rcms.mahafood.gov.in/frmNewRCMember.aspx",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "memberPhotoFile",
+          "label": "Photograph of member — file type and size",
+          "value": "File type: jpeg/png/jpg, File size: 0-100 kb",
+          "maxFileSizeKb": 100,
+          "appliesTo": "RCMS existing member details — photograph of member",
+          "verified": true,
+          "source": "https://rcms.mahafood.gov.in/PublicLogin/frmRCMemberModify.aspx",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "unverified": [
+        {
+          "id": "newCardPhotoDetails",
+          "label": "Photograph dimensions, background, colour and pose for the RCMS new ration card form",
+          "value": null,
+          "verified": false,
+          "status": "Not verified",
+          "affectsOverall": true,
+          "note": "The RCMS new member page checked states only the file type and size limit. Check the preview and the live form for any dimension, background, colour or pose requirement before uploading.",
+          "source": null,
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "memberPhotoDetails",
+          "label": "Photograph dimensions, background, colour and pose for the RCMS member modification form",
+          "value": null,
+          "verified": false,
+          "status": "Not verified",
+          "affectsOverall": true,
+          "note": "The RCMS member modification page checked states only the file type and size limit. Check the preview and the live form for any dimension, background, colour or pose requirement before uploading.",
+          "source": null,
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    "bank-account": {
+      "id": "bank-account",
+      "name": "Bank Account",
+      "nameHi": "बैंक खाता",
+      "lastChecked": "2026-12-17",
+      "verified": true,
+      "methods": [
+        {
+          "id": "bank-kyc",
+          "name": "Account opening / KYC with the bank",
+          "nameHi": "बैंक में खाता खोलना / KYC",
+          "specIds": [
+            "recentPhotograph",
+            "smallAccountPhotograph"
+          ],
+          "unverifiedIds": [
+            "bankPhotoDetails"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "rbi-kyc-master-direction",
+          "label": "Reserve Bank of India — Master Direction – Know Your Customer (KYC) Direction, 2016 (updated)",
+          "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "specs": [
+        {
+          "id": "recentPhotograph",
+          "label": "Photograph for KYC",
+          "value": "A recent photograph where an equivalent e-document is not submitted",
+          "appliesTo": "Account-based relationship / KYC with a regulated entity",
+          "verified": true,
+          "source": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "id": "smallAccountPhotograph",
+          "label": "Photograph for a small account",
+          "value": "Self-attested photograph from the customer",
+          "appliesTo": "Small account",
+          "verified": true,
+          "source": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "unverified": [
+        {
+          "id": "bankPhotoDetails",
+          "label": "Photograph size, background, format, colour and number of copies",
+          "value": null,
+          "verified": false,
+          "status": "Not verified",
+          "affectsOverall": true,
+          "note": "The RBI Master Direction does not specify these details, and individual banks set their own requirements. Check with your bank before opening the account.",
+          "source": null,
+          "checkedOn": "2026-12-17"
+        }
+      ]
     }
   }
 }

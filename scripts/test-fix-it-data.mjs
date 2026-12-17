@@ -13,6 +13,16 @@ const tasks = JSON.parse(read('../src/data/tasks.json'))
 
 const PROBLEM_TYPES = ['missing', 'expired', 'mismatch', 'poor_quality']
 const TODO = 'TODO: verify'
+const PAN_VERIFIED_WHERE_TO_GO_DOCS = new Set([
+  'correctionProof-proof-supporting-the-correction',
+  'existingPan',
+  'guardianDocs',
+  'nriAddressProof',
+  'photographs',
+  'podb',
+  'poi',
+  'signature',
+])
 
 let failures = 0
 
@@ -88,7 +98,13 @@ run('Every problem type is complete for every document', () => {
       for (const step of problem.steps) {
         assert.ok(typeof step === 'string' && step.trim().length > 0, `${doc.id}.${type} step`)
       }
-      assert.equal(problem.whereToGo, TODO, `${doc.id}.${type} whereToGo`)
+      assert.ok(
+        problem.whereToGo === TODO ||
+          (PAN_VERIFIED_WHERE_TO_GO_DOCS.has(doc.id) &&
+            typeof problem.whereToGo === 'string' &&
+            problem.whereToGo.trim().length > 0),
+        `${doc.id}.${type} whereToGo`,
+      )
       assert.ok(Array.isArray(problem.documentsNeeded), `${doc.id}.${type} documentsNeeded`)
       assert.ok(isHttpsOrTodo(problem.officialLink), `${doc.id}.${type} officialLink`)
       assert.ok(problem.sourceNote && problem.sourceNote.trim().length > 0)
@@ -105,7 +121,11 @@ run('No fees, offices or extra links are invented', () => {
   // dedicated source-matching test below checks that for all recorded text.
   for (const doc of data.documents) {
     for (const type of PROBLEM_TYPES) {
-      assert.equal(doc.problems[type].whereToGo, TODO)
+      if (PAN_VERIFIED_WHERE_TO_GO_DOCS.has(doc.id)) {
+        assert.notEqual(doc.problems[type].whereToGo, TODO, `${doc.id}.${type} whereToGo`)
+      } else {
+        assert.equal(doc.problems[type].whereToGo, TODO, `${doc.id}.${type} whereToGo`)
+      }
     }
   }
 })

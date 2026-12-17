@@ -172,7 +172,7 @@ run('getFixSteps returns recorded fix details for a known issue', () => {
   assert.ok(steps.reason.length > 0)
   assert.ok(Array.isArray(steps.steps) && steps.steps.length > 0)
   assert.ok(steps.officialLink.startsWith('https://'))
-  assert.equal(steps.whereToGo, 'TODO: verify')
+  assert.ok(steps.whereToGo.length > 0 && steps.whereToGo !== 'TODO: verify')
 })
 
 run('getFixSteps returns a safe message for unknown issues and never mutates data', () => {

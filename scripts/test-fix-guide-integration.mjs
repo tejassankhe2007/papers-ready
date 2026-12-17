@@ -81,8 +81,8 @@ run('Fix-It Guide files never touch storage, cookies, network or URL params', ()
 
 run('Fix-It Guide route and navigation links exist', () => {
   const app = read('../src/App.jsx')
-  assert.match(app, /import FixGuide from '\.\/pages\/FixGuide\.jsx'/)
-  assert.match(app, /<Route path="fix-guide" element=\{<FixGuide \/>} \/>/)
+  assert.match(app, /import FixItGuide from '\.\/pages\/FixItGuide\.jsx'/)
+  assert.match(app, /<Route path="fix-guide" element=\{<FixItGuide \/>} \/>/)
 
   const navbar = read('../src/components/Navbar.jsx')
   assert.match(navbar, /to: '\/fix-guide', label: 'common\.fixGuide'/)

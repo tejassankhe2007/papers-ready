@@ -1,0 +1,438 @@
+{
+  "id": "ews-certificate",
+  "name": "EWS Certificate (Maharashtra)",
+  "nameHi": "ईडब्ल्यूएस प्रमाणपत्र (महाराष्ट्र)",
+  "icon": "ScrollText",
+  "category": "certificates",
+  "description": "Maharashtra: eligibility, documents and process for an Economically Weaker Section (EWS) certificate.",
+  "descriptionHi": "महाराष्ट्र: आर्थिक रूप से कमज़ोर वर्ग (EWS) प्रमाणपत्र के लिए पात्रता, दस्तावेज़ और प्रक्रिया।",
+  "officialLink": "https://aaplesarkar.mahaonline.gov.in/en/",
+  "whereToApply": "For Maharashtra residents. The Mumbai City Collectorate FAQ describes applying online through Aaple Sarkar or offline at the Tehsil, Setu centre or CSC, and the 2019 state GR names the Tehsildar as the competent authority. The exact online EWS service page or ServiceId on Aaple Sarkar could not be confirmed in the portal lists checked — TODO: verify on the live portal or with the Tehsil before applying online. State and central EWS certificates use different formats and criteria; confirm which certificate the authority asking for accepts.",
+  "fee": {
+    "summary": "TODO: verify. The official sources checked for this draft do not clearly list an EWS application fee. Confirm the current fee at the Tehsil, Setu centre, CSC or in the live Aaple Sarkar flow before paying.",
+    "note": "Do not pay any unofficial website or agent. Use only the official counter receipt or the official Aaple Sarkar payment flow.",
+    "source": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+  },
+  "processingTime": {
+    "summary": "The Maharashtra GR dated 12 February 2019 requires the competent authority to issue the EWS eligibility certificate within one month (30 days) of receiving the application with the required documents. The Mumbai City Collectorate FAQ states 15–30 days, and the Chandrapur Setu Branch table lists 15 days.",
+    "note": "These are notified or listed timelines, not a guarantee for every case. Follow up with the Tehsil office handling your application.",
+    "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+  },
+  "validity": {
+    "summary": "The EWS certificate is issued on the basis of the previous financial year's income and assets. The Maharashtra GR dated 31 May 2021 treats its acceptability period as up to that financial year, and the certificate format provides for a validity year.",
+    "note": "The Mumbai City Collectorate FAQ says the certificate is usually valid for 1 year or for the admission/job year. Where a selection process has multiple stages or continues into the next financial year, the 31 May 2021 GR requires the advertisement to clearly state the certificate's validity date. Confirm the validity accepted by the authority asking for the certificate.",
+    "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032855.pdf"
+  },
+  "help": {
+    "intro": "Use the official Aaple Sarkar portal, the Mumbai City Collectorate EWS FAQ and your Tehsil office for current document lists, application tracking and help. Papers Ready cannot review applications or check status.",
+    "channels": [
+      {
+        "label": "Aaple Sarkar portal",
+        "detail": "Official Maharashtra services portal; check the current EWS route, document list and application status. The exact EWS online service page or ServiceId is not confirmed in this draft — TODO: verify.",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/"
+      },
+      {
+        "label": "Mumbai City Collectorate: FAQ for EWS Certificate",
+        "detail": "Official FAQ listing eligibility conditions, documents, the 15–30 day timeline and validity guidance.",
+        "url": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+      },
+      {
+        "label": "24 x 7 Citizen Call Centre",
+        "value": "1800 120 8040 (toll-free)",
+        "detail": "Aaple Sarkar call centre number also listed on the Mumbai City Collectorate EWS FAQ.",
+        "url": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/",
+        "phone": "18001208040"
+      }
+    ],
+    "note": "Papers Ready is independent and is not connected to Aaple Sarkar or any government office. Do not share your application details or personal documents with anyone claiming to represent Papers Ready."
+  },
+  "lastVerified": "2026-12-17",
+  "prerequisites": [
+    "Confirm whether the authority, college or employer asking for the certificate accepts a Maharashtra state EWS certificate or requires the central government format, because the formats and criteria differ.",
+    "Check the eligibility conditions: the applicant's family should be from the unreserved/open category (not covered by SC/ST/VJNT/SBC/OBC reservation), family income should be below ₹8 lakh for the relevant financial year, and the family should satisfy the applicable Maharashtra residence and asset conditions.",
+    "The state GR dated 31 May 2021 allows SEBC candidates to claim the EWS benefit if they are otherwise eligible, while the Mumbai City Collectorate FAQ says EWS is for the general category only. If the applicant belongs to SEBC or any reserved category, confirm eligibility with the issuing authority before applying.",
+    "Keep family details ready — parents, spouse, children below 18 and siblings below 18 — with their income sources and, where applicable, land or property details, because the Annexure-ब form asks for these.",
+    "Arrange identity, address, age, income and, if applicable, migration and property evidence, plus the Annexure-ड self-declaration, before applying.",
+    "For a central government EWS certificate, check the central Department of Personnel and Training criteria and format, including the asset limits, with the issuing authority."
+  ],
+  "steps": {
+    "online": [
+      "TODO: verify the exact EWS service link or ServiceId on the official Aaple Sarkar portal before starting an online application; it was not found in the portal service lists checked for this draft.",
+      "Once the EWS service is located on Aaple Sarkar, read the live document list and fill the application details as prompted, including family, income, occupation and property information where asked.",
+      "Upload the required documents for your case: identity and address proof, age proof, applicable income proof, the Annexure-ड self-declaration, photograph, and any conditional migration or property documents.",
+      "Submit the application and save the application ID or acknowledgement for tracking.",
+      "Follow up with the Tehsil office if the portal asks for verification or additional documents, and collect or download the certificate once it is issued."
+    ],
+    "offline": [
+      "Use the prescribed application form in Annexure-ब of the Maharashtra GR dated 12 February 2019 (or the form supplied by the Tehsil, Setu centre or CSC) and fill the applicant, family and income details.",
+      "Sign the self-declaration in Annexure-ड; if the applicant is illiterate, the parent or guardian signature is provided as shown in the form.",
+      "Attach the applicable Annexure-क documents — identity, address, age, income proof and migration proof if migrated — plus the photograph and any additional documents requested.",
+      "Submit the application at the Tehsil office, Setu centre or CSC as directed; confirm the current submission counter or authorised Aaple Sarkar Kendra before visiting.",
+      "Keep the acknowledgement or receipt and follow up with the Tehsildar's office for issue of the certificate."
+    ]
+  },
+  "questions": [
+    {
+      "id": "purpose",
+      "label": "Is the certificate for Maharashtra state services/admissions or for central government services/admissions?",
+      "labelHi": "क्या यह प्रमाणपत्र महाराष्ट्र राज्य की सेवाओं/शैक्षणिक प्रवेश के लिए है या केंद्र सरकार की सेवाओं/प्रवेश के लिए?",
+      "options": [
+        {
+          "value": "state",
+          "label": "Maharashtra state service or educational admission",
+          "labelHi": "महाराष्ट्र राज्य सेवा या शैक्षणिक प्रवेश"
+        },
+        {
+          "value": "central",
+          "label": "Central government service or central educational institution",
+          "labelHi": "केंद्र सरकार की सेवा या केंद्रीय शैक्षणिक संस्थान"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "migrated",
+      "label": "Has the applicant migrated from another state and settled in Maharashtra?",
+      "labelHi": "क्या आवेदक किसी अन्य राज्य से आकर महाराष्ट्र में बसा है?",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes",
+          "labelHi": "हाँ"
+        },
+        {
+          "value": "no",
+          "label": "No",
+          "labelHi": "नहीं"
+        }
+      ]
+    },
+    {
+      "id": "familyProperty",
+      "label": "Does the applicant's family own agricultural land, a residential flat or a residential plot?",
+      "labelHi": "क्या आवेदक के परिवार के पास कृषि भूमि, आवासीय फ्लैट या आवासीय प्लॉट है?",
+      "options": [
+        {
+          "value": "yes",
+          "label": "Yes",
+          "labelHi": "हाँ"
+        },
+        {
+          "value": "no",
+          "label": "No",
+          "labelHi": "नहीं"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "domicileProof",
+      "label": "Is proof available showing Maharashtra residence of the applicant or family on or before 13 October 1967?",
+      "labelHi": "क्या आवेदक या परिवार के 13 अक्टूबर 1967 को या उससे पहले महाराष्ट्र में निवास का प्रमाण उपलब्ध है?",
+      "options": [
+        {
+          "value": "available",
+          "label": "Yes, available",
+          "labelHi": "हाँ, उपलब्ध है"
+        },
+        {
+          "value": "notAvailable",
+          "label": "No, not available",
+          "labelHi": "नहीं, उपलब्ध नहीं है"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "category",
+      "label": "Is the applicant from the unreserved/open category?",
+      "labelHi": "क्या आवेदक अनारक्षित/खुली श्रेणी का है?",
+      "options": [
+        {
+          "value": "open",
+          "label": "Yes, open/unreserved category",
+          "labelHi": "हाँ, खुली/अनारक्षित श्रेणी"
+        },
+        {
+          "value": "reserved",
+          "label": "Belongs to a reserved category",
+          "labelHi": "आरक्षित श्रेणी से संबंधित है"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "identityProof",
+      "name": "One accepted proof of identity",
+      "nameHi": "स्वीकृत पहचान प्रमाण में से एक",
+      "requirement": "either-or",
+      "why": "Annexure-क of the GR dated 12 February 2019 requires any one identity proof from the listed options.",
+      "alternatives": [
+        "Voter ID card",
+        "Aadhaar card",
+        "Passport",
+        "Driving licence",
+        "Government or semi-government identity card",
+        "PAN card",
+        "MGNREGA job card"
+      ],
+      "ifMissing": "Choose another document from the Annexure-क identity list and confirm it with the Tehsil office.",
+      "showIf": {},
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+    },
+    {
+      "id": "addressProof",
+      "name": "One accepted proof of address",
+      "nameHi": "स्वीकृत पते के प्रमाण में से एक",
+      "requirement": "either-or",
+      "why": "Annexure-क of the GR dated 12 February 2019 requires any one address proof from the listed options.",
+      "alternatives": [
+        "Voter list proof",
+        "Water or house tax receipt",
+        "Extract of 7/12 and 8-A",
+        "Electricity bill",
+        "Telephone bill",
+        "Passport",
+        "Aadhaar card"
+      ],
+      "ifMissing": "Choose another document from the Annexure-क address list and confirm it with the Tehsil office.",
+      "showIf": {},
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+    },
+    {
+      "id": "ageProof",
+      "name": "Age proof",
+      "nameHi": "आयु का प्रमाण",
+      "requirement": "either-or",
+      "why": "Annexure-क of the GR dated 12 February 2019 requires a birth certificate or a school leaving certificate with date of birth; if neither is available, one of the listed alternative school documents is required.",
+      "alternatives": [
+        "Birth certificate",
+        "School leaving certificate with date of birth",
+        "If neither is available: primary school admission extract",
+        "If neither is available: bonafide certificate",
+        "If neither is available: school leaving certificate"
+      ],
+      "ifMissing": "Arrange one of the age proof options listed in Annexure-क and confirm the accepted alternative with the Tehsil office.",
+      "showIf": {},
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+    },
+    {
+      "id": "incomeProof",
+      "name": "Income proof for the relevant financial year",
+      "nameHi": "संबंधित आर्थिक वर्ष का आय प्रमाण",
+      "requirement": "mandatory",
+      "why": "Annexure-क of the GR dated 12 February 2019 requires the income proof options that apply to each income source in the family; provide all that apply.",
+      "alternatives": [
+        "Salary: Form 16 of the family member employed in government or private service",
+        "Business: annual income tax return and goods and services tax returns or evidence",
+        "Land: 7/12 and 8-A extract and Talathi report for the applicant or family member owning land",
+        "Pension: pension payment order or statement and income certificate",
+        "Other income: proof with details for income from other sources such as investments or dividends"
+      ],
+      "ifMissing": "Arrange the income proof that applies to each earning source in the family; the 2019 GR says the competent authority may verify documents if there is doubt.",
+      "showIf": {},
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+    },
+    {
+      "id": "selfDeclaration",
+      "name": "Self-declaration in Annexure-ड",
+      "nameHi": "अनुलग्नक-ड में स्व-घोषणा",
+      "requirement": "mandatory",
+      "why": "Annexure-क and Annexure-ड of the GR dated 12 February 2019 require a signed self-declaration listing the family's income from all sources and declaring EWS eligibility.",
+      "alternatives": [
+        "Self-declaration in the Annexure-ड format with total family income from all sources"
+      ],
+      "ifMissing": "Use the Annexure-ड format in the 12 February 2019 GR or get the accepted format from the Tehsil office, Setu centre or CSC.",
+      "showIf": {},
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+    },
+    {
+      "id": "photograph",
+      "name": "Passport-size photograph",
+      "nameHi": "पासपोर्ट साइज़ फोटो",
+      "requirement": "mandatory",
+      "why": "The Annexure-ब application form provides space for a photograph, and the Mumbai City Collectorate FAQ lists a passport-size photo.",
+      "alternatives": [
+        "Passport-size photograph (the Chandrapur Setu Branch table lists 2 photos; confirm the current number at your centre)"
+      ],
+      "ifMissing": "Get passport-size photographs clicked before visiting the Tehsil office, Setu centre or CSC.",
+      "showIf": {},
+      "source": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+    },
+    {
+      "id": "migrationProof",
+      "name": "Two proofs of migration and settlement in Maharashtra",
+      "nameHi": "महाराष्ट्र में स्थानांतरित होकर बसने के दो प्रमाण",
+      "requirement": "either-or",
+      "why": "Annexure-क of the GR dated 12 February 2019 requires any two of the listed documents for a person who has migrated from another state and settled in Maharashtra.",
+      "alternatives": [
+        "School leaving certificate",
+        "Electricity bill",
+        "Rent agreement or rent receipt",
+        "Telephone bill",
+        "Driving licence",
+        "Receipt of any fee or tax paid to a government office, municipal corporation, municipal council or gram panchayat"
+      ],
+      "ifMissing": "Arrange any two documents from the Annexure-क migration list and confirm them with the Tehsil office.",
+      "showIf": {
+        "migrated": "yes"
+      },
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+    },
+    {
+      "id": "residence1967Proof",
+      "name": "Proof of Maharashtra residence on or before 13 October 1967",
+      "nameHi": "13 अक्टूबर 1967 को या उससे पहले महाराष्ट्र में निवास का प्रमाण",
+      "requirement": "mandatory",
+      "why": "The GR dated 12 February 2019 requires the person or family to be a Maharashtra resident on or before 13 October 1967, and the Chandrapur Setu Branch table lists proof documents for this condition.",
+      "alternatives": [
+        "P1 extract or authority register record",
+        "Village form 8 record",
+        "Kotwal register record",
+        "Other proof accepted by the Tehsil office for Maharashtra residence on or before 13 October 1967"
+      ],
+      "ifMissing": "Ask the Tehsil office which record is accepted to establish Maharashtra residence on or before 13 October 1967; do not guess.",
+      "showIf": {
+        "domicileProof": "available"
+      },
+      "source": "https://chanda.nic.in/en/setu-branch/"
+    },
+    {
+      "id": "propertyDocuments",
+      "name": "Property or land ownership documents",
+      "nameHi": "परिवार के स्वामित्व वाली संपत्ति/भूमि के दस्तावेज़",
+      "requirement": "mandatory",
+      "why": "The Mumbai City Collectorate FAQ lists a property certificate among EWS documents, and Annexure-क requires 7/12 and 8-A with a Talathi report where the applicant or family member owns land.",
+      "alternatives": [
+        "7/12 and 8-A extract with Talathi report (for agricultural land)",
+        "Property tax receipt or property certificate (for a residential flat or plot)"
+      ],
+      "ifMissing": "Collect the document for the property the family owns, or ask the Tehsil office what proof it accepts for that property.",
+      "showIf": {
+        "familyProperty": "yes"
+      },
+      "source": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+    },
+    {
+      "id": "incomeCertificate",
+      "name": "Income certificate from the Tehsildar (if asked)",
+      "nameHi": "तहसीलदार का आय प्रमाणपत्र (यदि आवश्यक हो)",
+      "requirement": "optional",
+      "why": "The Mumbai City Collectorate FAQ lists a Tehsildar income certificate among the documents for an EWS certificate; confirm whether the Tehsil office asks for it in addition to the Annexure-क income proof.",
+      "alternatives": [
+        "Income certificate issued by the Tehsildar for the relevant financial year"
+      ],
+      "ifMissing": "Ask the Tehsil office whether an income certificate is required in addition to the Annexure-क income proof.",
+      "showIf": {},
+      "source": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+    },
+    {
+      "id": "residenceProofFaq",
+      "name": "Residence proof listed in the Mumbai City Collectorate FAQ",
+      "nameHi": "मुंबई शहर कलेक्टर FAQ में सूचीबद्ध निवास का प्रमाण",
+      "requirement": "optional",
+      "why": "The Mumbai City Collectorate FAQ lists a 15-year residence proof, or a domicile certificate, school record, rent document, electricity bill or voter proof, among EWS documents; confirm whether your office requires it along with the 1967 residence proof.",
+      "alternatives": [
+        "15-year residence proof",
+        "Domicile certificate",
+        "School record",
+        "Rent agreement or receipt",
+        "Electricity bill",
+        "Voter proof"
+      ],
+      "ifMissing": "Ask the Tehsil office or Setu centre which residence proof it accepts for your case.",
+      "showIf": {},
+      "source": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+    }
+  ],
+  "rejectionTips": [
+    {
+      "title": "Check the state vs central format and criteria first",
+      "fix": "The GR dated 28 July 2020 says the state and central EWS certificate formats differ: the state format is required for state government services and educational admissions, and a central-format certificate is not valid for state services. The GR dated 31 May 2021 says central government services and admissions require a certificate in the central format issued on the basis of central criteria. Confirm which certificate the authority asking for accepts.",
+      "source": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202007281617218507.pdf"
+    },
+    {
+      "title": "Confirm category eligibility before applying",
+      "fix": "The state GR provides the EWS reservation for candidates not covered by SC/ST/VJNT/SBC/OBC reservation. The 31 May 2021 GR allows SEBC candidates to claim the EWS benefit if otherwise eligible, while the Mumbai City Collectorate FAQ says EWS is for the general category only. If the applicant belongs to SEBC or any reserved category, confirm eligibility with the issuing authority first.",
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032855.pdf"
+    },
+    {
+      "title": "Match the income proof to the financial year and family income test",
+      "fix": "The GR dated 12 February 2019 requires the combined annual income of the family — the applicant, parents, spouse, children below 18 and siblings below 18 — from all sources for the financial year before the application to be below ₹8 lakh. The 31 May 2021 GR says the certificate is issued on the previous financial year's income and assets. Attach Form 16, income tax returns, 7/12 and 8-A with Talathi report, pension statement or other income proof as applicable, and keep the figures consistent.",
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+    },
+    {
+      "title": "Check the Maharashtra residence condition and its proof",
+      "fix": "The GR dated 12 February 2019 requires the applicant or family to be a Maharashtra resident on or before 13 October 1967, and the Chandrapur Setu Branch table lists proof of that residence. If you do not have such a record, ask the Tehsil office which accepted document can establish the condition before submitting the application.",
+      "source": "https://chanda.nic.in/en/setu-branch/"
+    },
+    {
+      "title": "Check the central EWS asset limits if applying for a central certificate",
+      "fix": "The central Department of Personnel and Training OM dated 31 January 2019 lists the asset limits for a central EWS certificate: 5 acres or more of agricultural land, a residential flat of 1,000 sq ft or more, a residential plot of 100 sq yards or more in notified municipalities, and a residential plot of 200 sq yards or more in areas other than notified municipalities. Property held by the family in different locations is clubbed. Confirm the current criteria and format with the issuing authority.",
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032849.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Aaple Sarkar: Maharashtra government services portal",
+      "url": "https://aaplesarkar.mahaonline.gov.in/en/",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Maharashtra Government Resolution dated 12 February 2019 on EWS reservation, with Annexure-ब application form, Annexure-क document list and Annexure-ड self-declaration",
+      "url": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Maharashtra Government Resolution dated 31 May 2021 on the state EWS certificate format, SEBC clarification and validity",
+      "url": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032855.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Maharashtra Government Resolution dated 28 July 2020 on the difference between state and central EWS certificate formats and criteria",
+      "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202007281617218507.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Central Department of Personnel and Training Office Memorandum dated 31 January 2019 on EWS criteria, asset limits and Annexure-I certificate format",
+      "url": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032849.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Mumbai City Collectorate: FAQ for EWS Certificate",
+      "url": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "District Chandrapur: Setu Branch service and document tables for EWS certificates",
+      "url": "https://chanda.nic.in/en/setu-branch/",
+      "checked": "2026-12-17"
+    }
+  ],
+  "unverified": [
+    "The application fee is not clearly listed in the official sources checked for this draft; confirm the current fee at the Tehsil office, Setu centre, CSC or in the live Aaple Sarkar flow before paying. (TODO: verify)",
+    "The exact online EWS service link or ServiceId on Aaple Sarkar was not found in the portal service lists checked; confirm the online route on the live portal or at the Tehsil office, Setu centre or CSC before applying online. (TODO: verify)",
+    "The state GR dated 12 February 2019 states income below ₹8 lakh and Maharashtra residence on or before 13 October 1967 as eligibility conditions, while the asset limits (agricultural land, residential flat and residential plot) are stated in the central DOPT OM and the Mumbai City Collectorate FAQ. Confirm which asset conditions the Tehsildar applies to a state or central EWS application.",
+    "The Mumbai City Collectorate FAQ states that one EWS certificate works for both centre and state purposes, while the GRs dated 28 July 2020 and 31 May 2021 say the state and central formats and criteria differ. Rely on the GRs and confirm the accepted format with the authority asking for the certificate.",
+    "The exact number of photographs and any district-specific additional documents can vary; the Chandrapur Setu Branch table lists 2 photos and additional records. Confirm the current list with your Tehsil office, Setu centre or CSC.",
+    "Confirm with the issuing authority whether any later state or central EWS GR or certificate format supersedes the 2019, 2020 and 2021 GRs and the 2019 DOPT OM used for this draft."
+  ]
+}

@@ -3301,5 +3301,1728 @@
     "unverified": [
       "Scholarship documents, income ceilings, category rules, deadlines and course eligibility differ across schemes and academic years. Use the selected scheme’s current official details as the final checklist."
     ]
+  },
+  {
+    "id": "non-creamy-layer-certificate",
+    "name": "Non-Creamy Layer Certificate (Maharashtra)",
+    "nameHi": "नॉन क्रिमीलेयर प्रमाणपत्र (महाराष्ट्र)",
+    "icon": "ScrollText",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1286",
+    "whereToApply": "Apply through Maharashtra Aaple Sarkar's Non-Creamy Layer Certificate service, or use an authorized Aaple Sarkar service centre as described on the portal. The designated officer is the Sub Divisional Officer; the first appellate authority is the Additional Collector and the second appellate authority is the Collector. Confirm the current route and document list on the live service page.",
+    "fee": {
+      "summary": "TODO: verify. The official Aaple Sarkar Non-Creamy Layer service page does not list an application fee. Confirm the current fee in the live portal or with the designated officer before paying.",
+      "note": "Do not pay any unofficial website or agent. Use only the official Aaple Sarkar payment flow or the authorized service centre receipt.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1286"
+    },
+    "processingTime": {
+      "summary": "The official Aaple Sarkar service page lists a 21-day time limit for the Non-Creamy Layer Certificate.",
+      "note": "This is the notified service timeline; it is not a guarantee for every case. Track the application on Aaple Sarkar using the Application ID.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1286"
+    },
+    "validity": {
+      "summary": "TODO: verify",
+      "note": "The official Aaple Sarkar service page does not state a fixed validity period. The official application form records a previous NCL certificate's “Valid till date”, and the certificate format in the 11 March 2024 GR leaves the validity period blank. Confirm the validity required for your purpose with the issuing authority.",
+      "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+    },
+    "help": {
+      "intro": "Use Maharashtra Aaple Sarkar for the current document list, application tracking and certificate verification. Papers Ready cannot review applications or check status.",
+      "channels": [
+        {
+          "label": "Aaple Sarkar: Non-Creamy Layer Certificate service page",
+          "detail": "Official document list, 21-day timeline, designated and appellate officers, application tracking and certificate verification.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1286"
+        },
+        {
+          "label": "24 x 7 Citizen Call Centre",
+          "value": "1800 120 8040 (toll-free)",
+          "detail": "Aaple Sarkar call centre number listed for queries about services on the portal under the Right to Services Act 2015.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1286",
+          "phone": "18001208040"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to Aaple Sarkar. Do not share your Application ID, barcode value or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-17",
+    "prerequisites": [
+      "Confirm that the authority, college or employer asking for the certificate accepts a Maharashtra Non-Creamy Layer Certificate for your category and purpose.",
+      "The official form asks for applicant, beneficiary, family occupation, income, land/property details and a self-declaration; keep these details ready before starting.",
+      "Arrange identity, address, caste and three-year income evidence as listed in the official form.",
+      "For a renewal, keep the previous NCL certificate number, place of issue and valid-till date ready."
+    ],
+    "steps": {
+      "online": [
+        "Open the Maharashtra Aaple Sarkar Non-Creamy Layer Certificate service page and check the current document list.",
+        "Start a new or renewal application and fill applicant, beneficiary, family occupation, income, land/property details and the self-declaration as prompted.",
+        "Upload the required documents for your case, including any conditional additional document listed in the official form.",
+        "Submit the application and save the Application ID; track the status on Aaple Sarkar using that Application ID.",
+        "After the certificate is issued, verify it on Aaple Sarkar using the 18-digit barcode value as described on the service page."
+      ],
+      "offline": [
+        "Download and print the official Application for Non-Creamy Layer Certificate (New/Renewal) form.",
+        "Fill the applicant, beneficiary, family occupation, income and land/property details, and sign the self-declaration.",
+        "Attach the mandatory documents and any additional documents applicable to the applicant's case.",
+        "Submit the form to the designated officer (Sub Divisional Officer); confirm the current submission counter or route with that office before visiting.",
+        "Keep the acknowledgement or reference details for tracking and follow-up."
+      ]
+    },
+    "questions": [
+      {
+        "id": "applicationType",
+        "label": "Are you applying for a new Non-Creamy Layer certificate or renewing an existing one?",
+        "labelHi": "क्या आप नया नॉन-क्रीमीलेयर प्रमाणपत्र बना रहे हैं या पुराना नवीनीकृत कर रहे हैं?",
+        "options": [
+          {
+            "value": "fresh",
+            "label": "New certificate",
+            "labelHi": "नया प्रमाणपत्र"
+          },
+          {
+            "value": "renewal",
+            "label": "Renewal",
+            "labelHi": "नवीनीकरण"
+          }
+        ]
+      },
+      {
+        "id": "marriedWoman",
+        "label": "Does the married-woman additional document requirement apply to the applicant?",
+        "labelHi": "क्या आवेदक पर विवाहित महिला वाली अतिरिक्त दस्तावेज़ आवश्यकता लागू होती है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      },
+      {
+        "id": "migrated",
+        "label": "Has the applicant migrated from another state or district?",
+        "labelHi": "क्या आवेदक किसी अन्य राज्य या जिले से आए हैं?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      },
+      {
+        "id": "fatherCasteProof",
+        "label": "Is proof of the father's caste available?",
+        "labelHi": "क्या पिता के जाति का प्रमाण उपलब्ध है?",
+        "options": [
+          {
+            "value": "available",
+            "label": "Yes, available",
+            "labelHi": "हाँ, उपलब्ध है"
+          },
+          {
+            "value": "notAvailable",
+            "label": "No, not available",
+            "labelHi": "नहीं, उपलब्ध नहीं है"
+          }
+        ]
+      },
+      {
+        "id": "muslimApplicant",
+        "label": "Does the Muslim-applicant additional document option apply?",
+        "labelHi": "क्या मुस्लिम आवेदक वाला अतिरिक्त दस्तावेज़ विकल्प लागू होता है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "identityProof",
+        "name": "One accepted proof of identity",
+        "nameHi": "स्वीकृत पहचान प्रमाण में से एक",
+        "requirement": "either-or",
+        "why": "Aaple Sarkar lists one identity proof as a required document.",
+        "alternatives": [
+          "PAN Card",
+          "Passport",
+          "Aadhaar Card",
+          "Voter ID Card",
+          "Driving License"
+        ],
+        "ifMissing": "Choose another document from the identity list on the live Aaple Sarkar service page.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1286"
+      },
+      {
+        "id": "addressProof",
+        "name": "One accepted proof of address",
+        "nameHi": "स्वीकृत पते के प्रमाण में से एक",
+        "requirement": "either-or",
+        "why": "Aaple Sarkar lists one address proof as a required document.",
+        "alternatives": [
+          "Passport",
+          "Water Bill",
+          "Ration Card",
+          "Aadhaar Card",
+          "Voter ID Card",
+          "Driving License",
+          "Electricity Bill",
+          "Property Tax Receipt",
+          "Extracts of 7/12 and 8 A / Rent Receipt"
+        ],
+        "ifMissing": "Choose another document from the address list on the live Aaple Sarkar service page.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1286"
+      },
+      {
+        "id": "casteProofSelf",
+        "name": "Proof of caste for self",
+        "nameHi": "स्वयं के जाति का प्रमाण",
+        "requirement": "either-or",
+        "why": "The official form lists proof of caste for self as a mandatory document.",
+        "alternatives": [
+          "School leaving certificate mentioning caste",
+          "Bonafide certificate mentioning caste issued by the school",
+          "Self-attested photocopy of a caste certificate",
+          "If uneducated, birth registration extract",
+          "Caste and residence certificate issued by Sarpanch, local police or Corporator"
+        ],
+        "ifMissing": "Use another option from the form's proof-of-caste-for-self list and confirm it with the designated officer.",
+        "showIf": {},
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "casteAffidavit",
+        "name": "Affidavit for caste",
+        "nameHi": "जाति के लिए शपथपत्र",
+        "requirement": "mandatory",
+        "why": "The official form lists an affidavit for caste as a mandatory document.",
+        "alternatives": [
+          "Use the caste affidavit format accepted by the live Aaple Sarkar service or the designated officer."
+        ],
+        "ifMissing": "Ask the designated officer or authorized service centre for the accepted affidavit format.",
+        "showIf": {},
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "incomeProof",
+        "name": "Income proof for the last three years",
+        "nameHi": "पिछले तीन वर्षों का आय प्रमाण",
+        "requirement": "either-or",
+        "why": "The official form lists income proof as a mandatory document, with different options for salaried/self-employed/business applicants, farmers or labourers, and an affidavit option.",
+        "alternatives": [
+          "Income tax return for the previous 3 financial years, if the applicant is salaried, self-employed or a businessman",
+          "Income certificate from the Tahsildar for 3 years, if the applicant is a farmer or labourer",
+          "Affidavit mentioning income for the last 3 years"
+        ],
+        "ifMissing": "Use one of the income-proof options accepted for the applicant's occupation and confirm it on the live service.",
+        "showIf": {},
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "previousNclDetails",
+        "name": "Previous NCL certificate details",
+        "nameHi": "पुराने NCL प्रमाणपत्र का विवरण",
+        "requirement": "mandatory",
+        "why": "The official form asks for the previous NCL certificate number, place of issue and valid-till date for a renewal application.",
+        "alternatives": [
+          "Keep the previous certificate number, place of issue and valid-till date ready for the renewal form."
+        ],
+        "ifMissing": "If the previous certificate details are not available, confirm with the designated officer what to enter for a renewal.",
+        "showIf": {
+          "applicationType": "renewal"
+        },
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "propertyTaxReceipt",
+        "name": "Property tax receipt",
+        "nameHi": "संपत्ति कर की रसीद",
+        "requirement": "optional",
+        "why": "The official form lists a property tax receipt as an additional document to be produced as applicable.",
+        "alternatives": [
+          "Property tax receipt, if applicable to the applicant's family property."
+        ],
+        "ifMissing": "Submit it only if it applies; confirm with the designated officer whether it is needed for the case.",
+        "showIf": {},
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "relativeCasteCertificate",
+        "name": "Relative's caste certificate",
+        "nameHi": "रिश्तेदार का जाति प्रमाणपत्र",
+        "requirement": "mandatory",
+        "why": "The official form says that if proof of the father's caste is not available, a relative's caste certificate and a genealogical affidavit with relationship details are required.",
+        "alternatives": [
+          "Caste certificate of a relative, to be submitted together with the genealogical affidavit."
+        ],
+        "ifMissing": "Contact the designated officer to confirm the accepted relative and caste record for the family.",
+        "showIf": {
+          "fatherCasteProof": "notAvailable"
+        },
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "genealogicalAffidavit",
+        "name": "Genealogical affidavit with relationship details",
+        "nameHi": "रिश्ते के विवरण सहित वंशावली शपथपत्र",
+        "requirement": "mandatory",
+        "why": "The official form requires this with a relative's caste certificate when proof of the father's caste is not available.",
+        "alternatives": [
+          "Affidavit giving details of the relation to the relative whose caste certificate is submitted."
+        ],
+        "ifMissing": "Ask the designated officer or authorized service centre for the accepted genealogical affidavit format.",
+        "showIf": {
+          "fatherCasteProof": "notAvailable"
+        },
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "migratedFatherCaste",
+        "name": "Father's caste certificate from the previous state or district",
+        "nameHi": "पिछले राज्य या जिले से पिता का जाति प्रमाणपत्र",
+        "requirement": "mandatory",
+        "why": "The official form requires the father's caste certificate issued by the competent authority in that state or district if the applicant migrated from another state or district.",
+        "alternatives": [
+          "Caste certificate of the applicant's father issued by the competent authority in the state or district from which the applicant migrated."
+        ],
+        "ifMissing": "Contact the competent authority in the previous state or district for the father's caste certificate.",
+        "showIf": {
+          "migrated": "yes"
+        },
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "casteBeforeMarriage",
+        "name": "Proof of caste before marriage",
+        "nameHi": "विवाह से पहले का जाति प्रमाण",
+        "requirement": "mandatory",
+        "why": "The official form requires a married woman applicant to provide proof of caste before marriage as prescribed in the form's proof-of-caste list.",
+        "alternatives": [
+          "School leaving certificate mentioning caste",
+          "Bonafide certificate mentioning caste issued by the school",
+          "Self-attested photocopy of a caste certificate",
+          "If uneducated, birth registration extract",
+          "Caste and residence certificate issued by Sarpanch, local police or Corporator"
+        ],
+        "ifMissing": "Use another option from the form's proof-of-caste list and confirm it with the designated officer.",
+        "showIf": {
+          "marriedWoman": "yes"
+        },
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "marriageProof",
+        "name": "Marriage registration certificate and gazette name-change notification",
+        "nameHi": "विवाह पंजीकरण प्रमाणपत्र और राजपत्र में नाम परिवर्तन अधिसूचना",
+        "requirement": "mandatory",
+        "why": "The official form lists proof of marriage, including the marriage registration certificate and name-change notification in the gazette, for married women applicants.",
+        "alternatives": [
+          "Marriage registration certificate and name-change notification in the gazette."
+        ],
+        "ifMissing": "Contact the designated officer to confirm the accepted marriage and name-change proof for the case.",
+        "showIf": {
+          "marriedWoman": "yes"
+        },
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "muslimCasteEvidence",
+        "name": "Muslim-applicant caste evidence",
+        "nameHi": "मुस्लिम आवेदक के लिए जाति प्रमाण",
+        "requirement": "either-or",
+        "why": "The official form says a Muslim applicant may submit either the listed Tahsildar investigation report or a caste certificate issued by a registered Muslim Society.",
+        "alternatives": [
+          "Investigation report of the Tahsildar, if the father's caste certificate is not available",
+          "Caste certificate issued by a registered Muslim Society"
+        ],
+        "ifMissing": "Use either option listed in the official form if this additional document applies.",
+        "showIf": {
+          "muslimApplicant": "yes"
+        },
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "id": "relativeCutoffProof",
+        "name": "Caste proof for an applicant or relative born on or before 13/10/1967 (OBC/SBC), if applicable",
+        "nameHi": "13/10/1967 को या उससे पहले जन्मे आवेदक या रिश्तेदार का जाति प्रमाण (OBC/SBC), यदि लागू हो",
+        "requirement": "optional",
+        "why": "The official form lists proof of caste of a relative, or the applicant, born on or before 13/10/1967 for OBC/SBC as an additional document to be produced as applicable.",
+        "alternatives": [
+          "School leaving certificate",
+          "Birth or death extract",
+          "Extract of the first page of the service book, if in government service",
+          "Document certifying caste issued by the Department of Social Justice"
+        ],
+        "ifMissing": "Submit it only if applicable; confirm with the designated officer whether this record is needed for the case.",
+        "showIf": {},
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Use a document from the live identity and address lists",
+        "fix": "Aaple Sarkar lists specific identity and address proofs. Upload one accepted document from each list and keep the name and address details consistent with the application.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1286"
+      },
+      {
+        "title": "Match the income proof to the three-year requirement",
+        "fix": "The official form asks for three years of income evidence: income tax returns for the previous 3 financial years for salaried/self-employed/business applicants, a Tahsildar income certificate for 3 years for farmers or labourers, or an affidavit mentioning income for the last 3 years.",
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "title": "Include both self caste proof and the caste affidavit",
+        "fix": "The form lists proof of caste for self and an affidavit for caste as separate mandatory documents. Do not submit only one of them.",
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      },
+      {
+        "title": "Add the conditional documents that apply to your case",
+        "fix": "The form lists additional documents for property tax, a relative's caste certificate and genealogical affidavit, migration, married women, Muslim applicants, and relatives born on or before 13/10/1967 (OBC/SBC). Check each condition before submitting.",
+        "source": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aaple Sarkar: Non-Creamy Layer Certificate live service page",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1286",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Maharashtra Revenue Department: Application for Non-Creamy Layer Certificate form",
+        "url": "https://revenue.mahaonline.gov.in/Site/Common/Documents/Downloads/Application%20for%20Non-Creamy%20Layer%20Certificate%20v0.1.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Aaple Sarkar: services available online and notified timelines",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/CitizenServices_RTS",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Maharashtra Government Resolution dated 11 March 2024 on NCL certificates for SEBC reservation",
+        "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202403111441579707.pdf",
+        "checked": "2026-12-17"
+      }
+    ],
+    "unverified": [
+      "The application fee is not listed on the official Aaple Sarkar Non-Creamy Layer service page checked for this draft; confirm the current fee before paying.",
+      "A fixed statewide validity period is not stated on the official service page or form; the 2024 GR certificate format leaves the period blank. Confirm the validity required for your purpose with the issuing authority.",
+      "The live Aaple Sarkar upload slots and the designated officer decide which conditional additional documents apply to a particular application.",
+      "Confirm the current offline submission counter or authorized service-centre route with the designated officer before visiting."
+    ]
+  },
+    {
+    "id": "ews-certificate",
+    "name": "EWS Certificate (Maharashtra)",
+    "nameHi": "ईडब्ल्यूएस प्रमाणपत्र (महाराष्ट्र)",
+    "icon": "ScrollText",
+    "category": "certificates",
+    "description": "Maharashtra: eligibility, documents and process for an Economically Weaker Section (EWS) certificate.",
+    "descriptionHi": "महाराष्ट्र: आर्थिक रूप से कमज़ोर वर्ग (EWS) प्रमाणपत्र के लिए पात्रता, दस्तावेज़ और प्रक्रिया।",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/en/",
+    "whereToApply": "For Maharashtra residents. The Mumbai City Collectorate FAQ describes applying online through Aaple Sarkar or offline at the Tehsil, Setu centre or CSC, and the 2019 state GR names the Tehsildar as the competent authority. The exact online EWS service page or ServiceId on Aaple Sarkar could not be confirmed in the portal lists checked — TODO: verify on the live portal or with the Tehsil before applying online. State and central EWS certificates use different formats and criteria; confirm which certificate the authority asking for accepts.",
+    "fee": {
+      "summary": "TODO: verify. The official sources checked for this draft do not clearly list an EWS application fee. Confirm the current fee at the Tehsil, Setu centre, CSC or in the live Aaple Sarkar flow before paying.",
+      "note": "Do not pay any unofficial website or agent. Use only the official counter receipt or the official Aaple Sarkar payment flow.",
+      "source": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+    },
+    "processingTime": {
+      "summary": "The Maharashtra GR dated 12 February 2019 requires the competent authority to issue the EWS eligibility certificate within one month (30 days) of receiving the application with the required documents. The Mumbai City Collectorate FAQ states 15–30 days, and the Chandrapur Setu Branch table lists 15 days.",
+      "note": "These are notified or listed timelines, not a guarantee for every case. Follow up with the Tehsil office handling your application.",
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+    },
+    "validity": {
+      "summary": "The EWS certificate is issued on the basis of the previous financial year's income and assets. The Maharashtra GR dated 31 May 2021 treats its acceptability period as up to that financial year, and the certificate format provides for a validity year.",
+      "note": "The Mumbai City Collectorate FAQ says the certificate is usually valid for 1 year or for the admission/job year. Where a selection process has multiple stages or continues into the next financial year, the 31 May 2021 GR requires the advertisement to clearly state the certificate's validity date. Confirm the validity accepted by the authority asking for the certificate.",
+      "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032855.pdf"
+    },
+    "help": {
+      "intro": "Use the official Aaple Sarkar portal, the Mumbai City Collectorate EWS FAQ and your Tehsil office for current document lists, application tracking and help. Papers Ready cannot review applications or check status.",
+      "channels": [
+        {
+          "label": "Aaple Sarkar portal",
+          "detail": "Official Maharashtra services portal; check the current EWS route, document list and application status. The exact EWS online service page or ServiceId is not confirmed in this draft — TODO: verify.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/"
+        },
+        {
+          "label": "Mumbai City Collectorate: FAQ for EWS Certificate",
+          "detail": "Official FAQ listing eligibility conditions, documents, the 15–30 day timeline and validity guidance.",
+          "url": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+        },
+        {
+          "label": "24 x 7 Citizen Call Centre",
+          "value": "1800 120 8040 (toll-free)",
+          "detail": "Aaple Sarkar call centre number also listed on the Mumbai City Collectorate EWS FAQ.",
+          "url": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/",
+          "phone": "18001208040"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to Aaple Sarkar or any government office. Do not share your application details or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-17",
+    "prerequisites": [
+      "Confirm whether the authority, college or employer asking for the certificate accepts a Maharashtra state EWS certificate or requires the central government format, because the formats and criteria differ.",
+      "Check the eligibility conditions: the applicant's family should be from the unreserved/open category (not covered by SC/ST/VJNT/SBC/OBC reservation), family income should be below ₹8 lakh for the relevant financial year, and the family should satisfy the applicable Maharashtra residence and asset conditions.",
+      "The state GR dated 31 May 2021 allows SEBC candidates to claim the EWS benefit if they are otherwise eligible, while the Mumbai City Collectorate FAQ says EWS is for the general category only. If the applicant belongs to SEBC or any reserved category, confirm eligibility with the issuing authority before applying.",
+      "Keep family details ready — parents, spouse, children below 18 and siblings below 18 — with their income sources and, where applicable, land or property details, because the Annexure-ब form asks for these.",
+      "Arrange identity, address, age, income and, if applicable, migration and property evidence, plus the Annexure-ड self-declaration, before applying.",
+      "For a central government EWS certificate, check the central Department of Personnel and Training criteria and format, including the asset limits, with the issuing authority."
+    ],
+    "steps": {
+      "online": [
+        "TODO: verify the exact EWS service link or ServiceId on the official Aaple Sarkar portal before starting an online application; it was not found in the portal service lists checked for this draft.",
+        "Once the EWS service is located on Aaple Sarkar, read the live document list and fill the application details as prompted, including family, income, occupation and property information where asked.",
+        "Upload the required documents for your case: identity and address proof, age proof, applicable income proof, the Annexure-ड self-declaration, photograph, and any conditional migration or property documents.",
+        "Submit the application and save the application ID or acknowledgement for tracking.",
+        "Follow up with the Tehsil office if the portal asks for verification or additional documents, and collect or download the certificate once it is issued."
+      ],
+      "offline": [
+        "Use the prescribed application form in Annexure-ब of the Maharashtra GR dated 12 February 2019 (or the form supplied by the Tehsil, Setu centre or CSC) and fill the applicant, family and income details.",
+        "Sign the self-declaration in Annexure-ड; if the applicant is illiterate, the parent or guardian signature is provided as shown in the form.",
+        "Attach the applicable Annexure-क documents — identity, address, age, income proof and migration proof if migrated — plus the photograph and any additional documents requested.",
+        "Submit the application at the Tehsil office, Setu centre or CSC as directed; confirm the current submission counter or authorised Aaple Sarkar Kendra before visiting.",
+        "Keep the acknowledgement or receipt and follow up with the Tehsildar's office for issue of the certificate."
+      ]
+    },
+    "questions": [
+      {
+        "id": "purpose",
+        "label": "Is the certificate for Maharashtra state services/admissions or for central government services/admissions?",
+        "labelHi": "क्या यह प्रमाणपत्र महाराष्ट्र राज्य की सेवाओं/शैक्षणिक प्रवेश के लिए है या केंद्र सरकार की सेवाओं/प्रवेश के लिए?",
+        "options": [
+          {
+            "value": "state",
+            "label": "Maharashtra state service or educational admission",
+            "labelHi": "महाराष्ट्र राज्य सेवा या शैक्षणिक प्रवेश"
+          },
+          {
+            "value": "central",
+            "label": "Central government service or central educational institution",
+            "labelHi": "केंद्र सरकार की सेवा या केंद्रीय शैक्षणिक संस्थान"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "migrated",
+        "label": "Has the applicant migrated from another state and settled in Maharashtra?",
+        "labelHi": "क्या आवेदक किसी अन्य राज्य से आकर महाराष्ट्र में बसा है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      },
+      {
+        "id": "familyProperty",
+        "label": "Does the applicant's family own agricultural land, a residential flat or a residential plot?",
+        "labelHi": "क्या आवेदक के परिवार के पास कृषि भूमि, आवासीय फ्लैट या आवासीय प्लॉट है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "domicileProof",
+        "label": "Is proof available showing Maharashtra residence of the applicant or family on or before 13 October 1967?",
+        "labelHi": "क्या आवेदक या परिवार के 13 अक्टूबर 1967 को या उससे पहले महाराष्ट्र में निवास का प्रमाण उपलब्ध है?",
+        "options": [
+          {
+            "value": "available",
+            "label": "Yes, available",
+            "labelHi": "हाँ, उपलब्ध है"
+          },
+          {
+            "value": "notAvailable",
+            "label": "No, not available",
+            "labelHi": "नहीं, उपलब्ध नहीं है"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "category",
+        "label": "Is the applicant from the unreserved/open category?",
+        "labelHi": "क्या आवेदक अनारक्षित/खुली श्रेणी का है?",
+        "options": [
+          {
+            "value": "open",
+            "label": "Yes, open/unreserved category",
+            "labelHi": "हाँ, खुली/अनारक्षित श्रेणी"
+          },
+          {
+            "value": "reserved",
+            "label": "Belongs to a reserved category",
+            "labelHi": "आरक्षित श्रेणी से संबंधित है"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "identityProof",
+        "name": "One accepted proof of identity",
+        "nameHi": "स्वीकृत पहचान प्रमाण में से एक",
+        "requirement": "either-or",
+        "why": "Annexure-क of the GR dated 12 February 2019 requires any one identity proof from the listed options.",
+        "alternatives": [
+          "Voter ID card",
+          "Aadhaar card",
+          "Passport",
+          "Driving licence",
+          "Government or semi-government identity card",
+          "PAN card",
+          "MGNREGA job card"
+        ],
+        "ifMissing": "Choose another document from the Annexure-क identity list and confirm it with the Tehsil office.",
+        "showIf": {},
+        "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+      },
+      {
+        "id": "addressProof",
+        "name": "One accepted proof of address",
+        "nameHi": "स्वीकृत पते के प्रमाण में से एक",
+        "requirement": "either-or",
+        "why": "Annexure-क of the GR dated 12 February 2019 requires any one address proof from the listed options.",
+        "alternatives": [
+          "Voter list proof",
+          "Water or house tax receipt",
+          "Extract of 7/12 and 8-A",
+          "Electricity bill",
+          "Telephone bill",
+          "Passport",
+          "Aadhaar card"
+        ],
+        "ifMissing": "Choose another document from the Annexure-क address list and confirm it with the Tehsil office.",
+        "showIf": {},
+        "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+      },
+      {
+        "id": "ageProof",
+        "name": "Age proof",
+        "nameHi": "आयु का प्रमाण",
+        "requirement": "either-or",
+        "why": "Annexure-क of the GR dated 12 February 2019 requires a birth certificate or a school leaving certificate with date of birth; if neither is available, one of the listed alternative school documents is required.",
+        "alternatives": [
+          "Birth certificate",
+          "School leaving certificate with date of birth",
+          "If neither is available: primary school admission extract",
+          "If neither is available: bonafide certificate",
+          "If neither is available: school leaving certificate"
+        ],
+        "ifMissing": "Arrange one of the age proof options listed in Annexure-क and confirm the accepted alternative with the Tehsil office.",
+        "showIf": {},
+        "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+      },
+      {
+        "id": "incomeProof",
+        "name": "Income proof for the relevant financial year",
+        "nameHi": "संबंधित आर्थिक वर्ष का आय प्रमाण",
+        "requirement": "mandatory",
+        "why": "Annexure-क of the GR dated 12 February 2019 requires the income proof options that apply to each income source in the family; provide all that apply.",
+        "alternatives": [
+          "Salary: Form 16 of the family member employed in government or private service",
+          "Business: annual income tax return and goods and services tax returns or evidence",
+          "Land: 7/12 and 8-A extract and Talathi report for the applicant or family member owning land",
+          "Pension: pension payment order or statement and income certificate",
+          "Other income: proof with details for income from other sources such as investments or dividends"
+        ],
+        "ifMissing": "Arrange the income proof that applies to each earning source in the family; the 2019 GR says the competent authority may verify documents if there is doubt.",
+        "showIf": {},
+        "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+      },
+      {
+        "id": "selfDeclaration",
+        "name": "Self-declaration in Annexure-ड",
+        "nameHi": "अनुलग्नक-ड में स्व-घोषणा",
+        "requirement": "mandatory",
+        "why": "Annexure-क and Annexure-ड of the GR dated 12 February 2019 require a signed self-declaration listing the family's income from all sources and declaring EWS eligibility.",
+        "alternatives": [
+          "Self-declaration in the Annexure-ड format with total family income from all sources"
+        ],
+        "ifMissing": "Use the Annexure-ड format in the 12 February 2019 GR or get the accepted format from the Tehsil office, Setu centre or CSC.",
+        "showIf": {},
+        "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+      },
+      {
+        "id": "photograph",
+        "name": "Passport-size photograph",
+        "nameHi": "पासपोर्ट साइज़ फोटो",
+        "requirement": "mandatory",
+        "why": "The Annexure-ब application form provides space for a photograph, and the Mumbai City Collectorate FAQ lists a passport-size photo.",
+        "alternatives": [
+          "Passport-size photograph (the Chandrapur Setu Branch table lists 2 photos; confirm the current number at your centre)"
+        ],
+        "ifMissing": "Get passport-size photographs clicked before visiting the Tehsil office, Setu centre or CSC.",
+        "showIf": {},
+        "source": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+      },
+      {
+        "id": "migrationProof",
+        "name": "Two proofs of migration and settlement in Maharashtra",
+        "nameHi": "महाराष्ट्र में स्थानांतरित होकर बसने के दो प्रमाण",
+        "requirement": "either-or",
+        "why": "Annexure-क of the GR dated 12 February 2019 requires any two of the listed documents for a person who has migrated from another state and settled in Maharashtra.",
+        "alternatives": [
+          "School leaving certificate",
+          "Electricity bill",
+          "Rent agreement or rent receipt",
+          "Telephone bill",
+          "Driving licence",
+          "Receipt of any fee or tax paid to a government office, municipal corporation, municipal council or gram panchayat"
+        ],
+        "ifMissing": "Arrange any two documents from the Annexure-क migration list and confirm them with the Tehsil office.",
+        "showIf": {
+          "migrated": "yes"
+        },
+        "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+      },
+      {
+        "id": "residence1967Proof",
+        "name": "Proof of Maharashtra residence on or before 13 October 1967",
+        "nameHi": "13 अक्टूबर 1967 को या उससे पहले महाराष्ट्र में निवास का प्रमाण",
+        "requirement": "mandatory",
+        "why": "The GR dated 12 February 2019 requires the person or family to be a Maharashtra resident on or before 13 October 1967, and the Chandrapur Setu Branch table lists proof documents for this condition.",
+        "alternatives": [
+          "P1 extract or authority register record",
+          "Village form 8 record",
+          "Kotwal register record",
+          "Other proof accepted by the Tehsil office for Maharashtra residence on or before 13 October 1967"
+        ],
+        "ifMissing": "Ask the Tehsil office which record is accepted to establish Maharashtra residence on or before 13 October 1967; do not guess.",
+        "showIf": {
+          "domicileProof": "available"
+        },
+        "source": "https://chanda.nic.in/en/setu-branch/"
+      },
+      {
+        "id": "propertyDocuments",
+        "name": "Property or land ownership documents",
+        "nameHi": "परिवार के स्वामित्व वाली संपत्ति/भूमि के दस्तावेज़",
+        "requirement": "mandatory",
+        "why": "The Mumbai City Collectorate FAQ lists a property certificate among EWS documents, and Annexure-क requires 7/12 and 8-A with a Talathi report where the applicant or family member owns land.",
+        "alternatives": [
+          "7/12 and 8-A extract with Talathi report (for agricultural land)",
+          "Property tax receipt or property certificate (for a residential flat or plot)"
+        ],
+        "ifMissing": "Collect the document for the property the family owns, or ask the Tehsil office what proof it accepts for that property.",
+        "showIf": {
+          "familyProperty": "yes"
+        },
+        "source": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+      },
+      {
+        "id": "incomeCertificate",
+        "name": "Income certificate from the Tehsildar (if asked)",
+        "nameHi": "तहसीलदार का आय प्रमाणपत्र (यदि आवश्यक हो)",
+        "requirement": "optional",
+        "why": "The Mumbai City Collectorate FAQ lists a Tehsildar income certificate among the documents for an EWS certificate; confirm whether the Tehsil office asks for it in addition to the Annexure-क income proof.",
+        "alternatives": [
+          "Income certificate issued by the Tehsildar for the relevant financial year"
+        ],
+        "ifMissing": "Ask the Tehsil office whether an income certificate is required in addition to the Annexure-क income proof.",
+        "showIf": {},
+        "source": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+      },
+      {
+        "id": "residenceProofFaq",
+        "name": "Residence proof listed in the Mumbai City Collectorate FAQ",
+        "nameHi": "मुंबई शहर कलेक्टर FAQ में सूचीबद्ध निवास का प्रमाण",
+        "requirement": "optional",
+        "why": "The Mumbai City Collectorate FAQ lists a 15-year residence proof, or a domicile certificate, school record, rent document, electricity bill or voter proof, among EWS documents; confirm whether your office requires it along with the 1967 residence proof.",
+        "alternatives": [
+          "15-year residence proof",
+          "Domicile certificate",
+          "School record",
+          "Rent agreement or receipt",
+          "Electricity bill",
+          "Voter proof"
+        ],
+        "ifMissing": "Ask the Tehsil office or Setu centre which residence proof it accepts for your case.",
+        "showIf": {},
+        "source": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Check the state vs central format and criteria first",
+        "fix": "The GR dated 28 July 2020 says the state and central EWS certificate formats differ: the state format is required for state government services and educational admissions, and a central-format certificate is not valid for state services. The GR dated 31 May 2021 says central government services and admissions require a certificate in the central format issued on the basis of central criteria. Confirm which certificate the authority asking for accepts.",
+        "source": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202007281617218507.pdf"
+      },
+      {
+        "title": "Confirm category eligibility before applying",
+        "fix": "The state GR provides the EWS reservation for candidates not covered by SC/ST/VJNT/SBC/OBC reservation. The 31 May 2021 GR allows SEBC candidates to claim the EWS benefit if otherwise eligible, while the Mumbai City Collectorate FAQ says EWS is for the general category only. If the applicant belongs to SEBC or any reserved category, confirm eligibility with the issuing authority first.",
+        "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032855.pdf"
+      },
+      {
+        "title": "Match the income proof to the financial year and family income test",
+        "fix": "The GR dated 12 February 2019 requires the combined annual income of the family — the applicant, parents, spouse, children below 18 and siblings below 18 — from all sources for the financial year before the application to be below ₹8 lakh. The 31 May 2021 GR says the certificate is issued on the previous financial year's income and assets. Attach Form 16, income tax returns, 7/12 and 8-A with Talathi report, pension statement or other income proof as applicable, and keep the figures consistent.",
+        "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf"
+      },
+      {
+        "title": "Check the Maharashtra residence condition and its proof",
+        "fix": "The GR dated 12 February 2019 requires the applicant or family to be a Maharashtra resident on or before 13 October 1967, and the Chandrapur Setu Branch table lists proof of that residence. If you do not have such a record, ask the Tehsil office which accepted document can establish the condition before submitting the application.",
+        "source": "https://chanda.nic.in/en/setu-branch/"
+      },
+      {
+        "title": "Check the central EWS asset limits if applying for a central certificate",
+        "fix": "The central Department of Personnel and Training OM dated 31 January 2019 lists the asset limits for a central EWS certificate: 5 acres or more of agricultural land, a residential flat of 1,000 sq ft or more, a residential plot of 100 sq yards or more in notified municipalities, and a residential plot of 200 sq yards or more in areas other than notified municipalities. Property held by the family in different locations is clubbed. Confirm the current criteria and format with the issuing authority.",
+        "source": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032849.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aaple Sarkar: Maharashtra government services portal",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Maharashtra Government Resolution dated 12 February 2019 on EWS reservation, with Annexure-ब application form, Annexure-क document list and Annexure-ड self-declaration",
+        "url": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032876.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Maharashtra Government Resolution dated 31 May 2021 on the state EWS certificate format, SEBC clarification and validity",
+        "url": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032855.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Maharashtra Government Resolution dated 28 July 2020 on the difference between state and central EWS certificate formats and criteria",
+        "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202007281617218507.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Central Department of Personnel and Training Office Memorandum dated 31 January 2019 on EWS criteria, asset limits and Annexure-I certificate format",
+        "url": "https://cdn.s3waas.gov.in/s3fc221309746013ac554571fbd180e1c8/uploads/2025/03/2025032849.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Mumbai City Collectorate: FAQ for EWS Certificate",
+        "url": "https://mumbaicity.gov.in/en/faq-for-ews-certificate-2/",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "District Chandrapur: Setu Branch service and document tables for EWS certificates",
+        "url": "https://chanda.nic.in/en/setu-branch/",
+        "checked": "2026-12-17"
+      }
+    ],
+    "unverified": [
+      "The application fee is not clearly listed in the official sources checked for this draft; confirm the current fee at the Tehsil office, Setu centre, CSC or in the live Aaple Sarkar flow before paying. (TODO: verify)",
+      "The exact online EWS service link or ServiceId on Aaple Sarkar was not found in the portal service lists checked; confirm the online route on the live portal or at the Tehsil office, Setu centre or CSC before applying online. (TODO: verify)",
+      "The state GR dated 12 February 2019 states income below ₹8 lakh and Maharashtra residence on or before 13 October 1967 as eligibility conditions, while the asset limits (agricultural land, residential flat and residential plot) are stated in the central DOPT OM and the Mumbai City Collectorate FAQ. Confirm which asset conditions the Tehsildar applies to a state or central EWS application.",
+      "The Mumbai City Collectorate FAQ states that one EWS certificate works for both centre and state purposes, while the GRs dated 28 July 2020 and 31 May 2021 say the state and central formats and criteria differ. Rely on the GRs and confirm the accepted format with the authority asking for the certificate.",
+      "The exact number of photographs and any district-specific additional documents can vary; the Chandrapur Setu Branch table lists 2 photos and additional records. Confirm the current list with your Tehsil office, Setu centre or CSC.",
+      "Confirm with the issuing authority whether any later state or central EWS GR or certificate format supersedes the 2019, 2020 and 2021 GRs and the 2019 DOPT OM used for this draft."
+    ]
+  },
+  {
+    "id": "caste-validity-certificate",
+    "name": "Caste Validity Certificate (Maharashtra)",
+    "nameHi": "जाति वैधता प्रमाणपत्र (महाराष्ट्र)",
+    "icon": "ScrollText",
+    "category": "certificates",
+    "description": "Maharashtra: route, documents and process for a caste validity certificate, including the separate Scheduled Tribe e-Tribe process.",
+    "descriptionHi": "महाराष्ट्र: जाति वैधता प्रमाणपत्र के लिए मार्ग, दस्तावेज़ और प्रक्रिया, जिसमें अनुसूचित जनजाति की अलग ई-ट्राइब प्रक्रिया शामिल है।",
+    "officialLink": "https://cvc.barti.in/",
+    "whereToApply": "For non-ST categories — Scheduled Caste, Scheduled Caste converted to Buddhism, De-notified/Vimukta Jati, Nomadic Tribe, OBC, SBC and SEBC — apply to the district Caste Certificate Scrutiny Committee through BARTI's CCVIS portal (https://cvc.barti.in/). For Scheduled Tribe (ST) claims, apply separately to the ST Scrutiny Committee through the Tribal Development Department/TRTI e-Tribe Validity portal (https://etribevalidity.maharashtra.gov.in/); the CCVIS portal and the 25 November 2026 circular do not cover ST applications. The 25 November 2026 circular says non-ST applications are accepted only online and no printed hard copy need be submitted at the committee office. This is not the Aaple Sarkar caste certificate service; obtain the underlying caste certificate from the Competent Authority first if you do not have one.",
+    "fee": {
+      "summary": "Non-ST categories: the Social Justice and Special Assistance Department circular dated 25 November 2026 lists fees by purpose — Education ₹100; election to rural local bodies (Gram Panchayat, Panchayat Samiti, Zilla Parishad) ₹500; election to urban local bodies (Municipal Corporation, Municipal Council, Nagar Parishad, Nagar Panchayat) ₹1,000; Service ₹1,000; and Other (government scheme benefit or concession where the validity certificate is binding) ₹1,000. ST: the Scheduled Tribes Rules 2003 and the e-Tribe applicant manual checked do not state a Scrutiny Committee fee — confirm whether any later GR prescribes one (TODO: verify).",
+      "note": "Pay only through the official CCVIS payment gateway or the channel shown on the official portal. Do not pay unofficial websites or agents. Confirm the current fee for your purpose before paying.",
+      "source": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611251243237322.pdf"
+    },
+    "processingTime": {
+      "summary": "Non-ST categories: the 25 November 2026 circular says the committee aims to decide within 60 days and sends its decision by SMS, WhatsApp or email; if defects are not cured, reminders continue over the next two months and a final video-conference hearing opportunity is given in the fifth month, after which the case may be disposed. The 2012 Rules and CCVIS FAQ state a decision within three months, with an exceptional extension of up to two months. ST: the Scheduled Tribes Rules 2003 do not prescribe a fixed timeline for the Scrutiny Committee's decision; track the application on e-Tribe.",
+      "note": "These are official targets or limits, not guarantees for every case. Respond promptly to defect, verification, vigilance or hearing notices.",
+      "source": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611251243237322.pdf"
+    },
+    "validity": {
+      "summary": "No fixed expiry period is stated in the official Act, Rules, circular or portal guidance checked for this draft. A validity certificate verifies the caste certificate; do not assume it is valid 'for life' without confirming the requirement with the authority asking for it.",
+      "note": "Submission deadlines set by colleges or departments are separate from expiry. The 2026 Amendment Act allows suo motu review and cancellation/confiscation in specified circumstances, and a TRTI notice dated 15 December 2026 sets a 31 December 2026 deadline for pending ST validity proposals for vocational-course reserved seats. Confirm any deadline with the authority asking for the certificate.",
+      "source": "https://etribevalidity.maharashtra.gov.in/acts_rules_gr"
+    },
+    "help": {
+      "intro": "Use the official CCVIS or e-Tribe portals and the published helpdesks for current document lists, application tracking and certificate verification. Papers Ready cannot review applications or check status.",
+      "channels": [
+        {
+          "label": "BARTI CCVIS Helpdesk (non-ST categories)",
+          "value": "helpdesk@barti.in · 020-26333339 / 020-26333330 · WhatsApp 9404999452 (messaging only)",
+          "detail": "Technical and service support for non-ST caste validity applications, Monday to Friday 09:45 AM to 06:15 PM; closed on Saturdays, Sundays and public holidays. The Contact Us page also publishes the escalation matrix and district committee contacts.",
+          "url": "https://cvc.barti.in/home/pages/contact",
+          "phone": "02026333339"
+        },
+        {
+          "label": "BARTI CCVIS: Frequently Asked Questions",
+          "detail": "Official FAQ on validity purposes, document lists, timelines, digital signature validation and tracking.",
+          "url": "https://cvc.barti.in/home/pages/faqs"
+        },
+        {
+          "label": "TRTI e-Tribe Helpdesk (Scheduled Tribe applications)",
+          "value": "helpdesk@trti-maha.in · 020-26362071 / 020-26360026 · WhatsApp 9529152114",
+          "detail": "Contact details published by TRTI for e-Tribe validity applications; the Contact Us page lists the 17 ST Scrutiny Committees with jurisdictions, phone numbers and email addresses.",
+          "url": "https://etribevalidity.maharashtra.gov.in/contact_us",
+          "phone": "02026362071"
+        },
+        {
+          "label": "e-Tribe Validity: Help and User Instruction Manuals",
+          "detail": "Official applicant manual covering registration, application stages, upload specs, declaration and Submit & Lock.",
+          "url": "https://etribevalidity.maharashtra.gov.in/help"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to BARTI, TRTI, any Scrutiny Committee or any government office. Do not share your application details or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-17",
+    "prerequisites": [
+      "Confirm which route applies: non-ST categories (SC, SC converted to Buddhism, VJ-NT, OBC, SBC and SEBC) use the district Caste Certificate Scrutiny Committee through BARTI CCVIS, while Scheduled Tribe claims use the separate ST Scrutiny Committees through e-Tribe.",
+      "You need a caste certificate already issued by the Competent Authority; the validity certificate verifies that caste certificate. If you do not have one, first obtain the caste certificate through the applicable official route.",
+      "Confirm the exact purpose — Education, Service, Election (rural or urban local body) or Other — because the application form, certifier certificate, affidavit and fee depend on it.",
+      "For non-ST categories, arrange evidence of caste and residence from before the applicable deemed date (SC: 10 August 1950; VJ/NT: 21 November 1961; OBC/SBC/SEBC: 13 October 1967). A self-declaration may be allowed only if documentary proof is unavailable, and the committee may ask for additional proof.",
+      "For ST claims, arrange the ST certificate, Form F or tribal/caste development affidavit, recommendation letter, Aadhaar, applicant age proof, paternal family proof of tribe before 6 September 1950, supporting ST claim proof, and photographs/signatures in the portal format.",
+      "Check migration before applying: the proviso to Rule 14 of the 2012 Rules says out-of-state or migrant caste certificates are not verified by the non-ST committee; ST migrants should confirm Form C1/Form C and the correct ST Scrutiny Committee jurisdiction under Rule 5 of the Scheduled Tribes Rules 2003.",
+      "Keep originals and clear scanned copies ready. Non-ST uploads are PDF up to 2 MB per document with photo/signature images in JPG/JPEG up to 50 KB or 20 KB; e-Tribe uploads are PDF up to 512 KB per document scanned at 300 DPI, with images in JPG/JPEG/PNG up to 50 KB and maximum 300 x 400 px.",
+      "Give only true information and genuine documents. The 2026 Amendment Act adds provisions for suo motu review, appeal, FIR against fake or false certificates and penalties; cancellation can also lead to withdrawal of benefits."
+    ],
+    "steps": {
+      "online": [
+        "Non-ST (CCVIS): create an account on https://cvc.barti.in/ and select the caste validity service and your purpose. ST: register on the e-Tribe Validity portal with your email as username, Aadhaar number, mobile number and email/mobile OTPs.",
+        "Non-ST: fill applicant, address, education, family and migration details as prompted, and upload scanned originals or certified copies. ST: fill personal, address (including the address as on or before 6 September 1950 where asked), education, father/grandfather/family and migration details.",
+        "Upload the purpose-specific forms for the selected purpose — Education: Forms 16, 15A (Principal), 3 and 17; Service: Forms 18, 15A (Appointing Authority), 3 and 19; Election: Forms 20, 15A (Collector/Election Officer), 3 and 21; Other: Forms 22, 15A (Head of Establishment/Institution), 3 and 23 — plus the pre-deemed-date and category-specific documents.",
+        "For non-ST, upload the applicant photograph (JPG/JPEG up to 50 KB), applicant signature (up to 20 KB) and parent signature (up to 20 KB) as listed in the CCVIS FAQ, and upload documents as PDF up to 2 MB each. For ST, follow the e-Tribe manual: PDF up to 512 KB per document scanned at 300 DPI, and JPG/JPEG/PNG images up to 50 KB and 300 x 400 px.",
+        "Non-ST: pay the applicable fee through the official payment gateway and submit the application. ST: preview the application, complete the declaration and SMS/email OTP, then submit and lock it; the portal warns that Submit & Lock is irreversible.",
+        "Save the application number or acknowledgement and track the status on the same portal. For ST, download the application PDF and follow the portal's instructions on any printout or hard-copy step (the current hard-copy requirement is unconfirmed — TODO: verify).",
+        "Respond to any defect, additional-document, vigilance or show-cause notice within the time given. The 25 November 2026 circular says non-ST hearings are by video conference, with physical hearing only in specific or exceptional cases with permission of the BARTI Director General.",
+        "On approval, download the validity certificate: non-ST certificates are generated digitally signed by the Deputy Commissioner, while ST validity certificates are issued in Form G under the Scheduled Tribes Rules 2003. Verify the certificate on the official portal."
+      ],
+      "offline": [
+        "Non-ST: the 25 November 2026 circular states applications are accepted only online through CCVIS; there is no offline application and no need to print and submit a hard copy at the committee office.",
+        "ST: the e-Tribe portal is the application route. The applicant manual's sample status mentions 'Waiting for Hard Copy' and instructs a printout, so ask the ST Scrutiny Committee whether any hard copy is currently required — TODO: verify before visiting.",
+        "Use the official helpdesk or district committee office only for guidance if you cannot complete the online process; do not hand documents or money to an unofficial agent.",
+        "Keep original documents safe. Non-ST rules allow the committee to ask for additional proof; ST Rules 2003 require originals to be produced when the committee asks, and vigilance verification may include school, home or other enquiries.",
+        "Physical hearing is not the normal route: the non-ST circular uses video conference, with physical hearing only in specific or exceptional cases with BARTI Director General permission; ST Rules 2003 provide for a personal hearing during scrutiny of a show-cause notice."
+      ]
+    },
+    "questions": [
+      {
+        "id": "categoryGroup",
+        "label": "Which category group does the caste validity certificate relate to?",
+        "labelHi": "जाति वैधता प्रमाणपत्र किस वर्ग समूह से संबंधित है?",
+        "options": [
+          {
+            "value": "nonSt",
+            "label": "SC / SC converted to Buddhism / VJ-NT / OBC / SBC / SEBC",
+            "labelHi": "अनुसूचित जाति / बौद्ध धर्म अपनाने वाले अनुसूचित जाति / विमुक्त जाति-भटक्या जमाती / OBC / SBC / SEBC"
+          },
+          {
+            "value": "st",
+            "label": "Scheduled Tribe (ST)",
+            "labelHi": "अनुसूचित जनजाति (ST)"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "purpose",
+        "label": "What is the validity certificate being applied for?",
+        "labelHi": "जाति वैधता प्रमाणपत्र किस प्रयोजन के लिए चाहिए?",
+        "options": [
+          {
+            "value": "education",
+            "label": "Education, admission or scholarship",
+            "labelHi": "शिक्षा, प्रवेश या छात्रवृत्ति"
+          },
+          {
+            "value": "service",
+            "label": "Government service, promotion or appointment",
+            "labelHi": "सरकारी सेवा, पदोन्नति या नियुक्ति"
+          },
+          {
+            "value": "electionRural",
+            "label": "Election to Gram Panchayat / Panchayat Samiti / Zilla Parishad",
+            "labelHi": "ग्राम पंचायत / पंचायत समिति / जिला परिषद चुनाव"
+          },
+          {
+            "value": "electionUrban",
+            "label": "Election to Municipal Corporation / Municipal Council / Nagar Parishad / Nagar Panchayat",
+            "labelHi": "महानगरपालिका / नगरपालिका / नगर परिषद / नगर पंचायत चुनाव"
+          },
+          {
+            "value": "other",
+            "label": "Other government scheme or benefit (for example MHADA, CIDCO/HUDCO, petrol pump or gas agency, or court-referred case)",
+            "labelHi": "अन्य सरकारी योजना या लाभ (जैसे MHADA, CIDCO/HUDCO, पेट्रोल पंप या गैस एजेंसी, या न्यायालय द्वारा भेजा गया प्रकरण)"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "migrated",
+        "label": "Has the applicant or the applicant's family migrated from another state?",
+        "labelHi": "क्या आवेदक या आवेदक का परिवार किसी अन्य राज्य से आया है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "preDeemedProof",
+        "label": "Is old documentary proof of the caste/tribe from before the applicable cut-off date available (SC 10 August 1950; VJ-NT 21 November 1961; OBC/SBC/SEBC 13 October 1967; ST 6 September 1950)?",
+        "labelHi": "क्या लागू कट-ऑफ तिथि से पहले जाति/जनजाति का पुराना दस्तावेज़ी प्रमाण उपलब्ध है (SC 10 अगस्त 1950; VJ-NT 21 नवंबर 1961; OBC/SBC/SEBC 13 अक्टूबर 1967; ST 6 सितंबर 1950)?",
+        "options": [
+          {
+            "value": "available",
+            "label": "Yes, available",
+            "labelHi": "हाँ, उपलब्ध है"
+          },
+          {
+            "value": "notAvailable",
+            "label": "No, not available",
+            "labelHi": "नहीं, उपलब्ध नहीं है"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      },
+      {
+        "id": "relativeValidity",
+        "label": "Is a blood relative's caste validity certificate available to support the claim?",
+        "labelHi": "क्या दावे के समर्थन में रक्त संबंधी का जाति वैधता प्रमाणपत्र उपलब्ध है?",
+        "options": [
+          {
+            "value": "available",
+            "label": "Yes, available",
+            "labelHi": "हाँ, उपलब्ध है"
+          },
+          {
+            "value": "notAvailable",
+            "label": "No, not available",
+            "labelHi": "नहीं, उपलब्ध नहीं है"
+          },
+          {
+            "value": "notSure",
+            "label": "Not sure",
+            "labelHi": "पता नहीं"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "casteCertificate",
+        "name": "Caste certificate issued by the Competent Authority",
+        "nameHi": "सक्षम अधिकारी द्वारा जारी जाति प्रमाणपत्र",
+        "requirement": "mandatory",
+        "why": "The 25 November 2026 circular requires scanned originals or certified copies, including the caste certificate, for online verification; the Scheduled Tribes Rules 2003 require the original ST certificate and an attested copy, and the e-Tribe manual lists the ST certificate as compulsory.",
+        "alternatives": [
+          "Caste certificate issued by the Competent Authority (scanned original or certified copy); for ST, original ST certificate and attested copy as required by the ST Scrutiny Committee"
+        ],
+        "ifMissing": "If you do not have a caste certificate, first obtain it from the Competent Authority through the applicable official route; a validity certificate verifies an existing caste certificate.",
+        "showIf": {},
+        "source": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611251243237322.pdf"
+      },
+      {
+        "id": "form3Affidavit",
+        "name": "Form 3 — Affidavit of claimant/parent(s)",
+        "nameHi": "फॉर्म 3 — दावेदार/माता-पिता का शपथपत्र",
+        "requirement": "mandatory",
+        "why": "Form 3 — Affidavit of Claimant/Parent(s) — is listed for all four purposes (Education, Service, Election and Other) on the official CCVIS Download Forms page, and the e-Tribe Download Form & Affidavit page lists the same Form 3 for all four purposes.",
+        "alternatives": [
+          "Form 3 affidavit of claimant/parent(s) in the format on the official Download Forms page"
+        ],
+        "ifMissing": "Download Form 3 from the official forms page and execute it in the format accepted by the scrutiny committee; confirm the format with the committee if unsure.",
+        "showIf": {},
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "selfDeclaration",
+        "name": "Self-declaration or affidavit if old caste/tribe proof is unavailable",
+        "nameHi": "पुराना जाति/जनजाति प्रमाण उपलब्ध न होने पर स्व-घोषणा या शपथपत्र",
+        "requirement": "mandatory",
+        "why": "The 25 November 2026 circular says Rule 16 requires documentary proof of caste and pre-deemed-date residence, but allows a self-declaration if documentary proof is not available; the committee may still ask for additional proof. The e-Tribe manual also allows a written explanation where supporting ST proof is not available.",
+        "alternatives": [
+          "Self-declaration/affidavit in the format accepted by the scrutiny committee explaining why the old documentary proof is not available"
+        ],
+        "ifMissing": "Ask the district Caste Certificate Scrutiny Committee or ST Scrutiny Committee what self-declaration or affidavit format it accepts before relying on it.",
+        "showIf": {
+          "preDeemedProof": "notAvailable"
+        },
+        "source": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611251243237322.pdf"
+      },
+      {
+        "id": "relativeValidityCertificate",
+        "name": "Blood relative's caste validity certificate (if available)",
+        "nameHi": "रक्त संबंधी का जाति वैधता प्रमाणपत्र (यदि उपलब्ध हो)",
+        "requirement": "optional",
+        "why": "The 25 November 2026 circular says blood-relative validity certificates are verified online; the Scheduled Tribes Rules 2003 require affidavits of near relatives whose validity certificates are submitted.",
+        "alternatives": [
+          "Blood relative's caste validity certificate, with an affidavit of relationship where the ST Scrutiny Committee requires it"
+        ],
+        "ifMissing": "This is optional supporting evidence; if you do not have it, rely on the other caste/tribe and pre-deemed-date documents and confirm with the committee.",
+        "showIf": {
+          "relativeValidity": "available"
+        },
+        "source": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611251243237322.pdf"
+      },
+      {
+        "id": "purposeFormGuidance",
+        "name": "Purpose-specific form set — confirm your purpose",
+        "nameHi": "प्रयोजन-आधारित फॉर्म सेट — अपना प्रयोजन निश्चित करें",
+        "requirement": "mandatory",
+        "why": "The scrutiny committee needs the application form, certifier certificate and affidavit for the correct purpose; the official forms pages list separate sets for Education, Election, Service and Other.",
+        "alternatives": [
+          "Education: Form 16, Form 15A (Principal), Form 3 and Form 17",
+          "Election: Form 20, Collector/Election Officer certificate, Form 3 and Form 21",
+          "Service: Form 18, Appointing Authority certificate, Form 3 and Form 19",
+          "Other: Form 22, Head of Establishment/Institution certificate, Form 3 and Form 23"
+        ],
+        "ifMissing": "Confirm the purpose with the scrutiny committee or the authority asking for the certificate, then select it in the question above to see the exact forms.",
+        "showIf": {
+          "purpose": "notSure"
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "routeConfirmation",
+        "name": "Confirm whether the application goes to CCVIS or e-Tribe",
+        "nameHi": "पुष्टि करें कि आवेदन CCVIS में जाएगा या ई-ट्राइब में",
+        "requirement": "mandatory",
+        "why": "Non-ST categories (SC, SC converted to Buddhism, VJ-NT, OBC, SBC and SEBC) are verified by district Caste Certificate Scrutiny Committees through BARTI CCVIS, while Scheduled Tribe claims are verified separately by ST Scrutiny Committees through e-Tribe.",
+        "alternatives": [
+          "Confirm from the caste certificate whether the applicant belongs to a non-ST category or Scheduled Tribe, then select it in the question above",
+          "If still unsure, ask the district Caste Certificate Scrutiny Committee or ST Scrutiny Committee which portal applies"
+        ],
+        "ifMissing": "Ask the committee that issued the caste certificate or the relevant Scrutiny Committee before starting the application.",
+        "showIf": {
+          "categoryGroup": "notSure"
+        },
+        "source": "https://cvc.barti.in/"
+      },
+      {
+        "id": "educationApplication",
+        "name": "Form 16 — Application Form for Education",
+        "nameHi": "फॉर्म 16 — शिक्षा के लिए आवेदन फॉर्म",
+        "requirement": "mandatory",
+        "why": "Form 16 is the application form listed for Education on the official CCVIS Download Forms page and on the e-Tribe Download Form & Affidavit page.",
+        "alternatives": [
+          "Form 16 — Application Form for Education, downloaded from the official forms page and filled as prescribed"
+        ],
+        "ifMissing": "Download Form 16 from the official CCVIS or e-Tribe forms page and complete it as instructed; ask the committee if any field is unclear.",
+        "showIf": {
+          "purpose": "education"
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "educationPrincipalCertificate",
+        "name": "Form 15A — Certificate from the Principal of the school or college",
+        "nameHi": "फॉर्म 15A — स्कूल या कॉलेज के प्राचार्य का प्रमाणपत्र",
+        "requirement": "mandatory",
+        "why": "Form 15A — Certificate to be given by the Principal of the school or college — is listed for Education on the official CCVIS and e-Tribe forms pages.",
+        "alternatives": [
+          "Form 15A certificate signed by the Principal of the school or college"
+        ],
+        "ifMissing": "Get the certificate from the Principal in the Form 15A format; confirm any additional wording with the scrutiny committee.",
+        "showIf": {
+          "purpose": "education"
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "educationAffidavit",
+        "name": "Form 17 — Affidavit for Education",
+        "nameHi": "फॉर्म 17 — शिक्षा के लिए शपथपत्र",
+        "requirement": "mandatory",
+        "why": "Form 17 is the affidavit listed with the Education application on the official Download Forms page, and the CCVIS FAQ lists it as mandatory for Education.",
+        "alternatives": [
+          "Form 17 affidavit in the format on the official Download Forms page"
+        ],
+        "ifMissing": "Download Form 17 from the official forms page and execute it in the accepted format; ask the committee for the current format if the page is unclear.",
+        "showIf": {
+          "purpose": "education"
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "electionApplication",
+        "name": "Form 20 — Application Form for Election",
+        "nameHi": "फॉर्म 20 — चुनाव के लिए आवेदन फॉर्म",
+        "requirement": "mandatory",
+        "why": "Form 20 is the application form listed for Election on the official CCVIS and e-Tribe Download Forms pages.",
+        "alternatives": [
+          "Form 20 — Application Form for Election, downloaded from the official forms page and filled as prescribed"
+        ],
+        "ifMissing": "Download Form 20 from the official forms page and complete it as instructed; confirm the local-body details with the scrutiny committee.",
+        "showIf": {
+          "purpose": [
+            "electionRural",
+            "electionUrban"
+          ]
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "electionCertificate",
+        "name": "Form 15A — Certificate from the Collector or Election Officer",
+        "nameHi": "फॉर्म 15A — कलेक्टर या निर्वाचन अधिकारी का प्रमाणपत्र",
+        "requirement": "mandatory",
+        "why": "A certificate to be issued by the Collector/Election Officer is listed for Election on the official CCVIS and e-Tribe Download Forms pages.",
+        "alternatives": [
+          "Form 15A certificate issued by the Collector or Election Officer"
+        ],
+        "ifMissing": "Request the certificate from the Collector or Election Officer in the Form 15A format; confirm the authority's wording with the scrutiny committee.",
+        "showIf": {
+          "purpose": [
+            "electionRural",
+            "electionUrban"
+          ]
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "electionAffidavit",
+        "name": "Form 21 — Affidavit for Election",
+        "nameHi": "फॉर्म 21 — चुनाव के लिए शपथपत्र",
+        "requirement": "mandatory",
+        "why": "Form 21 — Affidavit to be submitted with the application for caste certificate verification — is listed for Election on the official CCVIS and e-Tribe Download Forms pages.",
+        "alternatives": [
+          "Form 21 affidavit in the format on the official Download Forms page"
+        ],
+        "ifMissing": "Download Form 21 from the official forms page and execute it in the accepted format; ask the committee if you need help with the format.",
+        "showIf": {
+          "purpose": [
+            "electionRural",
+            "electionUrban"
+          ]
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "serviceApplication",
+        "name": "Form 18 — Application Form for Service",
+        "nameHi": "फॉर्म 18 — सेवा के लिए आवेदन फॉर्म",
+        "requirement": "mandatory",
+        "why": "Form 18 is the application form listed for Service on the official CCVIS and e-Tribe Download Forms pages.",
+        "alternatives": [
+          "Form 18 — Application Form for Service, downloaded from the official forms page and filled as prescribed"
+        ],
+        "ifMissing": "Download Form 18 from the official forms page and complete it as instructed; confirm service details with the appointing authority.",
+        "showIf": {
+          "purpose": "service"
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "serviceCertificate",
+        "name": "Form 15A — Certificate from the Appointing Authority",
+        "nameHi": "फॉर्म 15A — नियुक्ति प्राधिकारी का प्रमाणपत्र",
+        "requirement": "mandatory",
+        "why": "A certificate of the Appointing Authority is listed for Service on the official CCVIS and e-Tribe Download Forms pages.",
+        "alternatives": [
+          "Form 15A certificate issued by the Appointing Authority"
+        ],
+        "ifMissing": "Request the certificate from the Appointing Authority in the Form 15A format; confirm any additional wording with the scrutiny committee.",
+        "showIf": {
+          "purpose": "service"
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "serviceAffidavit",
+        "name": "Form 19 — Affidavit for Service",
+        "nameHi": "फॉर्म 19 — सेवा के लिए शपथपत्र",
+        "requirement": "mandatory",
+        "why": "Form 19 — Affidavit to be submitted with the application for caste certificate verification — is listed for Service on the official CCVIS and e-Tribe Download Forms pages.",
+        "alternatives": [
+          "Form 19 affidavit in the format on the official Download Forms page"
+        ],
+        "ifMissing": "Download Form 19 from the official forms page and execute it in the accepted format; ask the committee if the format is unclear.",
+        "showIf": {
+          "purpose": "service"
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "otherApplication",
+        "name": "Form 22 — Application Form for Other purposes",
+        "nameHi": "फॉर्म 22 — अन्य प्रयोजनों के लिए आवेदन फॉर्म",
+        "requirement": "mandatory",
+        "why": "Form 22 is the application form listed for Other purposes on the official CCVIS and e-Tribe Download Forms pages.",
+        "alternatives": [
+          "Form 22 — Application Form for Others, downloaded from the official forms page and filled as prescribed"
+        ],
+        "ifMissing": "Download Form 22 from the official forms page and complete it as instructed; confirm the benefit details with the scrutiny committee.",
+        "showIf": {
+          "purpose": "other"
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "otherCertificate",
+        "name": "Form 15A — Certificate from the Head of Establishment or Institution",
+        "nameHi": "फॉर्म 15A — संस्था या प्रतिष्ठान के प्रमुख का प्रमाणपत्र",
+        "requirement": "mandatory",
+        "why": "A certificate to be issued by the Head of Establishment/Institution from whom the benefit is to be given is listed for Other purposes on the official CCVIS and e-Tribe Download Forms pages.",
+        "alternatives": [
+          "Form 15A certificate issued by the Head of the Establishment or Institution"
+        ],
+        "ifMissing": "Request the certificate from the Head of the Establishment or Institution in the Form 15A format; confirm any additional wording with the scrutiny committee.",
+        "showIf": {
+          "purpose": "other"
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "otherAffidavit",
+        "name": "Form 23 — Affidavit for Other purposes",
+        "nameHi": "फॉर्म 23 — अन्य प्रयोजनों के लिए शपथपत्र",
+        "requirement": "mandatory",
+        "why": "Form 23 — Affidavit to be produced along with the caste scrutiny application form — is listed for Other purposes on the official CCVIS and e-Tribe Download Forms pages.",
+        "alternatives": [
+          "Form 23 affidavit in the format on the official Download Forms page"
+        ],
+        "ifMissing": "Download Form 23 from the official forms page and execute it in the accepted format; ask the committee if the format is unclear.",
+        "showIf": {
+          "purpose": "other"
+        },
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "id": "nonStCasteEvidence",
+        "name": "Pre-deemed-date proof of caste (non-ST)",
+        "nameHi": "विचारणीय तिथि से पहले जाति का प्रमाण (non-ST)",
+        "requirement": "either-or",
+        "why": "The CCVIS FAQ lists documents proving the caste claim before the applicable deemed date — 10 August 1950 for SC, 21 November 1961 for VJ/NT and 13 October 1967 for OBC/SBC; the 11 March 2024 GR says SEBC is dealt with under the 2012 Rules with the deemed date as per OBC. Upload an applicable proof, or a self-declaration/affidavit if none is available.",
+        "alternatives": [
+          "Certified copy of birth certificate of the applicant or the applicant's father/real paternal uncle/real paternal aunt/grandfather issued before the deemed date",
+          "Certified copy of primary school leaving certificate or school register extract of the applicant or father; if a paternal relative is illiterate, birth/death extract or village extract no. 14/Kotwar book/nationality register of the father/real paternal uncle/real paternal aunt/grandfather",
+          "Certified copy of school leaving certificate or school register extract of the paternal grandfather/real elder uncle/real aunt",
+          "Caste entry for paternal blood relatives in the National Registration Book (mainly Aurangabad Revenue Division), village mutation register extract, old court proceedings, old records showing traditional occupation as caste, or pre-deemed-date census record",
+          "Revenue record, old purchase/sale deed or other relevant document showing caste, where caste is not mentioned in the above documents",
+          "Self-declaration/affidavit if documentary proof is not available (the committee may ask for additional proof)"
+        ],
+        "ifMissing": "Ask the district Caste Certificate Scrutiny Committee what alternative document it accepts; the 25 November 2026 circular says a self-declaration may be accepted if documentary proof is unavailable, but the committee can call for additional proof.",
+        "showIf": {
+          "categoryGroup": "nonSt"
+        },
+        "source": "https://cvc.barti.in/home/pages/faqs"
+      },
+      {
+        "id": "nonStResidenceProof",
+        "name": "Pre-deemed-date residence proof (non-ST)",
+        "nameHi": "विचारणीय तिथि से पहले निवास का प्रमाण (non-ST)",
+        "requirement": "either-or",
+        "why": "The CCVIS FAQ lists residence proof documents for the pre-deemed-date residence requirement; the 25 November 2026 circular says Rule 16 requires documentary proof of residence before the deemed date, or a self-declaration.",
+        "alternatives": [
+          "Entry of caste in registered documents of paternal blood relatives made before the deemed date, such as sale/purchase deed of land or house, mortgage deed, agreement or inam sanad",
+          "Voter list, voter ID, property card, birth and death register extract, Kotwal book extract or nationality register",
+          "Gram Panchayat certificate (Form No. 8), rent receipt, electricity bill, ration card with date, accommodation certificate or government quarters allotment order",
+          "Any other supporting document proving residence",
+          "Self-declaration/affidavit if residence proof is not available (the committee may ask for additional proof)"
+        ],
+        "ifMissing": "Ask the district Caste Certificate Scrutiny Committee what residence proof it accepts; do not assume a self-declaration will be accepted without confirmation.",
+        "showIf": {
+          "categoryGroup": "nonSt"
+        },
+        "source": "https://cvc.barti.in/home/pages/faqs"
+      },
+      {
+        "id": "nonStPhoto",
+        "name": "Applicant photograph (CCVIS upload)",
+        "nameHi": "आवेदक की फोटो (CCVIS अपलोड)",
+        "requirement": "mandatory",
+        "why": "The CCVIS FAQ lists an applicant photograph as mandatory for Education, with maximum size 50 KB and JPG/JPEG format; the CCVIS user manuals also show photo and signature uploads in Section A for all four purposes.",
+        "alternatives": [
+          "Applicant photograph in JPG/JPEG up to 50 KB"
+        ],
+        "ifMissing": "Get a passport-style photograph scanned to the listed size and format; confirm the current limit on the live portal before uploading.",
+        "showIf": {
+          "categoryGroup": "nonSt"
+        },
+        "source": "https://cvc.barti.in/home/pages/faqs"
+      },
+      {
+        "id": "nonStApplicantSignature",
+        "name": "Applicant signature (CCVIS upload)",
+        "nameHi": "आवेदक के हस्ताक्षर (CCVIS अपलोड)",
+        "requirement": "mandatory",
+        "why": "The CCVIS FAQ lists the applicant's signature as mandatory online for Education, with maximum size 20 KB and JPG/JPEG format; the CCVIS user manuals also show photo and signature uploads in Section A for all four purposes.",
+        "alternatives": [
+          "Applicant signature scanned in JPG/JPEG up to 20 KB"
+        ],
+        "ifMissing": "Sign on a plain sheet and scan it to the listed size and format; confirm the current upload limit on the live portal.",
+        "showIf": {
+          "categoryGroup": "nonSt"
+        },
+        "source": "https://cvc.barti.in/home/pages/faqs"
+      },
+      {
+        "id": "nonStParentSignature",
+        "name": "Parent signature (CCVIS upload)",
+        "nameHi": "माता-पिता के हस्ताक्षर (CCVIS अपलोड)",
+        "requirement": "mandatory",
+        "why": "The CCVIS FAQ lists the applicant's parent signature as mandatory online for Education, with maximum size 20 KB and JPG/JPEG format; the CCVIS user manuals also show photo and signature uploads in Section A for all four purposes.",
+        "alternatives": [
+          "Parent's signature scanned in JPG/JPEG up to 20 KB"
+        ],
+        "ifMissing": "Get the parent's signature scanned to the listed size and format; confirm the current upload limit on the live portal.",
+        "showIf": {
+          "categoryGroup": "nonSt"
+        },
+        "source": "https://cvc.barti.in/home/pages/faqs"
+      },
+      {
+        "id": "stFormF",
+        "name": "Form F affidavit / tribal-caste development affidavit (ST)",
+        "nameHi": "फॉर्म F शपथपत्र / जनजाति-जाति विकास शपथपत्र (ST)",
+        "requirement": "mandatory",
+        "why": "Rule 11(2) of the Scheduled Tribes Rules 2003 requires an affidavit in Form F; the e-Tribe applicant manual lists the original Form F affidavit as compulsory, while the e-Tribe Download Form & Affidavit page currently describes a 'tribal/caste development affidavit form'.",
+        "alternatives": [
+          "Form F affidavit prescribed under the Scheduled Tribes Rules 2003",
+          "Tribal/caste development affidavit form currently provided on the e-Tribe Download Form & Affidavit page"
+        ],
+        "ifMissing": "Download the affidavit form from the e-Tribe Download Form & Affidavit page and confirm with the ST Scrutiny Committee whether Form F or the tribal/caste development affidavit format is currently accepted.",
+        "showIf": {
+          "categoryGroup": "st"
+        },
+        "source": "https://etribevalidity.maharashtra.gov.in/assets/acts_rules/1756900253_Rules%202003_English.pdf"
+      },
+      {
+        "id": "stRecommendationLetter",
+        "name": "Recommendation letter from the Competent Authority (ST)",
+        "nameHi": "सक्षम अधिकारी का सिफ़ारिश पत्र (ST)",
+        "requirement": "mandatory",
+        "why": "The e-Tribe applicant manual lists a recommendation letter from the Competent Authority as a compulsory upload.",
+        "alternatives": [
+          "Recommendation letter from the Competent Authority in the format accepted by the ST Scrutiny Committee"
+        ],
+        "ifMissing": "Ask the Competent Authority that issued the ST certificate or the ST Scrutiny Committee for the recommendation letter format required for e-Tribe.",
+        "showIf": {
+          "categoryGroup": "st"
+        },
+        "source": "https://etribevalidity.maharashtra.gov.in/help"
+      },
+      {
+        "id": "stAadhaar",
+        "name": "Aadhaar card — front and back (ST)",
+        "nameHi": "आधार कार्ड — आगे और पीछे (ST)",
+        "requirement": "mandatory",
+        "why": "The e-Tribe applicant manual lists Aadhaar front and back as compulsory uploads.",
+        "alternatives": [
+          "Aadhaar card front and back scanned as PDF within the portal limit"
+        ],
+        "ifMissing": "Contact the TRTI helpdesk for instructions if Aadhaar is unavailable; do not substitute another document unless the portal or committee accepts it.",
+        "showIf": {
+          "categoryGroup": "st"
+        },
+        "source": "https://etribevalidity.maharashtra.gov.in/help"
+      },
+      {
+        "id": "stAgeProof",
+        "name": "Applicant age proof (ST)",
+        "nameHi": "आवेदक के आयु का प्रमाण (ST)",
+        "requirement": "either-or",
+        "why": "Rule 11(2) of the Scheduled Tribes Rules 2003 lists the applicant's primary school leaving certificate, school admission register extract and birth register extract; the e-Tribe manual asks for at least one attested applicant age proof.",
+        "alternatives": [
+          "Attested primary school leaving certificate of the applicant",
+          "Attested school admission register extract of the applicant",
+          "Attested birth register extract of the applicant"
+        ],
+        "ifMissing": "Ask the ST Scrutiny Committee which alternative age record it accepts if these are unavailable; Rule 12 allows the committee to refer the claim for a vigilance enquiry.",
+        "showIf": {
+          "categoryGroup": "st"
+        },
+        "source": "https://etribevalidity.maharashtra.gov.in/assets/acts_rules/1756900253_Rules%202003_English.pdf"
+      },
+      {
+        "id": "stAncestorTribeProof",
+        "name": "Paternal family proof of ST status before 6 September 1950",
+        "nameHi": "6 सितंबर 1950 से पहले पैतृक परिवार के ST दर्जे का प्रमाण",
+        "requirement": "either-or",
+        "why": "Rule 11(2) of the Scheduled Tribes Rules 2003 and the e-Tribe manual require proof of the father's, grandfather's or great-grandfather's tribe before 6 September 1950, the date of the First Scheduled Tribe List.",
+        "alternatives": [
+          "Attested primary school leaving certificate of the father/grandfather/great-grandfather",
+          "Attested school admission register extract of the father/grandfather/great-grandfather",
+          "Attested birth/death register extract of the father/grandfather/great-grandfather",
+          "ST certificate in the prescribed form",
+          "Service record or service-book extract, if the ancestor was in service",
+          "If the father is illiterate: primary school leaving certificate and school admission register extract of a real elderly paternal blood relative, with relationship proof"
+        ],
+        "ifMissing": "Ask the ST Scrutiny Committee what alternative proof of the family's pre-1950 tribe status it accepts; the committee may call for records or refer the case for vigilance verification.",
+        "showIf": {
+          "categoryGroup": "st"
+        },
+        "source": "https://etribevalidity.maharashtra.gov.in/assets/acts_rules/1756900253_Rules%202003_English.pdf"
+      },
+      {
+        "id": "stSupportingClaimProof",
+        "name": "Supporting proof of the ST claim (or written explanation if unavailable)",
+        "nameHi": "ST दावे का सहायक प्रमाण (या उपलब्ध न होने पर लिखित स्पष्टीकरण)",
+        "requirement": "either-or",
+        "why": "Rule 11(2) of the Scheduled Tribes Rules 2003 lists other relevant documents and affidavits of near relatives; the e-Tribe manual asks for at least one supporting ST claim document and allows a written explanation if none is available.",
+        "alternatives": [
+          "Revenue record such as birth register extract, 7/12 extract or sale deed",
+          "Affidavit of a near relative whose validity certificate is submitted",
+          "Any other official or legal document supporting the ST claim",
+          "Written explanation of non-availability entered in the portal textbox or a self-declaration accepted by the committee"
+        ],
+        "ifMissing": "Use the written explanation option only if the records are genuinely unavailable; the committee can call for additional proof or verify through its Vigilance Cell.",
+        "showIf": {
+          "categoryGroup": "st"
+        },
+        "source": "https://etribevalidity.maharashtra.gov.in/help"
+      },
+      {
+        "id": "stPhoto",
+        "name": "Applicant photograph (e-Tribe upload)",
+        "nameHi": "आवेदक की फोटो (ई-ट्राइब अपलोड)",
+        "requirement": "mandatory",
+        "why": "The e-Tribe applicant manual marks the applicant photograph mandatory: JPG/JPEG/PNG, maximum 50 KB and maximum 300 x 400 px.",
+        "alternatives": [
+          "Applicant photograph in JPG/JPEG/PNG within 50 KB and 300 x 400 px"
+        ],
+        "ifMissing": "Resize and scan a passport-style photograph to the listed size and format before uploading; confirm the current limit on the live portal.",
+        "showIf": {
+          "categoryGroup": "st"
+        },
+        "source": "https://etribevalidity.maharashtra.gov.in/help"
+      },
+      {
+        "id": "stApplicantSignature",
+        "name": "Applicant signature (e-Tribe upload)",
+        "nameHi": "आवेदक के हस्ताक्षर (ई-ट्राइब अपलोड)",
+        "requirement": "mandatory",
+        "why": "The e-Tribe applicant manual marks the applicant signature mandatory: JPG/JPEG/PNG, maximum 50 KB and maximum 300 x 400 px.",
+        "alternatives": [
+          "Applicant signature in JPG/JPEG/PNG within 50 KB and 300 x 400 px"
+        ],
+        "ifMissing": "Sign on a plain sheet and scan the signature to the listed size and format before uploading.",
+        "showIf": {
+          "categoryGroup": "st"
+        },
+        "source": "https://etribevalidity.maharashtra.gov.in/help"
+      },
+      {
+        "id": "stParentSignature",
+        "name": "Parent signature (e-Tribe upload)",
+        "nameHi": "माता-पिता के हस्ताक्षर (ई-ट्राइब अपलोड)",
+        "requirement": "mandatory",
+        "why": "The e-Tribe applicant manual marks the parent signature mandatory: JPG/JPEG/PNG, maximum 50 KB and maximum 300 x 400 px.",
+        "alternatives": [
+          "Parent's signature in JPG/JPEG/PNG within 50 KB and 300 x 400 px"
+        ],
+        "ifMissing": "Get the parent's signature scanned to the listed size and format before uploading.",
+        "showIf": {
+          "categoryGroup": "st"
+        },
+        "source": "https://etribevalidity.maharashtra.gov.in/help"
+      },
+      {
+        "id": "stMigrantCertificate",
+        "name": "Migrant certificate in Form C1 or Form C (ST)",
+        "nameHi": "फॉर्म C1 या फॉर्म C में प्रवासी प्रमाणपत्र (ST)",
+        "requirement": "mandatory",
+        "why": "Rule 5 of the Scheduled Tribes Rules 2003 deals with migrant certificates: Form C1 for interstate migration and Form C for intrastate migration, and the migrant is deemed ST of the state of origin; confirm which form and scrutiny committee applies.",
+        "alternatives": [
+          "Form C1 for an interstate migrant ST certificate",
+          "Form C for an intrastate migrant ST certificate, as applicable"
+        ],
+        "ifMissing": "Contact the ST Scrutiny Committee or TRTI helpdesk to confirm which migrant certificate form and committee jurisdiction applies before applying.",
+        "showIf": {
+          "categoryGroup": "st",
+          "migrated": "yes"
+        },
+        "source": "https://etribevalidity.maharashtra.gov.in/assets/acts_rules/1756900253_Rules%202003_English.pdf"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Use the correct portal and purpose-specific form set",
+        "fix": "Non-ST categories apply through BARTI CCVIS and ST claims apply through e-Tribe. Select the exact purpose because the official forms pages list separate sets: Education (Forms 16, 15A Principal, 3 and 17), Election (Forms 20, Collector/Election Officer certificate, 3 and 21), Service (Forms 18, Appointing Authority certificate, 3 and 19) and Other (Forms 22, Head of Establishment/Institution certificate, 3 and 23).",
+        "source": "https://cvc.barti.in/home/pages/downloadForm"
+      },
+      {
+        "title": "Remember non-ST applications are online-only and must pass the clerk's check",
+        "fix": "The 25 November 2026 circular says applications are accepted only online, with scanned originals or certified copies and no hard copy to be submitted at the committee office. The clerk checks that all fields are filled and documents are open, readable and complete; an error returns the application to the applicant. Pay only through the official payment gateway.",
+        "source": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611251243237322.pdf"
+      },
+      {
+        "title": "Match pre-deemed-date caste and residence evidence to the category",
+        "fix": "The CCVIS FAQ and 25 November 2026 circular require proof of caste and residence from before the applicable deemed date — SC 10 August 1950, VJ/NT 21 November 1961 and OBC/SBC 13 October 1967 (SEBC is dealt with under the 2012 Rules with the OBC deemed date by the 11 March 2024 GR). A self-declaration may be allowed if proof is unavailable, but the committee can ask for additional proof.",
+        "source": "https://cvc.barti.in/home/pages/faqs"
+      },
+      {
+        "title": "For ST applications, upload the paternal proof in the portal's format",
+        "fix": "The e-Tribe manual says PDF uploads must be up to 512 KB per document, scanned at 300 DPI and not photographed with a mobile phone; compulsory uploads include the ST certificate, original Form F affidavit, recommendation letter from the Competent Authority, Aadhaar front and back, applicant age proof, proof of the father's/grandfather's/great-grandfather's tribe before 6 September 1950, supporting ST claim proof, and photo/signatures in JPG/JPEG/PNG up to 50 KB and 300 x 400 px.",
+        "source": "https://etribevalidity.maharashtra.gov.in/help"
+      },
+      {
+        "title": "Check migration or out-of-state certificate rules before applying",
+        "fix": "The proviso to Rule 14 of the 2012 Rules says out-of-state or migrant caste certificates are not verified by the committee; official form instructions also say that a migrant-format certificate issued after the deemed date should not be submitted to the committee. Confirm the correct route with the Caste Certificate Scrutiny Committee before applying.",
+        "source": "https://cvc.barti.in/home/governingDocument"
+      },
+      {
+        "title": "Respond to verification, vigilance and hearing notices in time",
+        "fix": "The 25 November 2026 circular sets out document verification, vigilance enquiry, Form 25 show-cause notice, video-conference hearing and Speaking Order stages. If defects are not cured, reminders continue over two months and a final video-conference hearing opportunity is given in the fifth month; if there is no response or the documents are not completed, the case may be disposed. Respond within the time given through the official portal.",
+        "source": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611251243237322.pdf"
+      },
+      {
+        "title": "Never submit false or fake documents",
+        "fix": "The Maharashtra Act XXXVIII of 2026 inserts suo motu review under section 6A, appeal under section 6B within 90 days, FIR under section 7A against fake or false certificates and penalties; a cancelled certificate can also lead to withdrawal of benefits. Submit only genuine documents and true information.",
+        "source": "https://etribevalidity.maharashtra.gov.in/acts_rules_gr"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BARTI Caste Certificate Verification Section (CCVIS) portal",
+        "url": "https://cvc.barti.in/",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Maharashtra Social Justice and Special Assistance Department circular dated 25 November 2026 on online caste validity verification, fees, timelines and scrutiny process",
+        "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202611251243237322.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "BARTI CCVIS: Frequently Asked Questions (validity purposes, document lists and timelines)",
+        "url": "https://cvc.barti.in/home/pages/faqs",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "BARTI CCVIS: Download forms for Education, Election, Service and Other purposes",
+        "url": "https://cvc.barti.in/home/pages/downloadForm",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "BARTI CCVIS: Contact Us, helpline numbers and escalation matrix",
+        "url": "https://cvc.barti.in/home/pages/contact",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "BARTI CCVIS: Governing documents (Acts, Rules 2012, GRs and notices)",
+        "url": "https://cvc.barti.in/home/governingDocument",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Maharashtra Government Resolution dated 11 March 2024 on SEBC caste and validity certificates under the 2000 Act and 2012 Rules",
+        "url": "https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202403111441579707.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "e-Tribe Validity: Tribal Research and Training Institute (TRTI), Government of Maharashtra",
+        "url": "https://etribevalidity.maharashtra.gov.in/",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "Maharashtra Scheduled Tribes Rules, 2003 (English text, official e-Tribe PDF)",
+        "url": "https://etribevalidity.maharashtra.gov.in/assets/acts_rules/1756900253_Rules%202003_English.pdf",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "e-Tribe Validity: Help and User Instruction Manuals",
+        "url": "https://etribevalidity.maharashtra.gov.in/help",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "e-Tribe Validity: Download Form & Affidavit",
+        "url": "https://etribevalidity.maharashtra.gov.in/downloaded_form_affidavit",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "e-Tribe Validity: Contact Us and ST Scrutiny Committee contacts",
+        "url": "https://etribevalidity.maharashtra.gov.in/contact_us",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "e-Tribe Validity: Acts, Rules, GRs & Circulars (including the 2026 Amendment Act and committee notifications)",
+        "url": "https://etribevalidity.maharashtra.gov.in/acts_rules_gr",
+        "checked": "2026-12-17"
+      },
+      {
+        "label": "TRTI public notice dated 15 December 2026 on pending ST validity proposals for vocational-course reserved seats",
+        "url": "https://etribevalidity.maharashtra.gov.in/assets/doc/61eb391e-ce02-4316-8691-265ca665cf6e.pdf",
+        "checked": "2026-12-17"
+      }
+    ],
+    "unverified": [
+      "The ST application fee is not stated in the Scheduled Tribes Rules 2003 or the e-Tribe applicant manual checked; confirm whether any later GR prescribes a fee before paying. (TODO: verify)",
+      "The e-Tribe applicant manual's sample status shows 'Waiting for Hard Copy' and asks for a printout, while the 25 November 2026 online-only circular is for non-ST categories; confirm with the ST Scrutiny Committee whether a hard copy is currently required. (TODO: verify)",
+      "The 2026 Amendment Act says the Appellate Authority will be notified by the Government; the current Appellate Authority and procedure for ST Scrutiny Committee orders could not be confirmed from an official Gazette notification in the sources checked. (TODO: verify)",
+      "The e-Tribe portal forms page describes a 'tribal/caste development affidavit form' while the manual and Rules 2003 refer to Form F; confirm the currently accepted affidavit format with the ST Scrutiny Committee. (TODO: verify)",
+      "SEBC is not named in Rule 2(1)(d) of the 2012 Rules, while the 11 March 2024 GR says the 2012 Rules apply to SEBC with the deemed date as per OBC; confirm the exact SEBC document set with the committee or live portal. (TODO: verify)",
+      "The CCVIS user manuals show photo and signature uploads in Section A for all purposes, but the FAQ details the mandatory photo/signature list for Education; confirm the exact upload fields for Service, Election and Other on the live portal. (TODO: verify)",
+      "No fixed expiry period was found in Act 2000, Rules 2012, the Scheduled Tribes Rules 2003 or the 25 November 2026 circular; confirm with the authority whether any later notification or the authority asking for the certificate prescribes an expiry or submission deadline. (TODO: verify)",
+      "Confirm on the live portals whether any circular, GR or notification after 25 November 2026 (non-ST) or after the 15 December 2026 notice (ST) changes the process, fees or documents. (TODO: verify)"
+    ]
   }
 ]

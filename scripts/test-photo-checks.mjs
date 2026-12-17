@@ -731,6 +731,322 @@ run('Results contain no photo file, preview URL or raw pixel data', () => {
   assert.doesNotMatch(serialised, /blob:|data:image|previewUrl|fileName|made-up-photo/i)
 })
 
+// --- Additional document coverage -----------------------------------------
+
+const EXPANDED_PHOTO_DOC_IDS = [
+  'driving-licence',
+  'passport',
+  'ration-card',
+  'bank-account',
+]
+
+run('Additional photo spec documents keep valid methods, sources and dates', () => {
+  for (const docId of EXPANDED_PHOTO_DOC_IDS) {
+    const doc = photoSpecs.documents[docId]
+    assert.ok(doc, `${docId} exists`)
+    assert.equal(doc.id, docId)
+    assert.equal(doc.verified, true)
+    assert.ok(doc.name && doc.nameHi, `${docId} needs English and Hindi names`)
+    assert.ok(isIsoDate(doc.lastChecked), `${docId} lastChecked`)
+
+    assert.ok(Array.isArray(doc.sources) && doc.sources.length > 0)
+    for (const source of doc.sources) {
+      assert.ok(isHttps(source.url), `${docId} source url`)
+      assert.ok(isIsoDate(source.checkedOn), `${docId} source date`)
+    }
+
+    assert.ok(Array.isArray(doc.methods) && doc.methods.length > 0)
+    for (const method of doc.methods) {
+      assert.ok(method.id && method.name && method.nameHi)
+      assert.ok(Array.isArray(method.specIds) && method.specIds.length > 0)
+      assert.ok(Array.isArray(method.unverifiedIds))
+
+      for (const specId of method.specIds) {
+        const spec = doc.specs.find((item) => item.id === specId)
+        assert.ok(spec, `${docId} method ${method.id} missing spec ${specId}`)
+        assert.equal(spec.verified, true, `${docId}.${specId} verified`)
+        assert.ok(spec.label && spec.value, `${docId}.${specId} text`)
+        assert.ok(isHttps(spec.source), `${docId}.${specId} source`)
+        assert.ok(isIsoDate(spec.checkedOn), `${docId}.${specId} checkedOn`)
+      }
+
+      for (const unverifiedId of method.unverifiedIds) {
+        const item = doc.unverified.find((entry) => entry.id === unverifiedId)
+        assert.ok(item, `${docId} method ${method.id} missing unverified ${unverifiedId}`)
+      }
+    }
+
+    for (const spec of doc.specs) {
+      assert.equal(spec.verified, true)
+      assert.ok(isHttps(spec.source), `${docId}.${spec.id} source`)
+      assert.ok(isIsoDate(spec.checkedOn), `${docId}.${spec.id} checkedOn`)
+    }
+
+    for (const item of doc.unverified) {
+      assert.equal(item.verified, false)
+      assert.equal(item.status, 'Not verified')
+      assert.equal(item.source, null)
+      assert.ok(item.note && item.note.trim().length > 0)
+      assert.ok(isIsoDate(item.checkedOn))
+    }
+  }
+})
+
+run('Additional photo specs use the verified official limits', () => {
+  const driving = photoSpecs.documents['driving-licence']
+  assert.deepEqual(
+    driving.methods.map((method) => method.id),
+    ['sarathi-online', 'form-2-paper'],
+  )
+  const drivingSize = driving.specs.find((spec) => spec.id === 'size')
+  assert.equal(drivingSize.heightCm, 4.5)
+  assert.equal(drivingSize.widthCm, 3.5)
+  assert.equal(driving.specs.find((spec) => spec.id === 'uploadFile').fileFormat, 'JPG')
+  assert.match(
+    driving.specs.find((spec) => spec.id === 'form2Photo').value,
+    /50 KB/,
+  )
+
+  const passport = photoSpecs.documents.passport
+  assert.deepEqual(
+    passport.methods.map((method) => method.id),
+    ['psk-popsK', 'minor-under-4', 'dpc-spc-csc', 'icao-photo'],
+  )
+  assert.equal(passport.specs.find((spec) => spec.id === 'minorSize').heightCm, 4.5)
+  assert.equal(passport.specs.find((spec) => spec.id === 'minorSize').widthCm, 3.5)
+  assert.equal(passport.specs.find((spec) => spec.id === 'dpcSize').heightCm, 4.5)
+  assert.equal(passport.specs.find((spec) => spec.id === 'dpcSize').widthCm, 3.5)
+  assert.equal(
+    passport.specs.find((spec) => spec.id === 'icaoSize').value,
+    '630 × 810 pixels',
+  )
+
+  const ration = photoSpecs.documents['ration-card']
+  assert.deepEqual(
+    ration.methods.map((method) => method.id),
+    ['rcms-new-card', 'rcms-member-modify'],
+  )
+  assert.equal(
+    ration.specs.find((spec) => spec.id === 'newCardPhotoFile').maxFileSizeKb,
+    20,
+  )
+  assert.equal(
+    ration.specs.find((spec) => spec.id === 'memberPhotoFile').maxFileSizeKb,
+    100,
+  )
+
+  const bank = photoSpecs.documents['bank-account']
+  assert.deepEqual(
+    bank.methods.map((method) => method.id),
+    ['bank-kyc'],
+  )
+  assert.match(
+    bank.specs.find((spec) => spec.id === 'recentPhotograph').value,
+    /recent photograph/i,
+  )
+  assert.match(
+    bank.specs.find((spec) => spec.id === 'smallAccountPhotograph').value,
+    /Self-attested photograph/,
+  )
+})
+
+run('Additional documents evaluate sample photos against their verified rules', () => {
+  const driving = photoSpecs.documents['driving-licence']
+  const online = evaluatePhoto({
+    docSpec: driving,
+    methodId: 'sarathi-online',
+    detectedFormat: 'JPEG',
+    sizeBytes: 15000,
+    width: 350,
+    height: 450,
+    dpi: 300,
+    hasColour: true,
+  })
+  assert.equal(online.docId, 'driving-licence')
+  assert.deepEqual(
+    online.checks.map((check) => [check.id, check.status]),
+    [
+      ['format', 'match'],
+      ['colour', 'match'],
+      ['shape', 'match'],
+    ],
+  )
+  assert.equal(online.overall, 'review')
+  assert.equal(online.unverified[0].id, 'form2SizeConflict')
+  assert.equal(online.unverified[0].affectsOverall, true)
+  assert.deepEqual(
+    getManualSpecs(driving, 'sarathi-online').map((spec) => spec.id),
+    [
+      'photoType',
+      'background',
+      'view',
+      'glasses',
+      'headwear',
+      'size',
+      'resolution',
+      'uploadFile',
+    ],
+  )
+
+  const paper = evaluatePhoto({
+    docSpec: driving,
+    methodId: 'form-2-paper',
+    detectedFormat: 'JPEG',
+    sizeBytes: 15000,
+    width: 350,
+    height: 450,
+    hasColour: true,
+  })
+  assert.deepEqual(paper.checks, [])
+  assert.equal(paper.overall, 'review')
+  assert.deepEqual(
+    getManualSpecs(driving, 'form-2-paper').map((spec) => spec.id),
+    ['form2Photo'],
+  )
+
+  const passport = photoSpecs.documents.passport
+  const minor = evaluatePhoto({
+    docSpec: passport,
+    methodId: 'minor-under-4',
+    detectedFormat: 'JPEG',
+    sizeBytes: 15000,
+    width: 350,
+    height: 450,
+    hasColour: true,
+  })
+  assert.deepEqual(
+    minor.checks.map((check) => [check.id, check.status]),
+    [
+      ['colour', 'match'],
+      ['shape', 'match'],
+    ],
+  )
+  assert.equal(minor.overall, 'pass')
+
+  const dpc = evaluatePhoto({
+    docSpec: passport,
+    methodId: 'dpc-spc-csc',
+    detectedFormat: 'JPEG',
+    sizeBytes: 15000,
+    width: 350,
+    height: 450,
+    hasColour: true,
+  })
+  assert.deepEqual(
+    dpc.checks.map((check) => [check.id, check.status]),
+    [
+      ['colour', 'match'],
+      ['shape', 'match'],
+    ],
+  )
+  assert.equal(dpc.overall, 'pass')
+
+  const icao = evaluatePhoto({
+    docSpec: passport,
+    methodId: 'icao-photo',
+    detectedFormat: 'JPEG',
+    sizeBytes: 15000,
+    width: 630,
+    height: 810,
+    hasColour: true,
+  })
+  assert.deepEqual(
+    icao.checks.map((check) => [check.id, check.status]),
+    [['colour', 'match']],
+  )
+  assert.equal(icao.overall, 'review')
+  assert.equal(icao.unverified[0].id, 'icaoUploadLimits')
+
+  const psk = evaluatePhoto({
+    docSpec: passport,
+    methodId: 'psk-popsK',
+    detectedFormat: 'JPEG',
+    sizeBytes: 15000,
+    width: 350,
+    height: 450,
+    hasColour: true,
+  })
+  assert.deepEqual(psk.checks, [])
+  assert.equal(psk.overall, 'review')
+  assert.deepEqual(
+    getManualSpecs(passport, 'psk-popsK').map((spec) => spec.id),
+    ['centrePhoto'],
+  )
+
+  const ration = photoSpecs.documents['ration-card']
+  const newCard = evaluatePhoto({
+    docSpec: ration,
+    methodId: 'rcms-new-card',
+    detectedFormat: 'JPEG',
+    sizeBytes: 15000,
+    width: 200,
+    height: 250,
+    hasColour: true,
+  })
+  assert.deepEqual(
+    newCard.checks.map((check) => [check.id, check.status]),
+    [['fileSize', 'match']],
+  )
+  assert.equal(newCard.overall, 'review')
+
+  const newCardTooBig = evaluatePhoto({
+    docSpec: ration,
+    methodId: 'rcms-new-card',
+    detectedFormat: 'JPEG',
+    sizeBytes: 25000,
+    width: 200,
+    height: 250,
+    hasColour: true,
+  })
+  assert.equal(checkStatus(newCardTooBig, 'fileSize'), 'mismatch')
+  assert.equal(newCardTooBig.overall, 'issue')
+
+  const member = evaluatePhoto({
+    docSpec: ration,
+    methodId: 'rcms-member-modify',
+    detectedFormat: 'PNG',
+    sizeBytes: 100 * 1024,
+    width: 200,
+    height: 250,
+    hasColour: true,
+  })
+  assert.deepEqual(
+    member.checks.map((check) => [check.id, check.status]),
+    [['fileSize', 'match']],
+  )
+  assert.equal(member.overall, 'review')
+
+  const memberTooBig = evaluatePhoto({
+    docSpec: ration,
+    methodId: 'rcms-member-modify',
+    detectedFormat: 'PNG',
+    sizeBytes: 110000,
+    width: 200,
+    height: 250,
+    hasColour: true,
+  })
+  assert.equal(checkStatus(memberTooBig, 'fileSize'), 'mismatch')
+  assert.equal(memberTooBig.overall, 'issue')
+
+  const bank = photoSpecs.documents['bank-account']
+  const bankResult = evaluatePhoto({
+    docSpec: bank,
+    methodId: 'bank-kyc',
+    detectedFormat: 'JPEG',
+    sizeBytes: 15000,
+    width: 200,
+    height: 250,
+    hasColour: true,
+  })
+  assert.deepEqual(bankResult.checks, [])
+  assert.equal(bankResult.overall, 'review')
+  assert.equal(bankResult.unverified[0].id, 'bankPhotoDetails')
+  assert.deepEqual(
+    getManualSpecs(bank, 'bank-kyc').map((spec) => spec.id),
+    ['recentPhotograph', 'smallAccountPhotograph'],
+  )
+})
+
 if (failures) {
   console.error(`\n${failures} photo-check test(s) failed`)
   process.exit(1)
