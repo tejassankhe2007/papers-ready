@@ -1,0 +1,3305 @@
+[
+  {
+    "id": "passport",
+    "name": "Passport",
+    "nameHi": "पासपोर्ट",
+    "icon": "BookUser",
+    "officialLink": "https://www.passportindia.gov.in/",
+    "whereToApply": "Apply online on Passport Seva, pay the fee and book an appointment. Then visit your chosen Passport Seva Kendra (PSK) or Post Office PSK (POPSK) with originals and one set of self-attested photocopies. Photographs and biometrics are taken at the PSK.",
+    "fee": {
+      "summary": "₹2,500 for a 36-page adult passport (normal) as listed on the official fee page; Tatkaal adds ₹2,500. Confirm the current amount on the official Fee Calculator before paying.",
+      "rows": [
+        {
+          "category": "Adult (18+), 36 pages, 10 years — normal",
+          "amount": "₹2,500"
+        },
+        {
+          "category": "Adult (18+), 60 pages, 10 years — normal",
+          "amount": "₹3,500"
+        },
+        {
+          "category": "Minor (below 18), 36 pages, 5 years or till 18 — normal",
+          "amount": "₹1,750"
+        },
+        {
+          "category": "Tatkaal additional fee (all categories)",
+          "amount": "₹2,500"
+        }
+      ],
+      "note": "Fees are non-refundable. A 10% rebate on the basic fee applies to fresh applications for children up to 8 years and seniors above 60 years.",
+      "source": "https://www.passportindia.gov.in/psp/onlineHtml/feeDocument"
+    },
+    "processingTime": {
+      "summary": "Not a fixed number. It depends on police verification and your Regional Passport Office. Tatkaal is faster, but no guaranteed number of days is published.",
+      "note": "Check the official Passport Seva site for current timelines before booking.",
+      "source": "https://www.passportindia.gov.in/psp/GettingStarted"
+    },
+    "help": {
+      "intro": "For questions about your own application, use Passport Seva's official help channels. Papers Ready cannot check your status or give personal advice.",
+      "channels": [
+        {
+          "label": "National Call Centre",
+          "value": "1800-258-1800 (toll-free)",
+          "detail": "Citizen Service Executive support: 8 AM to 10 PM. Automated IVRS: 24 hours. Jammu & Kashmir and North East residents should use the paid numbers listed on the official page.",
+          "url": "https://www.passportindia.gov.in/psp/CallCenter",
+          "phone": "18002581800"
+        },
+        {
+          "label": "Official contact page",
+          "detail": "Regional passport office, grievance and appellate contacts.",
+          "url": "https://www.passportindia.gov.in/psp/ContactUs"
+        },
+        {
+          "label": "Call centre FAQs",
+          "detail": "Official answers about status checks, grievances and helpdesk support.",
+          "url": "https://www.passportindia.gov.in/psp/FaqCallCentre"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to Passport Seva. Never share your file number or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-11",
+    "questions": [
+      {
+        "id": "applicationType",
+        "label": "Are you applying for a new passport or renewing an existing one?",
+        "labelHi": "क्या आप नया पासपोर्ट बनवा रहे हैं या पुराना रिन्यू करा रहे हैं?",
+        "options": [
+          {
+            "value": "fresh",
+            "label": "New / first passport",
+            "labelHi": "नया / पहला पासपोर्ट"
+          },
+          {
+            "value": "renewal",
+            "label": "Renew / re-issue",
+            "labelHi": "रिन्यू / दोबारा जारी"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "label": "How old is the applicant?",
+        "labelHi": "आवेदक की उम्र कितनी है?",
+        "options": [
+          {
+            "value": "adult",
+            "label": "18 or older",
+            "labelHi": "18 वर्ष या अधिक"
+          },
+          {
+            "value": "minor",
+            "label": "Below 18",
+            "labelHi": "18 वर्ष से कम"
+          }
+        ]
+      },
+      {
+        "id": "serviceType",
+        "label": "Which service do you want?",
+        "labelHi": "आप कौन सी सेवा चाहते हैं?",
+        "options": [
+          {
+            "value": "normal",
+            "label": "Normal",
+            "labelHi": "सामान्य"
+          },
+          {
+            "value": "tatkaal",
+            "label": "Tatkaal (faster, extra fee)",
+            "labelHi": "तत्काल (तेज़, अतिरिक्त शुल्क)"
+          }
+        ]
+      },
+      {
+        "id": "employment",
+        "label": "Is the applicant a government, PSU or statutory body employee?",
+        "labelHi": "क्या आवेदक सरकारी, PSU या सांविधिक निकाय का कर्मचारी है?",
+        "options": [
+          {
+            "value": "government",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "other",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "dob",
+        "name": "Proof of Date of Birth",
+        "nameHi": "जन्म तिथि का प्रमाण",
+        "why": "Confirms the applicant's age and supports nationality.",
+        "alternatives": [
+          "Birth Certificate issued by a municipal authority",
+          "Class 10 or Class 12 certificate showing date of birth",
+          "PAN card with date of birth",
+          "School leaving or transfer certificate showing date of birth"
+        ],
+        "ifMissing": "Use another document from the official Document Advisor list. Date of birth proof is mandatory for every passport application.",
+        "showIf": {},
+        "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
+      },
+      {
+        "id": "identity",
+        "name": "Proof of Identity with photograph",
+        "nameHi": "फोटो के साथ पहचान का प्रमाण",
+        "why": "Lets the PSK verify who the applicant is.",
+        "alternatives": [
+          "Aadhaar card",
+          "PAN card",
+          "Voter ID card",
+          "Driving licence",
+          "Government-issued photo identity card"
+        ],
+        "ifMissing": "Carry another photo identity document from the official list. Identity is verified from the documents you submit.",
+        "showIf": {},
+        "source": "https://www.passportindia.gov.in/psp/GettingStarted"
+      },
+      {
+        "id": "residence",
+        "name": "Proof of Residence",
+        "nameHi": "निवास का प्रमाण",
+        "why": "Police verification is carried out at the address you give.",
+        "alternatives": [
+          "Aadhaar card",
+          "Recent electricity or water bill",
+          "Bank passbook or statement with address",
+          "Rent agreement with landlord details",
+          "Parent's address proof (for minors)"
+        ],
+        "ifMissing": "Provide another address proof from the official Document Advisor. The address on the form must match this document.",
+        "showIf": {},
+        "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
+      },
+      {
+        "id": "nationality",
+        "name": "Proof of Nationality",
+        "nameHi": "राष्ट्रीयता का प्रमाण",
+        "why": "Shows that the applicant is an Indian citizen. It is usually covered by the birth certificate and identity documents.",
+        "alternatives": [
+          "Birth Certificate",
+          "Existing Indian passport (for renewal)"
+        ],
+        "ifMissing": "Check the official Document Advisor. Nationality is normally established by the birth certificate and identity proof.",
+        "showIf": {},
+        "source": "https://www.passportindia.gov.in/psp/GettingStarted"
+      },
+      {
+        "id": "oldPassport",
+        "name": "Existing passport (original)",
+        "nameHi": "मौजूदा पासपोर्ट (मूल)",
+        "why": "Needed to check the old details and decide the renewal category.",
+        "alternatives": [
+          "Previous passport booklet",
+          "For a lost passport: police FIR and the official lost-passport documents"
+        ],
+        "ifMissing": "For a lost passport, follow the official lost-passport process and carry the FIR. Otherwise a renewal cannot proceed.",
+        "showIf": {
+          "applicationType": "renewal"
+        },
+        "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
+      },
+      {
+        "id": "parentsPassport",
+        "name": "Parents' passport copies",
+        "nameHi": "माता-पिता के पासपोर्ट की कॉपी",
+        "why": "Official guidance asks minors to carry copies of parents' passports if the parents hold one.",
+        "alternatives": [
+          "Self-attested first and last pages of each parent's passport"
+        ],
+        "ifMissing": "If a parent does not hold a passport, carry that parent's identity and address proof instead. Confirm with your PSK.",
+        "showIf": {
+          "age": "minor"
+        },
+        "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
+      },
+      {
+        "id": "parentAddress",
+        "name": "Parent's address proof",
+        "nameHi": "माता-पिता का निवास प्रमाण",
+        "why": "A minor may use an address proof in a parent's name.",
+        "alternatives": [
+          "Parent's Aadhaar card",
+          "Parent's recent electricity bill",
+          "Parent's bank passbook with address"
+        ],
+        "ifMissing": "Use another parent address proof from the official list.",
+        "showIf": {
+          "age": "minor"
+        },
+        "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
+      },
+      {
+        "id": "governmentNoc",
+        "name": "Government / PSU Identity Certificate or NOC",
+        "nameHi": "सरकारी / PSU पहचान प्रमाण या एनओसी",
+        "why": "Government, PSU and statutory body employees must submit Annexure A (Identity Certificate), Annexure G (NOC) or Annexure H (Prior Intimation Letter).",
+        "alternatives": [
+          "Annexure A — Identity Certificate",
+          "Annexure G — No Objection Certificate",
+          "Annexure H — Prior Intimation Letter"
+        ],
+        "ifMissing": "Ask your employer for the correct annexure. Without it the application is incomplete.",
+        "showIf": {
+          "employment": "government"
+        },
+        "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
+      },
+      {
+        "id": "tatkaalDocuments",
+        "name": "Tatkaal supporting documents",
+        "nameHi": "तत्काल सहायक दस्तावेज़",
+        "why": "Tatkaal needs extra proof: adults submit 3 of the 13 acceptable documents, minors submit 2 of the 6.",
+        "alternatives": [
+          "Any 3 documents from the official Tatkaal list (adults)",
+          "Any 2 documents from the official Tatkaal list (minors)"
+        ],
+        "ifMissing": "Choose documents from the official Tatkaal list. Missing Tatkaal proof delays the application.",
+        "showIf": {
+          "serviceType": "tatkaal"
+        },
+        "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "The address on the application does not match the address proof.",
+        "fix": "Copy the address exactly as printed on your proof, and carry the original plus a self-attested copy.",
+        "source": "https://www.passportindia.gov.in/psp/GettingStarted"
+      },
+      {
+        "title": "Originals or self-attested photocopies are missing at the PSK.",
+        "fix": "Carry every original document and one self-attested photocopy of each. Photographs are taken at the PSK.",
+        "source": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp"
+      },
+      {
+        "title": "Incomplete Tatkaal supporting documents.",
+        "fix": "Adults need 3 of the 13 Tatkaal documents; minors need 2 of the 6. Check the official list before booking.",
+        "source": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Passport Seva — Fee structure",
+        "url": "https://www.passportindia.gov.in/psp/onlineHtml/feeDocument",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — Documents required for a fresh passport",
+        "url": "https://www.passportindia.gov.in/psp/docAdvisor/attachmentAdvFreshInp",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — Basic requirements",
+        "url": "https://www.passportindia.gov.in/psp/GettingStarted",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — How to apply",
+        "url": "https://www.passportindia.gov.in/psp/apply",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — Fee calculator",
+        "url": "https://www.passportindia.gov.in/psp/FeeCalculator",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — Services and FAQs",
+        "url": "https://services1.passportindia.gov.in/psp/FaqServicesAvailable",
+        "checked": "2026-12-11"
+      },
+      {
+        "label": "Passport Seva — National Call Centre",
+        "url": "https://www.passportindia.gov.in/psp/CallCenter",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Passport Seva — Contact us",
+        "url": "https://www.passportindia.gov.in/psp/ContactUs",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Passport Seva — Call centre FAQs",
+        "url": "https://www.passportindia.gov.in/psp/FaqCallCentre",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "Exact processing time is not published as a fixed number on the official pages checked. Confirm the current timeline with your Regional Passport Office.",
+      "The full category-specific document matrix is generated by the official Document Advisor. Select Normal/Tatkaal and Minor/Adult/Senior there for your exact list.",
+      "An RPO Lucknow advisory PDF showed ₹1,500 for a 36-page passport while the official fee page shows ₹2,500. Confirm the current fee on the official Fee Calculator before paying."
+    ]
+  },
+  {
+    "id": "driving-licence",
+    "name": "Driving Licence",
+    "nameHi": "ड्राइविंग लाइसेंस",
+    "icon": "Car",
+    "officialLink": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+    "whereToApply": "Apply on Sarathi (Parivahan) by selecting your state, filling Form 2 for a learner's licence or Form 4 for a permanent licence, uploading documents and paying the fee. Book a slot at your RTO for the learner's test and later the driving test. Carry originals and self-attested copies. The licence is sent by speed post after you pass.",
+    "fee": {
+      "summary": "Learner's licence ₹150 plus learner's test ₹50. Permanent licence: driving test ₹300 plus licence issue ₹200. RTO or user charges may be extra; confirm the total on Sarathi before paying.",
+      "rows": [
+        {
+          "category": "Learner's licence (Form 3), per class of vehicle",
+          "amount": "₹150"
+        },
+        {
+          "category": "Learner's licence test or repeat test",
+          "amount": "₹50"
+        },
+        {
+          "category": "Driving test or repeat test, per class of vehicle",
+          "amount": "₹300"
+        },
+        {
+          "category": "Issue of driving licence",
+          "amount": "₹200"
+        },
+        {
+          "category": "Addition of another class of vehicle",
+          "amount": "₹500"
+        }
+      ],
+      "note": "These are the central licensing fees listed by Parivahan. State RTO user charges may be added. Fees are not refunded if you miss a test.",
+      "source": "https://parivahan.gov.in/en/content/licensing-related-fees-charges"
+    },
+    "processingTime": {
+      "summary": "No fixed number of days is published. A learner's licence is issued after the preliminary test; a permanent licence is issued after the driving test and sent by speed post.",
+      "note": "Slot availability and RTO workload vary. Check Sarathi for your RTO's current timeline before booking.",
+      "source": "https://parivahan.gov.in/en/content/permanent-license"
+    },
+    "help": {
+      "intro": "For application, payment or slot problems, use the official Parivahan and Sarathi help channels. Papers Ready cannot book tests or check your licence status.",
+      "channels": [
+        {
+          "label": "Sarathi driving licence services",
+          "detail": "Apply, pay fees and book learner's or driving test slots for your state.",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do"
+        },
+        {
+          "label": "Parivahan helpdesk",
+          "value": "helpdesk-sarathi@gov.in",
+          "detail": "Email support for learner's licence and driving licence issues. The official contact page does not list a Sarathi phone number.",
+          "url": "https://parivahan.gov.in/en/content/contact-us"
+        },
+        {
+          "label": "Parivahan FAQs",
+          "detail": "Official answers about licences, fees, forms and RTO services.",
+          "url": "https://parivahan.gov.in/en/content/faq"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to Parivahan or any RTO. Never share OTPs or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-12",
+    "questions": [
+      {
+        "id": "applicationType",
+        "label": "Are you applying for a learner's licence or a permanent driving licence?",
+        "labelHi": "क्या आप लर्नर लाइसेंस या स्थायी ड्राइविंग लाइसेंस के लिए आवेदन कर रहे हैं?",
+        "options": [
+          {
+            "value": "learner",
+            "label": "Learner's licence",
+            "labelHi": "लर्नर लाइसेंस"
+          },
+          {
+            "value": "permanent",
+            "label": "Permanent driving licence",
+            "labelHi": "स्थायी ड्राइविंग लाइसेंस"
+          }
+        ]
+      },
+      {
+        "id": "vehicleType",
+        "label": "Which type of vehicle is the licence for?",
+        "labelHi": "लाइसेंस किस प्रकार के वाहन के लिए है?",
+        "options": [
+          {
+            "value": "private",
+            "label": "Private / non-transport vehicle",
+            "labelHi": "निजी / गैर-परिवहन वाहन"
+          },
+          {
+            "value": "transport",
+            "label": "Transport / commercial vehicle (age 20+)",
+            "labelHi": "परिवहन / वाणिज्यिक वाहन (आयु 20+)"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "label": "How old is the applicant?",
+        "labelHi": "आवेदक की उम्र कितनी है?",
+        "options": [
+          {
+            "value": "minor",
+            "label": "16–17 (learner's licence only, motorcycle without gear)",
+            "labelHi": "16–17 (केवल लर्नर लाइसेंस, बिना गियर वाली मोटरसाइकिल)"
+          },
+          {
+            "value": "adult",
+            "label": "18–39",
+            "labelHi": "18–39"
+          },
+          {
+            "value": "fortyPlus",
+            "label": "40 or older",
+            "labelHi": "40 या अधिक"
+          }
+        ]
+      },
+      {
+        "id": "training",
+        "label": "Did the applicant train at a driving school?",
+        "labelHi": "क्या आवेदक ने ड्राइविंग स्कूल में प्रशिक्षण लिया है?",
+        "options": [
+          {
+            "value": "school",
+            "label": "Yes, a driving school",
+            "labelHi": "हाँ, ड्राइविंग स्कूल"
+          },
+          {
+            "value": "other",
+            "label": "No / self-practice",
+            "labelHi": "नहीं / स्वयं अभ्यास"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "ageAddressProof",
+        "name": "Proof of age and address",
+        "nameHi": "आयु और पते का प्रमाण",
+        "why": "Form 2 requires proof of age and address. One document can serve both if it shows both details.",
+        "alternatives": [
+          "Aadhaar card",
+          "Electoral roll",
+          "Indian passport",
+          "School certificate",
+          "Birth certificate",
+          "Life insurance policy",
+          "Pay slip from a government office or local body",
+          "Affidavit sworn before an Executive Magistrate, First Class Judicial Magistrate or Notary Public"
+        ],
+        "ifMissing": "Use another document from the official Form 2 annexure. If none is available, the licensing authority may accept an affidavit sworn before an Executive Magistrate, First Class Judicial Magistrate or Notary Public.",
+        "showIf": {},
+        "source": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-2.pdf"
+      },
+      {
+        "id": "form1",
+        "name": "Form 1 — self-declaration of physical fitness",
+        "nameHi": "फॉर्म 1 — शारीरिक फिटनेस का स्व-घोषणा पत्र",
+        "why": "Every learner's and driving licence application for a non-transport vehicle needs this declaration.",
+        "alternatives": [
+          "Form 1 self-declaration signed by the applicant",
+          "Form 1 downloaded from Parivahan and filled at the RTO"
+        ],
+        "ifMissing": "Download Form 1 from the official Parivahan forms page and fill it before your visit. A medical certificate in Form 1A is needed instead for transport vehicles and applicants aged 40 or older.",
+        "showIf": {},
+        "source": "https://parivahan.gov.in/en/forms-all?field_form_category_target_id=14"
+      },
+      {
+        "id": "photograph",
+        "name": "Passport-size photographs",
+        "nameHi": "पासपोर्ट साइज़ फोटो",
+        "why": "Form 2 needs a recent passport-size photograph; online applications upload a photo of not more than 50 KB.",
+        "alternatives": [
+          "Recent colour passport-size photograph",
+          "Digital photograph (JPEG, up to 50 KB) for the online form"
+        ],
+        "ifMissing": "Carry spare passport-size photographs. The RTO may also take a photograph for the licence.",
+        "showIf": {},
+        "source": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-2.pdf"
+      },
+      {
+        "id": "learnerLicence",
+        "name": "Valid learner's licence",
+        "nameHi": "वैध लर्नर लाइसेंस",
+        "why": "A permanent driving licence application needs a learner's licence for the same class, held for at least 30 days.",
+        "alternatives": [
+          "Physical learner's licence",
+          "Digital learner's licence from DigiLocker or mParivahan"
+        ],
+        "ifMissing": "Apply for or renew the learner's licence first. You cannot take the permanent driving test without a valid learner's licence for that class.",
+        "showIf": {
+          "applicationType": "permanent"
+        },
+        "source": "https://parivahan.gov.in/en/content/permanent-license"
+      },
+      {
+        "id": "form1ATransport",
+        "name": "Form 1A — medical certificate (transport vehicle)",
+        "nameHi": "फॉर्म 1A — मेडिकल सर्टिफिकेट (परिवहन वाहन)",
+        "why": "A transport vehicle licence needs a medical certificate in Form 1A from a registered medical practitioner.",
+        "alternatives": [
+          "Form 1A completed by a registered medical practitioner",
+          "Form 1A with the doctor's seal and signature across the photograph"
+        ],
+        "ifMissing": "Get Form 1A from a registered medical practitioner. It is valid for one year. Without it the application is incomplete.",
+        "showIf": {
+          "vehicleType": "transport"
+        },
+        "source": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-1A.pdf"
+      },
+      {
+        "id": "form1AAge",
+        "name": "Form 1A — medical certificate (age 40+)",
+        "nameHi": "फॉर्म 1A — मेडिकल सर्टिफिकेट (40 वर्ष या अधिक)",
+        "why": "Applicants aged 40 or older need a medical certificate in Form 1A, even for a private vehicle.",
+        "alternatives": [
+          "Form 1A completed by a registered medical practitioner",
+          "Form 1A with the doctor's seal and signature across the photograph"
+        ],
+        "ifMissing": "Get Form 1A from a registered medical practitioner. It is valid for one year. Without it the application is incomplete.",
+        "showIf": {
+          "age": "fortyPlus",
+          "vehicleType": "private"
+        },
+        "source": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-1A.pdf"
+      },
+      {
+        "id": "form5",
+        "name": "Form 5 — driving school certificate",
+        "nameHi": "फॉर्म 5 — ड्राइविंग स्कूल प्रमाण पत्र",
+        "why": "If you trained at a driving school, its certificate in Form 5 can be submitted with the permanent licence application.",
+        "alternatives": [
+          "Form 5 issued by the driving school",
+          "Driving school certificate in the prescribed Form 5"
+        ],
+        "ifMissing": "If you did not train at a driving school, this is not required. If you did, ask the school for Form 5.",
+        "showIf": {
+          "applicationType": "permanent",
+          "training": "school"
+        },
+        "source": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-5.pdf"
+      },
+      {
+        "id": "parentConsent",
+        "name": "Parent or guardian consent",
+        "nameHi": "माता-पिता या अभिभावक की सहमति",
+        "why": "An applicant under 18 can get a learner's licence for a motorcycle without gear only with the written consent of a parent or guardian.",
+        "alternatives": [
+          "Written consent signed by a parent or guardian",
+          "Parent or guardian declaration on the prescribed form"
+        ],
+        "ifMissing": "A minor cannot apply without a parent's or guardian's written consent. Bring the signed consent and the guardian's ID.",
+        "showIf": {
+          "age": "minor"
+        },
+        "source": "https://parivahan.gov.in/en/content/learners-license"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Taking the permanent driving test before the learner's licence is 30 days old.",
+        "fix": "Wait at least 30 days from the learner's licence issue date, and carry the valid learner's licence for the same class of vehicle.",
+        "source": "https://parivahan.gov.in/en/content/permanent-license"
+      },
+      {
+        "title": "Using an age or address proof that is not on the official Form 2 list, or where the details do not match.",
+        "fix": "Choose a document from the Form 2 annexure, carry the original plus a self-attested copy, and make sure the name, date of birth and address match the application.",
+        "source": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-2.pdf"
+      },
+      {
+        "title": "Missing Form 1A for a transport vehicle or an applicant aged 40 or older.",
+        "fix": "Get Form 1A from a registered medical practitioner. It is valid for one year and must have the doctor's seal and signature across the photograph.",
+        "source": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-1A.pdf"
+      },
+      {
+        "title": "Applying below the minimum age for the licence type.",
+        "fix": "Wait until you are 18 for a non-transport licence or 20 for a transport vehicle licence. A 16–17 year-old can only get a learner's licence for a motorcycle without gear, with a guardian's written consent.",
+        "source": "https://parivahan.gov.in/en/content/learners-license"
+      },
+      {
+        "title": "Arriving for the driving test without a vehicle of the correct class.",
+        "fix": "Bring a vehicle of the type to which the application relates. The officer will test you in that vehicle.",
+        "source": "https://parivahan.gov.in/en/content/permanent-license"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Parivahan — Learner's licence rules and age limits",
+        "url": "https://parivahan.gov.in/en/content/learners-license",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Parivahan — Permanent licence procedure",
+        "url": "https://parivahan.gov.in/en/content/permanent-license",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Parivahan — Licensing fees and charges",
+        "url": "https://parivahan.gov.in/en/content/licensing-related-fees-charges",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Parivahan — Form 2 and document annexure",
+        "url": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-2.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Parivahan — Form 1A medical certificate",
+        "url": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-1A.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Parivahan — Form 5 driving school certificate",
+        "url": "https://parivahan.gov.in/sites/default/files/DownloadForm/cmvr/FORM-5.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Parivahan — Downloadable licence forms",
+        "url": "https://parivahan.gov.in/en/forms-all?field_form_category_target_id=14",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Parivahan — Contact us",
+        "url": "https://parivahan.gov.in/en/content/contact-us",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Parivahan — Frequently asked questions",
+        "url": "https://parivahan.gov.in/en/content/faq",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Sarathi — Driving licence services",
+        "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "State RTOs may add user charges or ask for local documents. Confirm the total fee and exact document list on your state's Sarathi portal.",
+      "No fixed processing time is published. Ask your RTO or track the application on Sarathi.",
+      "Form 1A is shown for transport vehicles and applicants aged 40 or older. Some RTO pages describe the age rule differently; confirm with your RTO.",
+      "Parivahan says an applicant under 18 may get a learner's licence for a motorcycle without gear with a guardian's consent. Vehicle-class rules for 16–17 year-olds can vary by state; confirm on Sarathi."
+    ]
+  },
+  {
+    "id": "pan",
+    "name": "PAN Card",
+    "nameHi": "पैन कार्ड",
+    "icon": "CreditCard",
+    "officialLink": "https://tinpan.proteantech.in/services/pan/pan-index.html",
+    "whereToApply": "Apply online on Protean (tinpan.proteantech.in) or UTIITSL, or visit a Protean TIN-Facilitation Centre or PAN Centre. Choose the paperless e-KYC and e-Sign route if you want to avoid posting papers. With the physical mode, post the signed acknowledgement, photographs and documents to Protean so they reach within 15 days. A correction or reprint uses the same online route.",
+    "fee": {
+      "summary": "A physical PAN card costs ₹107 at a centre or by physical mode, or ₹101 with paperless e-KYC and e-Sign. An e-PAN only costs ₹72, or ₹66 paperless. Sending a physical card outside India costs ₹1,017, or ₹1,011 paperless. e-Sign adds ₹5.90.",
+      "rows": [
+        {
+          "category": "Physical PAN card, Indian address",
+          "amount": "₹107 (₹91 + taxes)"
+        },
+        {
+          "category": "Physical PAN card, Indian address, paperless e-KYC / e-Sign",
+          "amount": "₹101 (₹86 + taxes)"
+        },
+        {
+          "category": "Physical PAN card, foreign address",
+          "amount": "₹1,017 (₹862 + taxes)"
+        },
+        {
+          "category": "Physical PAN card, foreign address, paperless",
+          "amount": "₹1,011 (₹857 + taxes)"
+        },
+        {
+          "category": "e-PAN only, Indian or foreign address",
+          "amount": "₹72 (₹61 + taxes)"
+        },
+        {
+          "category": "e-PAN only, paperless",
+          "amount": "₹66 (₹56 + taxes)"
+        },
+        {
+          "category": "e-Sign add-on, if selected",
+          "amount": "₹5.90"
+        }
+      ],
+      "note": "These are Protean's tax-inclusive charges. The Income Tax Department page shows ₹91 plus GST and an older ₹105 figure for an Indian address. Confirm the total on the payment page before paying.",
+      "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html"
+    },
+    "processingTime": {
+      "summary": "Normally about two weeks to process the application and dispatch the PAN card, if the application is in order.",
+      "note": "Track the application after 3 days with the 15-digit acknowledgement number. The e-PAN may reach your email before the physical card, and postal delivery can take longer.",
+      "source": "https://tinpan.proteantech.in/services/pan/pan-introduction.html"
+    },
+    "help": {
+      "intro": "For application, payment, document or status problems, use Protean's official channels. Papers Ready cannot apply for PAN, correct your data or check your status.",
+      "channels": [
+        {
+          "label": "Protean PAN call centre",
+          "value": "08069708080",
+          "detail": "IVR support and application status. Some older Protean pages still show 020-27218080.",
+          "url": "https://tinpan.proteantech.in/customer-care.html"
+        },
+        {
+          "label": "Protean WhatsApp",
+          "value": "8096078080",
+          "detail": "Real-time status updates on WhatsApp.",
+          "url": "https://tinpan.proteantech.in/customer-care.html"
+        },
+        {
+          "label": "Track PAN status",
+          "detail": "Use the 15-digit acknowledgement number after 3 days.",
+          "url": "https://tin.tin.proteantech.in/pantan/StatusTrack.html"
+        },
+        {
+          "label": "Find a PAN centre",
+          "detail": "Locate a Protean TIN-Facilitation Centre or PAN Centre for in-person help.",
+          "url": "https://tinpan.proteantech.in/tin-pan-center.html"
+        },
+        {
+          "label": "Income Tax PAN services",
+          "detail": "Official overview and links to apply or track a PAN application.",
+          "url": "https://www.incometaxindia.gov.in/pan"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to Protean or the Income Tax Department. Never share OTPs or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-12",
+    "questions": [
+      {
+        "id": "applicationType",
+        "label": "Are you applying for a new PAN or correcting an existing PAN?",
+        "labelHi": "क्या आप नया पैन बना रहे हैं या मौजूदा पैन में सुधार कर रहे हैं?",
+        "options": [
+          {
+            "value": "new",
+            "label": "New PAN",
+            "labelHi": "नया पैन"
+          },
+          {
+            "value": "correction",
+            "label": "Correction or reprint of an existing PAN",
+            "labelHi": "मौजूदा पैन में सुधार या दोबारा कार्ड"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "label": "How old is the applicant?",
+        "labelHi": "आवेदक की उम्र कितनी है?",
+        "options": [
+          {
+            "value": "adult",
+            "label": "18 or older",
+            "labelHi": "18 या अधिक"
+          },
+          {
+            "value": "minor",
+            "label": "Under 18",
+            "labelHi": "18 से कम"
+          }
+        ]
+      },
+      {
+        "id": "residence",
+        "label": "Where does the applicant live?",
+        "labelHi": "आवेदक कहाँ रहता है?",
+        "options": [
+          {
+            "value": "india",
+            "label": "In India",
+            "labelHi": "भारत में"
+          },
+          {
+            "value": "abroad",
+            "label": "Outside India (Indian citizen)",
+            "labelHi": "भारत के बाहर (भारतीय नागरिक)"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "poi",
+        "name": "Proof of identity (POI)",
+        "nameHi": "पहचान का प्रमाण (POI)",
+        "why": "The application needs a copy of a document that bears the applicant's name exactly as it is written on the form.",
+        "alternatives": [
+          "Aadhaar card",
+          "Indian passport",
+          "Voter photo identity card",
+          "Driving licence",
+          "Ration card with the applicant's photograph",
+          "Photo identity card issued by the Central Government, a State Government or a PSU",
+          "Pensioner card with photograph",
+          "CGHS or ECHS photo card",
+          "Identity certificate in the prescribed format signed by an MP, MLA, Municipal Councillor or Gazetted Officer (original)"
+        ],
+        "ifMissing": "Use another document from the official Form 93 list, or get the identity certificate in the prescribed format signed by an MP, MLA, Municipal Councillor or Gazetted Officer. The name must match the application.",
+        "showIf": {},
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "id": "poa",
+        "name": "Proof of address (POA)",
+        "nameHi": "पते का प्रमाण (POA)",
+        "why": "The address on the application must be supported by a document in the applicant's name.",
+        "alternatives": [
+          "Aadhaar card",
+          "Indian passport",
+          "Voter photo identity card",
+          "Driving licence",
+          "Spouse's Indian passport",
+          "Post office passbook with the applicant's address",
+          "Latest property tax assessment order",
+          "Domicile certificate issued by the Government",
+          "Allotment letter of accommodation issued by the Central or State Government, not more than 3 years old",
+          "Property registration document",
+          "Electricity, landline, broadband, water or piped gas bill, not more than 3 months old",
+          "Bank, depository or credit card statement, not more than 3 months old",
+          "Employer certificate in the prescribed format (original)",
+          "Address certificate in the prescribed format signed by an MP, MLA, Municipal Councillor or Gazetted Officer (original)"
+        ],
+        "ifMissing": "Use another document from the official POA list, and make sure it shows the address written on the application. If none is available, get the address certificate in the prescribed format from an MP, MLA, Municipal Councillor or Gazetted Officer.",
+        "showIf": {
+          "residence": "india"
+        },
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "id": "podb",
+        "name": "Proof of date of birth (PODB)",
+        "nameHi": "जन्मतिथि का प्रमाण (PODB)",
+        "why": "An individual application must show the applicant's name and full date of birth.",
+        "alternatives": [
+          "Birth certificate issued by the municipal authority or Registrar of Births and Deaths",
+          "Matriculation certificate or mark sheet of a recognised board",
+          "Indian passport",
+          "Driving licence",
+          "Voter photo identity card",
+          "Domicile certificate issued by the Government",
+          "Government or PSU photo identity card",
+          "CGHS or ECHS photo card",
+          "Pension payment order",
+          "Marriage certificate issued by the Registrar of Marriages",
+          "Original affidavit sworn before a magistrate stating the date of birth"
+        ],
+        "ifMissing": "Use another document from the official list that shows the applicant's name and full date of birth. For a birth on or after 01.10.2023, a municipal birth certificate is mandatory. An original affidavit sworn before a magistrate is also listed as an option.",
+        "showIf": {},
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "id": "photographs",
+        "name": "Two recent colour photographs",
+        "nameHi": "दो हालिया रंगीन फोटो",
+        "why": "Individual applicants must affix two recent 3.5 cm × 2.5 cm colour photographs with a white background in the space on the form.",
+        "alternatives": [
+          "Two recent colour photographs, 3.5 cm × 2.5 cm, white background",
+          "A digital photograph for the online paperless route, if the portal asks for one"
+        ],
+        "ifMissing": "Get two recent colour passport-style photographs with a white background. Do not staple or clip them. Affix them to the form and sign across the left photograph so the signature touches both the photo and the form.",
+        "showIf": {},
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html"
+      },
+      {
+        "id": "signature",
+        "name": "Signature on the form",
+        "nameHi": "फॉर्म पर हस्ताक्षर",
+        "why": "The application must be signed by the applicant. A left thumb impression is allowed only with the prescribed attestation if the applicant cannot sign.",
+        "alternatives": [
+          "Signature in the space provided on the form or acknowledgement",
+          "Left thumb impression attested by a Magistrate, Notary Public or Gazetted Officer, if the applicant cannot sign"
+        ],
+        "ifMissing": "Do not leave the signature space blank. If the applicant cannot sign, use a left thumb impression in black ink and get it attested by a Magistrate, Notary Public or Gazetted Officer.",
+        "showIf": {},
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html"
+      },
+      {
+        "id": "existingPan",
+        "name": "Existing PAN card or allotment letter",
+        "nameHi": "मौजूदा पैन कार्ड या आवंटन पत्र",
+        "why": "A correction or reprint application needs proof of the PAN already held.",
+        "alternatives": [
+          "Copy of the PAN card",
+          "Copy of the PAN allotment letter"
+        ],
+        "ifMissing": "Only the PAN card or the PAN allotment letter is accepted as proof of PAN. If neither is available, the application may be accepted on a good-effort basis; confirm with the PAN centre.",
+        "showIf": {
+          "applicationType": "correction"
+        },
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html"
+      },
+      {
+        "id": "correctionProof",
+        "name": "Proof supporting the correction",
+        "nameHi": "सुधार का सहायक प्रमाण",
+        "why": "A change in name, date of birth, parent's name or another field needs a specific supporting document.",
+        "alternatives": [
+          "Marriage certificate, marriage invitation card, gazette notification or passport showing the spouse's name (name change after marriage)",
+          "Gazette notification or gazetted officer certificate (name change for other reasons)",
+          "Correct proof of identity showing the correct date of birth (date of birth change)",
+          "Gazette notification (change in father's or mother's name)"
+        ],
+        "ifMissing": "Attach the specific proof for the field being corrected. Without it, the correction can be rejected. Check the official correction table for the exact document for your change.",
+        "showIf": {
+          "applicationType": "correction"
+        },
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html"
+      },
+      {
+        "id": "guardianDocs",
+        "name": "Parent or guardian's identity and address proof",
+        "nameHi": "माता-पिता या अभिभावक के पहचान और पते के दस्तावेज",
+        "why": "For a minor, a parent's or guardian's proof of identity and address is accepted along with the minor's own documents.",
+        "alternatives": [
+          "Parent's or guardian's Aadhaar card",
+          "Parent's or guardian's Indian passport",
+          "Parent's or guardian's voter ID or driving licence",
+          "Any other POI and POA from the official list in the parent's or guardian's name"
+        ],
+        "ifMissing": "A minor's application needs a parent's or guardian's POI and POA. Carry the originals and copies, and make sure the names match the minor's application.",
+        "showIf": {
+          "age": "minor"
+        },
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "id": "nriAddressProof",
+        "name": "Proof of address outside India",
+        "nameHi": "विदेश में पते का प्रमाण",
+        "why": "An Indian citizen living outside India must give a bank statement from the country of residence or an NRE bank account statement, not more than three months old.",
+        "alternatives": [
+          "Bank account statement in the country of residence, not more than 3 months old",
+          "NRE bank account statement, not more than 3 months old"
+        ],
+        "ifMissing": "Use a recent bank statement from the country of residence or an NRE account statement. The address must match the address in the application.",
+        "showIf": {
+          "residence": "abroad"
+        },
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "The name, address or date of birth on the documents does not match the application.",
+        "fix": "Use documents that show the same spelling and details as the form. If a detail has changed, apply for the correction and attach the specific proof for that change.",
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "title": "Photographs are stapled or clipped instead of affixed, or are not signed across.",
+        "fix": "Affix two recent 3.5 cm × 2.5 cm colour photographs with a white background. Sign across the left photograph so part of the signature is on the photo and part on the form.",
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html"
+      },
+      {
+        "title": "Posting the physical documents after the 15-day window.",
+        "fix": "If you choose the physical mode, send the signed acknowledgement, photographs and POI, POA and PODB so they reach Protean within 15 days of the online application. The paperless e-KYC and e-Sign route avoids posting.",
+        "source": "https://tinpan.proteantech.in/services/pan/form-form_93-form_94.html"
+      },
+      {
+        "title": "A minor's application without the parent's or guardian's documents.",
+        "fix": "Attach the parent's or guardian's POI and POA along with the minor's Aadhaar and other documents. Make sure the names match across the papers.",
+        "source": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html"
+      },
+      {
+        "title": "A correction application without proof of the change.",
+        "fix": "Attach the specific proof for the field being corrected, such as a marriage certificate, gazette notification or correct date-of-birth proof. A correction without supporting proof can be rejected.",
+        "source": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Protean — PAN introduction: process, fees and two-week timeline",
+        "url": "https://tinpan.proteantech.in/services/pan/pan-introduction.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Documents for Form 93/94 (POI, POA, PODB)",
+        "url": "https://tinpan.proteantech.in/services/pan/documents-form_93-form_94.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — New PAN FAQ: forms, fees, photos and status",
+        "url": "https://tinpan.proteantech.in/faqs/pan/faq-pan-procedure.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Correction and reprint FAQ",
+        "url": "https://tinpan.proteantech.in/faqs/pan/faq-pan-reqfornewpan.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Steps for online PAN application and 15-day document deadline",
+        "url": "https://tinpan.proteantech.in/services/pan/form-form_93-form_94.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Apply for PAN",
+        "url": "https://tinpan.proteantech.in/services/pan/pan-index.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Find a PAN centre",
+        "url": "https://tinpan.proteantech.in/tin-pan-center.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Customer care",
+        "url": "https://tinpan.proteantech.in/customer-care.html",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Income Tax Department — Apply for PAN",
+        "url": "https://www.incometaxindia.gov.in/tax-services/apply-for-pan",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Income Tax Department — PAN",
+        "url": "https://www.incometaxindia.gov.in/pan",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Protean — Track PAN status",
+        "url": "https://tin.tin.proteantech.in/pantan/StatusTrack.html",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "Protean's current fee table says ₹107 inclusive of taxes for a physical PAN card with an Indian address. The Income Tax Department page shows ₹91 plus GST, and another page shows an older ₹105 figure. Confirm the total on the payment page.",
+      "Protean's FAQ accepts Aadhaar as proof of date of birth, but the Form 93 document table marks Aadhaar as not accepted for date of birth. Carry a birth certificate, matriculation certificate or another listed PODB and confirm with the centre.",
+      "The published processing time is 'normally two weeks'. It is not a guaranteed date, and postal delivery can take longer.",
+      "The Income Tax Department now lists Form 93/94/95/96, while some Protean pages still use Form 49A/49AA. Use whichever form the official portal opens for you and confirm the current version at the centre."
+    ]
+  },
+  {
+    "id": "aadhaar-update",
+    "name": "Aadhaar Update",
+    "nameHi": "आधार अपडेट",
+    "icon": "Fingerprint",
+    "officialLink": "https://uidai.gov.in/en/updating-data-on-aadhaar",
+    "whereToApply": "Update your address online on myAadhaar (myaadhaar.uidai.gov.in) if your mobile number is registered with Aadhaar. For a name, date of birth, mobile, email or biometric update, visit an Aadhaar Seva Kendra or enrolment centre with the original documents. The centre scans and returns your originals. You can book an appointment and find a centre on the UIDAI website.",
+    "fee": {
+      "summary": "At an Aadhaar centre, a separate demographic update costs ₹75, a biometric update costs ₹125 and a document update costs ₹75. Document update on myAadhaar is free until 14.06.2027. A demographic update done at the same time as a biometric update is free.",
+      "rows": [
+        {
+          "category": "Demographic update at an Aadhaar centre (name, gender, DOB, address, mobile or email), done separately",
+          "amount": "₹75"
+        },
+        {
+          "category": "Biometric update at an Aadhaar centre (fingerprints, iris or photo)",
+          "amount": "₹125"
+        },
+        {
+          "category": "Document update at an Aadhaar centre",
+          "amount": "₹75"
+        },
+        {
+          "category": "Document update on myAadhaar",
+          "amount": "Free until 14.06.2027"
+        },
+        {
+          "category": "Demographic update done at the same time as a biometric update",
+          "amount": "Free (biometric fee applies)"
+        },
+        {
+          "category": "Email update through the Aadhaar App",
+          "amount": "Free until 31.12.2026"
+        },
+        {
+          "category": "Mandatory biometric update at age 5–7 or 15–17",
+          "amount": "Free"
+        }
+      ],
+      "note": "UIDAI's Aadhaar Seva Kendra page (updated 10 Dec 2026) lists these amounts. Older regulations and FAQ pages still show ₹50 for demographic or document updates and ₹100 for biometric updates, and the myAadhaar FAQ says online address update is ₹50. Confirm the fee on the portal or at the centre before paying.",
+      "source": "https://uidai.gov.in/en/aadhaar-seva-kendra"
+    },
+    "processingTime": {
+      "summary": "Aadhaar updates typically take 30 to 90 days. UIDAI says 90% of update requests are completed within 30 days.",
+      "note": "The exact time depends on the update and verification. Track the request with the URN or SRN from your acknowledgement. If it is pending beyond 90 days, call 1947 or file a grievance.",
+      "source": "https://uidai.gov.in/en/enrolment-and-update"
+    },
+    "help": {
+      "intro": "For update, document, appointment or status problems, use UIDAI's official channels. Papers Ready cannot update Aadhaar or check your request.",
+      "channels": [
+        {
+          "label": "UIDAI helpline",
+          "value": "1947",
+          "detail": "Toll-free help for Aadhaar enrolment, update and grievance questions.",
+          "url": "https://uidai.gov.in/en/help"
+        },
+        {
+          "label": "UIDAI email",
+          "value": "help@uidai.gov.in",
+          "detail": "Email support for Aadhaar update and grievance issues.",
+          "url": "https://uidai.gov.in/en/help"
+        },
+        {
+          "label": "Check update status",
+          "detail": "Track an online or centre request with the URN or SRN.",
+          "url": "https://myaadhaar.uidai.gov.in/checkUpdateStatus"
+        },
+        {
+          "label": "Book an appointment or find a centre",
+          "detail": "Find an Aadhaar Seva Kendra or enrolment centre and book a slot.",
+          "url": "https://uidai.gov.in/en/aadhaar-seva-kendra"
+        },
+        {
+          "label": "myAadhaar grievance portal",
+          "detail": "File a complaint with your EID, URN or SRN if an update is delayed.",
+          "url": "https://myaadhaar.uidai.gov.in/grievance-feedback/en"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to UIDAI. Never share OTPs or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-12",
+    "questions": [
+      {
+        "id": "updateType",
+        "label": "What do you want to update in Aadhaar?",
+        "labelHi": "आप आधार में क्या अपडेट करना चाहते हैं?",
+        "options": [
+          {
+            "value": "address",
+            "label": "Address",
+            "labelHi": "पता"
+          },
+          {
+            "value": "name",
+            "label": "Name",
+            "labelHi": "नाम"
+          },
+          {
+            "value": "dateOfBirth",
+            "label": "Date of birth",
+            "labelHi": "जन्मतिथि"
+          },
+          {
+            "value": "mobileOrEmail",
+            "label": "Mobile number or email",
+            "labelHi": "मोबाइल नंबर या ईमेल"
+          },
+          {
+            "value": "biometric",
+            "label": "Biometric details (photo, fingerprints, iris)",
+            "labelHi": "बायोमेट्रिक जानकारी (फोटो, फिंगरप्रिंट, आईरिस)"
+          }
+        ]
+      },
+      {
+        "id": "mode",
+        "label": "How do you want to make the update?",
+        "labelHi": "आप अपडेट कैसे करना चाहते हैं?",
+        "options": [
+          {
+            "value": "online",
+            "label": "Online on myAadhaar",
+            "labelHi": "myAadhaar पर ऑनलाइन"
+          },
+          {
+            "value": "centre",
+            "label": "At an Aadhaar Seva Kendra or enrolment centre",
+            "labelHi": "आधार सेवा केंद्र या नामांकन केंद्र पर"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "label": "Is the applicant 18 or older?",
+        "labelHi": "क्या आवेदक 18 वर्ष या अधिक है?",
+        "options": [
+          {
+            "value": "adult",
+            "label": "18 or older",
+            "labelHi": "18 या अधिक"
+          },
+          {
+            "value": "minor",
+            "label": "Under 18",
+            "labelHi": "18 से कम"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaarCopy",
+        "name": "Aadhaar number or e-Aadhaar",
+        "nameHi": "आधार नंबर या ई-आधार",
+        "why": "Every update request is linked to the Aadhaar number. Carry the Aadhaar or a downloaded e-Aadhaar.",
+        "alternatives": [
+          "Aadhaar card",
+          "e-Aadhaar downloaded from myAadhaar",
+          "mAadhaar app",
+          "Aadhaar letter"
+        ],
+        "ifMissing": "Download e-Aadhaar from myAadhaar or open mAadhaar. The Aadhaar number is needed to place an update request.",
+        "showIf": {},
+        "source": "https://uidai.gov.in/en/updating-data-on-aadhaar"
+      },
+      {
+        "id": "poa",
+        "name": "Proof of address (POA)",
+        "nameHi": "पते का प्रमाण (POA)",
+        "why": "An address update needs a valid POA in the applicant's name, with an address that matches the request.",
+        "alternatives": [
+          "Indian passport",
+          "Bank passbook with name and photograph, signed and stamped by the bank",
+          "Bank, post office or credit card statement, not more than 3 months old",
+          "Ration card",
+          "Voter ID or e-Voter ID",
+          "Driving licence",
+          "Electricity, water, gas, landline or broadband bill, not more than 3 months old",
+          "Registered rent, lease or leave-and-licence agreement",
+          "Property tax receipt, not more than 1 year old",
+          "Certificate in the UIDAI standard format issued by an MP, MLA, Municipal Councillor, Tehsildar or Gazetted Officer",
+          "Self-declaration from the Head of Family, with the Head of Family's consent"
+        ],
+        "ifMissing": "Use another POA from UIDAI's list. If no document is in your name, use the Head of Family based address update with the family member's Aadhaar and consent, or get a certificate in the UIDAI standard format.",
+        "showIf": {
+          "updateType": "address"
+        },
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "id": "poiName",
+        "name": "Proof of identity for the name update",
+        "nameHi": "नाम अपडेट के लिए पहचान का प्रमाण",
+        "why": "A name update needs a POI with the applicant's name and photograph. A full or first-name change also needs a Gazette notification.",
+        "alternatives": [
+          "Gazette notification of the name change, plus an old POI with photograph (full or first-name change)",
+          "Marriage certificate with photograph, plus an old POI with photograph",
+          "Divorce decree, plus an old POI with photograph",
+          "Adoption certificate, plus an old POI with photograph",
+          "Indian passport",
+          "PAN or e-PAN",
+          "Voter ID or e-Voter ID",
+          "Driving licence",
+          "Ration card with photograph",
+          "Government or PSU photo identity card"
+        ],
+        "ifMissing": "Use a valid POI with a photograph and the new name. For a full or first-name change, get the Gazette notification and carry an old POI with your photograph.",
+        "showIf": {
+          "updateType": "name"
+        },
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "id": "dobProof",
+        "name": "Proof of date of birth (DOB)",
+        "nameHi": "जन्मतिथि का प्रमाण",
+        "why": "A date of birth update needs a DOB document in the applicant's name with the correct date.",
+        "alternatives": [
+          "Birth certificate",
+          "Indian passport",
+          "PAN or e-PAN",
+          "Marksheet or certificate issued by a recognised board or university",
+          "School leaving certificate, transfer certificate or school records with name and date of birth",
+          "Central or State pension payment order",
+          "CGHS, ECHS or Medi-Claim card with photo and date of birth",
+          "Certificate in the UIDAI standard format issued by a Gazetted Officer, EPFO officer or recognised educational institution"
+        ],
+        "ifMissing": "Use another DOB document from UIDAI's list that shows the applicant's name and correct date of birth. A date of birth can be updated only once; further changes need exception handling.",
+        "showIf": {
+          "updateType": "dateOfBirth"
+        },
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "id": "registeredMobile",
+        "name": "Mobile number registered with Aadhaar",
+        "nameHi": "आधार से जुड़ा मोबाइल नंबर",
+        "why": "An online address update needs an OTP on the mobile number registered with Aadhaar.",
+        "alternatives": [
+          "The mobile number registered with Aadhaar",
+          "If no mobile is registered, visit a centre to update it first"
+        ],
+        "ifMissing": "If your mobile number is not registered with Aadhaar, visit an Aadhaar Seva Kendra to update the mobile number first. Without the registered mobile, the online address update cannot be completed.",
+        "showIf": {
+          "updateType": "address",
+          "mode": "online"
+        },
+        "source": "https://uidai.gov.in/en/updating-data-on-aadhaar"
+      },
+      {
+        "id": "guardianConsent",
+        "name": "Parent or guardian consent and relationship proof",
+        "nameHi": "माता-पिता या अभिभावक की सहमति और संबंध का प्रमाण",
+        "why": "For an applicant below 18, a parent or guardian must give consent and authenticate the update at the centre.",
+        "alternatives": [
+          "Parent's or guardian's Aadhaar and biometric authentication at the centre",
+          "Birth certificate showing the parent's name",
+          "Document proving legal guardianship issued by a court or government authority"
+        ],
+        "ifMissing": "A child below 18 needs a parent or guardian to give consent and authenticate at the centre. Carry the relationship proof and the parent's or guardian's Aadhaar.",
+        "showIf": {
+          "age": "minor"
+        },
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Choosing the online route for a name, date of birth, mobile or biometric update.",
+        "fix": "myAadhaar online only supports address and document updates. For a name, date of birth, mobile, email or biometric update, book a visit to an Aadhaar Seva Kendra or enrolment centre.",
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "title": "The address proof is not in the applicant's name, or the address does not match the request.",
+        "fix": "Use a valid POA in the applicant's name with the same address. If no document is in your name, use the Head of Family based address update with the family member's consent, or get a certificate in the UIDAI standard format.",
+        "source": "https://uidai.gov.in/en/aadhaar-online-services"
+      },
+      {
+        "title": "Uploading a blurred, black-and-white or photocopied document.",
+        "fix": "Upload a clear colour scan of the original. For a multi-page document, scan all relevant pages into one PDF before uploading.",
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "title": "Trying a name or date of birth update beyond the lifetime limit.",
+        "fix": "A name can be updated twice and a date of birth once. Further changes need exception handling through UIDAI's regional office; call 1947 or email help@uidai.gov.in for the process.",
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      },
+      {
+        "title": "A minor's update without a parent or guardian.",
+        "fix": "For an applicant below 18, a parent or guardian must give consent and authenticate at the centre. Carry the relationship proof and the parent's or guardian's Aadhaar.",
+        "source": "https://uidai.gov.in/en/enrolment-and-update"
+      }
+    ],
+    "sources": [
+      {
+        "label": "UIDAI — Updating data on Aadhaar",
+        "url": "https://uidai.gov.in/en/updating-data-on-aadhaar",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Enrolment and update FAQ",
+        "url": "https://uidai.gov.in/en/enrolment-and-update",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Aadhaar Seva Kendra charges",
+        "url": "https://uidai.gov.in/en/aadhaar-seva-kendra",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Aadhaar Enrolment and Update fee poster",
+        "url": "https://uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — List of acceptable documents for Aadhaar update",
+        "url": "https://backend.uidai.gov.in/get/files/media/document/2026-06/List_of_Supporting_Document_for_Aadhaar_Enrolment_and_Update.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — myAadhaar online update FAQ",
+        "url": "https://uidai.gov.in/en/aadhaar-online-services",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Your Aadhaar: update timeline",
+        "url": "https://uidai.gov.in/en/your-aadhaar",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Contact and support",
+        "url": "https://uidai.gov.in/en/help",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "myAadhaar — Check update status",
+        "url": "https://myaadhaar.uidai.gov.in/checkUpdateStatus",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "myAadhaar — Grievance feedback",
+        "url": "https://myaadhaar.uidai.gov.in/grievance-feedback/en",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "UIDAI — Extension of free document update on myAadhaar until 14.06.2027",
+        "url": "https://backend.uidai.gov.in/get/files/media/document/2026-06/OM_dt_13_05_2026-Extn_of_relaxation_in_fee_myAadhaar_upto_14_6_27_1.pdf",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "UIDAI's current Aadhaar Seva Kendra page lists ₹75 for a demographic update, ₹125 for a biometric update and ₹75 for a document update at a centre. Older regulations and FAQ pages still show ₹50/₹100/₹50, and the myAadhaar FAQ says online address update is ₹50. Confirm the fee on the portal or at the centre.",
+      "Some older UIDAI handbook pages mention name and date of birth updates online, while the current FAQ says myAadhaar only supports address and document updates. Follow the current myAadhaar portal and visit a centre for the other changes.",
+      "The 2026 fee poster says biometric updates for ages 7–15 are free until 30.9.2027, while an older copy says 30.9.2026. Confirm the current concession at the centre.",
+      "The published timeline is 30 to 90 days, with 90% of requests completed within 30 days. It is not a guaranteed date, and a rejected request may need a fresh application."
+    ]
+  },
+  {
+    "id": "voter-id",
+    "name": "Voter ID",
+    "nameHi": "वोटर आईडी",
+    "icon": "Vote",
+    "officialLink": "https://voters.eci.gov.in/",
+    "whereToApply": "Apply online at voters.eci.gov.in or on the Voter Helpline app. You can also submit Form 6 or Form 8 in person or by post to the Electoral Registration Officer (ERO) or Assistant ERO, or hand it to your Booth Level Officer (BLO). Forms are free at these offices. For a new voter, file Form 6 with the 2026 Declaration Form. For a correction or replacement, file Form 8. If you are 17 and will turn 18 on 1 January, 1 April, 1 July or 1 October, you can file Form 6 in advance; the ERO takes it up in the relevant quarter.",
+    "fee": {
+      "summary": "ECI does not list a fee for a new Form 6 or a Form 8 correction, and the forms are free. A replacement EPIC for a lost card is ₹25 under ECI's Resident Electors FAQ. There is no fee if the card was lost in a flood, fire or other natural disaster. Confirm the amount at the ERO/BLO and insist on a receipt.",
+      "rows": [
+        {
+          "category": "New voter registration (Form 6)",
+          "amount": "No fee listed; form is free"
+        },
+        {
+          "category": "Correction in the electoral roll (Form 8)",
+          "amount": "No fee listed; form is free"
+        },
+        {
+          "category": "Replacement EPIC for a lost card",
+          "amount": "₹25, plus FIR or police complaint"
+        },
+        {
+          "category": "Replacement EPIC lost in flood, fire or natural disaster",
+          "amount": "No fee"
+        },
+        {
+          "category": "e-EPIC download",
+          "amount": "Free"
+        }
+      ],
+      "note": "ECI's Resident Electors FAQ says ₹25 for a lost EPIC and also mentions ₹25 for an EPIC with a changed address. The Citizen Service Portal FAQ describes the lost-card replacement with Form 8 and an FIR but does not mention a fee. ECI does not list a fee for a new Form 6 or a correction. Confirm before paying.",
+      "source": "https://www.eci.gov.in/faq/2/12"
+    },
+    "processingTime": {
+      "summary": "ECI does not publish one fixed processing time. After Form 6 or Form 8 is filed, the BLO verifies your address and the ERO decides. An advance claim for a later qualifying date is taken up in that quarter.",
+      "note": "A physical EPIC is posted after approval, and e-EPIC can be downloaded once the application is approved. The 2026 Special Intensive Revision (SIR) can change local timelines. Track the application with the reference number from your acknowledgement.",
+      "source": "https://voters.eci.gov.in/HomePageFaq"
+    },
+    "help": {
+      "intro": "For registration, EPIC, correction or status problems, use ECI's official channels. Papers Ready cannot submit a form or check your application.",
+      "channels": [
+        {
+          "label": "Voter Helpline",
+          "value": "1950",
+          "detail": "Toll-free ECI helpline for registration, EPIC and status questions.",
+          "url": "https://eci.gov.in/contact-us"
+        },
+        {
+          "label": "Voters' Services Portal FAQs",
+          "detail": "Answers on forms, documents, qualifying dates and tracking.",
+          "url": "https://voters.eci.gov.in/HomePageFaq"
+        },
+        {
+          "label": "Track application status",
+          "detail": "Use the reference number from your Form 6 or Form 8 acknowledgement.",
+          "url": "https://voters.eci.gov.in/home/track"
+        },
+        {
+          "label": "Search the electoral roll",
+          "detail": "Check whether your name is already on the roll or find your EPIC details.",
+          "url": "https://electoralsearch.eci.gov.in/"
+        },
+        {
+          "label": "National Grievance Services Portal",
+          "detail": "File a grievance if an application or EPIC is delayed.",
+          "url": "https://eci.gov.in/contact-us/ngsp"
+        },
+        {
+          "label": "Voter Helpline app",
+          "detail": "Official app for forms, e-EPIC and application status.",
+          "url": "https://www.eci.gov.in/voter-helpline-app"
+        }
+      ],
+      "note": "Papers Ready is independent and is not connected to ECI. Never share OTPs or personal documents with anyone claiming to represent Papers Ready."
+    },
+    "lastVerified": "2026-12-12",
+    "questions": [
+      {
+        "id": "applicationType",
+        "label": "What do you need for your voter ID?",
+        "labelHi": "आपको वोटर आईडी के लिए क्या करना है?",
+        "options": [
+          {
+            "value": "new",
+            "label": "New voter registration (first time)",
+            "labelHi": "नया मतदाता पंजीकरण (पहली बार)"
+          },
+          {
+            "value": "correction",
+            "label": "Correction in my existing voter ID",
+            "labelHi": "मौजूदा वोटर आईडी में सुधार"
+          },
+          {
+            "value": "replacement",
+            "label": "Replacement voter ID (lost or damaged)",
+            "labelHi": "वोटर आईडी की नई प्रति (खोई या खराब)"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "label": "Is the applicant 18 or older?",
+        "labelHi": "क्या आवेदक 18 वर्ष या अधिक है?",
+        "options": [
+          {
+            "value": "adult",
+            "label": "18 or older",
+            "labelHi": "18 या अधिक"
+          },
+          {
+            "value": "young",
+            "label": "17, turning 18 on 1 Jan, 1 Apr, 1 Jul or 1 Oct",
+            "labelHi": "17, 1 जनवरी, 1 अप्रैल, 1 जुलाई या 1 अक्टूबर को 18 हो रहे हैं"
+          }
+        ]
+      },
+      {
+        "id": "mode",
+        "label": "How do you want to apply?",
+        "labelHi": "आप आवेदन कैसे करना चाहते हैं?",
+        "options": [
+          {
+            "value": "online",
+            "label": "Online on voters.eci.gov.in",
+            "labelHi": "voters.eci.gov.in पर ऑनलाइन"
+          },
+          {
+            "value": "office",
+            "label": "At the ERO/AERO/BLO office",
+            "labelHi": "ERO/AERO/BLO कार्यालय पर"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "form6Declaration",
+        "name": "Form 6 and the 2026 Declaration Form",
+        "nameHi": "फॉर्म 6 और 2026 घोषणा पत्र",
+        "why": "Form 6 is the application to get a new voter's name on the electoral roll. ECI's 2026 Special Intensive Revision also requires the 2026 Declaration Form with Form 6.",
+        "alternatives": [
+          "Online Form 6 and Declaration Form on voters.eci.gov.in",
+          "Printed Form 6 and Declaration Form downloaded from voters.eci.gov.in",
+          "Parents' birth or identity documents listed in the declaration, if your birth date requires them"
+        ],
+        "ifMissing": "Download the current Form 6 and Declaration Form from voters.eci.gov.in. The declaration asks for your parents' details and may ask for their birth or identity documents. Get the exact list from the form before submitting; do not guess.",
+        "showIf": {
+          "applicationType": "new"
+        },
+        "source": "https://voters.eci.gov.in/formspdf/Declaration_Form_English.pdf"
+      },
+      {
+        "id": "form8",
+        "name": "Form 8",
+        "nameHi": "फॉर्म 8",
+        "why": "Form 8 is used to correct entries in the electoral roll or to get a replacement EPIC. It can be submitted online, by post or at the ERO/AERO/BLO.",
+        "alternatives": [
+          "Online Form 8 on voters.eci.gov.in",
+          "Printed Form 8 from the ERO/AERO/BLO office",
+          "Form 8 in the Voter Helpline app"
+        ],
+        "ifMissing": "Download Form 8 from voters.eci.gov.in or get it free from the ERO/AERO/BLO. The same form covers correction and replacement of an EPIC.",
+        "showIf": {
+          "applicationType": [
+            "correction",
+            "replacement"
+          ]
+        },
+        "source": "https://voters.eci.gov.in/formspdf/Form_8_English.pdf"
+      },
+      {
+        "id": "photo",
+        "name": "One recent passport-size colour photograph",
+        "nameHi": "एक हालिया पासपोर्ट साइज़ रंगीन फोटो",
+        "why": "Form 6 needs an unsigned colour photo, 4.5 cm × 3.5 cm, with a white background. Eyes must be open and both edges of the face should be visible.",
+        "alternatives": [
+          "Recent passport-size colour photo with a white background",
+          "Studio print in the ECI size, 4.5 cm × 3.5 cm",
+          "For online Form 6, a clear digital copy of the same photo"
+        ],
+        "ifMissing": "Get a new 4.5 cm × 3.5 cm colour photo with a white background. Do not sign it. A casual smartphone photo can be rejected; use a proper passport photo.",
+        "showIf": {
+          "applicationType": "new"
+        },
+        "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf"
+      },
+      {
+        "id": "ageProof",
+        "name": "Proof of age or date of birth",
+        "nameHi": "उम्र या जन्मतिथि का प्रमाण",
+        "why": "Form 6 needs a self-attested copy of a document that shows the applicant's date of birth.",
+        "alternatives": [
+          "Birth certificate from a local body, municipal authority or Registrar of Births and Deaths",
+          "Aadhaar card",
+          "PAN card",
+          "Driving licence",
+          "Class 10 or Class 12 certificate from CBSE, ICSE or a state education board, if it shows date of birth",
+          "Indian passport",
+          "Another document with date of birth; ECI may call you for personal verification"
+        ],
+        "ifMissing": "Use any one document from ECI's list. If you have none, attach another document that shows your date of birth and be ready to appear before the ERO for verification.",
+        "showIf": {
+          "applicationType": "new"
+        },
+        "source": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf"
+      },
+      {
+        "id": "addressProof",
+        "name": "Proof of ordinary residence",
+        "nameHi": "सामान्य निवास का प्रमाण",
+        "why": "Form 6 needs a self-attested copy of an address document in the applicant's name, or in the name of a parent, spouse or adult child already enrolled at the same address.",
+        "alternatives": [
+          "Water, electricity or gas bill for the address, at least 1 year old",
+          "Aadhaar card",
+          "Current bank or post office passbook",
+          "Indian passport",
+          "Revenue Department land ownership record, including Kisan Bahi",
+          "Registered rent or lease deed, for a tenant",
+          "Registered sale deed, for an owned house",
+          "Another address document; ECI may do field verification"
+        ],
+        "ifMissing": "Use another document from ECI's list. If nothing is in your name, use a parent's, spouse's or adult child's document and their EPIC at the same address. Homeless applicants can be verified by the BLO without a document.",
+        "showIf": {
+          "applicationType": "new"
+        },
+        "source": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf"
+      },
+      {
+        "id": "existingEpic",
+        "name": "Existing EPIC number or e-EPIC",
+        "nameHi": "मौजूदा EPIC नंबर या ई-EPIC",
+        "why": "Form 8 needs the existing EPIC number so the ERO can find the record. An e-EPIC downloaded from the official portal is accepted.",
+        "alternatives": [
+          "EPIC card",
+          "e-EPIC PDF from voters.eci.gov.in",
+          "EPIC number from the electoral roll",
+          "EPIC details in the Voter Helpline app"
+        ],
+        "ifMissing": "Download e-EPIC from voters.eci.gov.in or search the electoral roll. If you cannot find the EPIC number, search with your name, date of birth and address, or ask the ERO/BLO.",
+        "showIf": {
+          "applicationType": [
+            "correction",
+            "replacement"
+          ]
+        },
+        "source": "https://voters.eci.gov.in/download-e-epic"
+      },
+      {
+        "id": "correctionProof",
+        "name": "Document supporting the correction",
+        "nameHi": "सुधार का समर्थन करने वाला दस्तावेज",
+        "why": "Form 8 needs a self-attested document that proves the corrected name, address, date of birth, photo or other entry. Up to 4 entries can be corrected in one form.",
+        "alternatives": [
+          "Birth certificate or passport for a date of birth correction",
+          "Marriage certificate, gazette notification or divorce decree for a name change",
+          "Aadhaar, passport, driving licence or utility bill for an address correction",
+          "A recent 4.5 cm × 3.5 cm white-background photo, if only the photo is being changed",
+          "Another official document that proves the correct entry"
+        ],
+        "ifMissing": "Use an official document that shows the correct detail. If you are changing only your photo, carry a new 4.5 cm × 3.5 cm white-background photo. Ask the ERO/BLO if your proof is not on ECI's list.",
+        "showIf": {
+          "applicationType": "correction"
+        },
+        "source": "https://voters.eci.gov.in/guidelines/Form-8_en.pdf"
+      },
+      {
+        "id": "replacementProof",
+        "name": "FIR/police report for a lost EPIC, or the damaged EPIC",
+        "nameHi": "खोए EPIC के लिए FIR/पुलिस रिपोर्ट, या खराब EPIC",
+        "why": "For a replacement EPIC, ECI asks for a copy of the FIR or police complaint if the card is lost. If it is damaged, return the old EPIC. For loss in a natural disaster, a declaration is used.",
+        "alternatives": [
+          "Copy of FIR or police complaint for a lost EPIC",
+          "Mutilated or damaged original EPIC",
+          "Declaration for loss due to flood, fire or another natural disaster",
+          "e-EPIC copy, if available"
+        ],
+        "ifMissing": "For a lost card, file a police complaint and attach a copy. For a damaged card, carry the old card. If the loss was due to a natural disaster, ask the ERO/BLO which declaration they need.",
+        "showIf": {
+          "applicationType": "replacement"
+        },
+        "source": "https://voters.eci.gov.in/guidelines/Form-8_en.pdf"
+      },
+      {
+        "id": "onlineUploads",
+        "name": "Clear scanned copies to upload",
+        "nameHi": "अपलोड करने के लिए साफ स्कैन",
+        "why": "Online Form 6 or Form 8 needs a legible self-attested copy of each document. Blurred, cropped or black-and-white copies can delay verification.",
+        "alternatives": [
+          "Clear colour scan or photo of each page",
+          "One PDF with all pages of a multi-page document",
+          "Self-attested copy, as the portal asks"
+        ],
+        "ifMissing": "Scan or photograph each original in good light. Check that the text, photo and seal are readable before uploading. Keep the file size within the portal's limit.",
+        "showIf": {
+          "mode": "online"
+        },
+        "source": "https://voters.eci.gov.in/HomePageFaq"
+      },
+      {
+        "id": "offlineCopies",
+        "name": "Self-attested photocopies for the office",
+        "nameHi": "कार्यालय के लिए स्व-सत्यापित फोटोकॉपी",
+        "why": "At the ERO/AERO/BLO, attach self-attested copies to Form 6 or Form 8. The BLO may visit your address for verification.",
+        "alternatives": [
+          "Photocopy of each document with your signature",
+          "Printout of an e-document with self-attestation",
+          "Originals for verification if the officer asks"
+        ],
+        "ifMissing": "Carry photocopies and the originals. The BLO can verify your address; ask the ERO/AERO/BLO which copies they need.",
+        "showIf": {
+          "mode": "office"
+        },
+        "source": "https://voters.eci.gov.in/HomePageFaq"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Filing Form 6 when your name is already on the electoral roll.",
+        "fix": "Check the electoral roll first. Form 6 is for a first-time inclusion. Use Form 8 for a correction or replacement. Being enrolled twice can lead to deletion.",
+        "source": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf"
+      },
+      {
+        "title": "The address proof is not in the applicant's name and no family link is shown.",
+        "fix": "Use a document in your own name, or in the name of a parent, spouse or adult child already enrolled at the same address, and attach their EPIC details. If none is available, ask the ERO/BLO about field verification.",
+        "source": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf"
+      },
+      {
+        "title": "A lost EPIC replacement without an FIR or police complaint.",
+        "fix": "Attach a copy of the FIR or police complaint with Form 8. For a damaged card, return the old EPIC. For loss in a natural disaster, ask for the declaration the ERO/BLO needs.",
+        "source": "https://voters.eci.gov.in/guidelines/Form-8_en.pdf"
+      },
+      {
+        "title": "A correction application without proof, or trying to correct more than four entries.",
+        "fix": "Attach a self-attested document supporting each corrected entry. Form 8 allows a maximum of 4 entries or particulars in one application. Use a second form if needed.",
+        "source": "https://voters.eci.gov.in/formspdf/Form_8_English.pdf"
+      },
+      {
+        "title": "Missing the 2026 Declaration Form or making a false declaration.",
+        "fix": "Download and submit the Declaration Form with Form 6. Check the parent documents required for your birth date. A false declaration is punishable under Section 31 of the Representation of the People Act, 1950.",
+        "source": "https://voters.eci.gov.in/formspdf/Declaration_Form_English.pdf"
+      },
+      {
+        "title": "Assuming Aadhaar is mandatory for voter registration.",
+        "fix": "Aadhaar details are voluntary in Form 6, and non-submission is not a ground for rejection. Use another accepted age or address document if you do not have Aadhaar.",
+        "source": "https://www.eci.gov.in/faq/2/12"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ECI — Voters' Services Portal",
+        "url": "https://voters.eci.gov.in/",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Form 6, application for new voter registration",
+        "url": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Guidelines for Form 6",
+        "url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Form 8, correction or replacement of EPIC",
+        "url": "https://voters.eci.gov.in/formspdf/Form_8_English.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Guidelines for Form 8",
+        "url": "https://voters.eci.gov.in/guidelines/Form-8_en.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — 2026 Declaration Form for Form 6/Form 8",
+        "url": "https://voters.eci.gov.in/formspdf/Declaration_Form_English.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Resident Electors FAQ: qualifying dates, forms and fees",
+        "url": "https://www.eci.gov.in/faq/2/12",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Citizen Service Portal FAQ: forms, documents and verification",
+        "url": "https://voters.eci.gov.in/HomePageFaq",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Track application status",
+        "url": "https://voters.eci.gov.in/home/track",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Electoral roll search",
+        "url": "https://electoralsearch.eci.gov.in/",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Download e-EPIC",
+        "url": "https://voters.eci.gov.in/download-e-epic",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Contact us and Voter Helpline 1950",
+        "url": "https://eci.gov.in/contact-us",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — National Grievance Services Portal",
+        "url": "https://eci.gov.in/contact-us/ngsp",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — Voter Helpline app",
+        "url": "https://www.eci.gov.in/voter-helpline-app",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "ECI — How to register to vote",
+        "url": "https://eci.gov.in/faq/en/how-to-register",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "ECI's Resident Electors FAQ says ₹25 for a replacement EPIC when the card is lost and ₹25 for an EPIC with a changed address. The Citizen Service Portal FAQ describes the lost-card replacement with Form 8 and an FIR but does not mention a fee. ECI does not list a fee for a new Form 6 or a correction. Confirm at the ERO/BLO or on the portal.",
+      "ECI does not publish one fixed processing time. BLO verification and the 2026 Special Intensive Revision can change local timelines. Track the application with the reference number; do not treat any date as guaranteed.",
+      "The 2026 SIR Declaration Form asks for parents' birth or identity documents based on the applicant's birth date. The exact requirement and form version can change. Follow the current PDF and ask the ERO/BLO if a family document is missing.",
+      "A physical EPIC is posted after approval, but ECI does not publish a fixed delivery date for every case. e-EPIC may be available earlier once the application is approved.",
+      "Form 8 asks for a document that supports the correction but does not publish one fixed list for every correction. The examples in this checklist are common proofs; confirm with the ERO/BLO that your document will be accepted."
+    ]
+  },
+  {
+    "id": "income-certificate",
+    "name": "Income Certificate (Maharashtra)",
+    "nameHi": "आय प्रमाणपत्र (महाराष्ट्र)",
+    "icon": "IndianRupee",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/en/",
+    "whereToApply": "For Maharashtra residents. Apply for Income Certificate through the Revenue Department on Aaple Sarkar. The official guide describes the online application and document upload flow. Check the live portal for the current attachment list.",
+    "fee": {
+      "summary": "The Aaple Sarkar guide lists a ₹20 service fee. Confirm the current amount in the live portal before payment.",
+      "rows": [
+        {
+          "category": "Income Certificate service fee (guide amount)",
+          "amount": "₹20"
+        }
+      ],
+      "note": "The live portal and its payment page control the current charge.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf"
+    },
+    "processingTime": {
+      "summary": "The Aaple Sarkar guide lists a notified timeline of 15 days. This is the notified service timeline, not a guarantee for every case.",
+      "note": "Check current status and applicable timeline on Aaple Sarkar.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf"
+    },
+    "help": {
+      "intro": "Use Maharashtra Aaple Sarkar for the current attachment list and application help. Papers Ready cannot review applications.",
+      "note": "Do not share application numbers or identity documents with Papers Ready.",
+      "channels": [
+        {
+          "label": "Aaple Sarkar portal",
+          "detail": "Apply and review the live service requirements.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/CitizenServices_RTS"
+        },
+        {
+          "label": "Citizen Call Centre",
+          "value": "1800 120 8040",
+          "detail": "Aaple Sarkar FAQ lists this toll-free citizen call centre.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/pdf/FAQ-English-22-11-2021.pdf",
+          "phone": "18001208040"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-12",
+    "questions": [
+      {
+        "id": "applicantAge",
+        "label": "Is the applicant an adult or a minor?",
+        "labelHi": "आवेदक वयस्क है या नाबालिग?",
+        "options": [
+          {
+            "value": "adult",
+            "label": "Adult",
+            "labelHi": "वयस्क"
+          },
+          {
+            "value": "minor",
+            "label": "Minor",
+            "labelHi": "नाबालिग"
+          }
+        ]
+      },
+      {
+        "id": "purpose",
+        "label": "Is the certificate needed to obtain a medical facility?",
+        "labelHi": "क्या प्रमाणपत्र चिकित्सा सुविधा के लिए चाहिए?",
+        "options": [
+          {
+            "value": "general",
+            "label": "No / another purpose",
+            "labelHi": "नहीं / अन्य उद्देश्य"
+          },
+          {
+            "value": "medical",
+            "label": "Yes, for a medical facility",
+            "labelHi": "हाँ, चिकित्सा सुविधा के लिए"
+          }
+        ]
+      },
+      {
+        "id": "applicationStage",
+        "label": "Where are you in the application process?",
+        "labelHi": "आवेदन प्रक्रिया में आप किस चरण पर हैं?",
+        "options": [
+          {
+            "value": "preparing",
+            "label": "Preparing the application",
+            "labelHi": "आवेदन तैयार कर रहे हैं"
+          },
+          {
+            "value": "submitted",
+            "label": "Already submitted",
+            "labelHi": "पहले ही जमा किया है"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "identityProof",
+        "name": "One accepted proof of identity",
+        "nameHi": "स्वीकृत पहचान प्रमाण में से एक",
+        "why": "The state guide asks for one identity proof. It lists examples including PAN, passport, RSBY, Aadhaar, voter ID, driving licence, MNREGA job card, applicant photo or a government/semi-government ID.",
+        "alternatives": [
+          "Use one identity proof shown on the live Aaple Sarkar service page. The guide lists the examples described here."
+        ],
+        "ifMissing": "Check the current list on Aaple Sarkar; do not send identity documents to Papers Ready.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf"
+      },
+      {
+        "id": "addressProof",
+        "name": "One accepted proof of address",
+        "nameHi": "स्वीकृत पते के प्रमाण में से एक",
+        "why": "The state guide asks for one proof of address and lists examples including passport, water/electricity/telephone bill, ration card, Aadhaar, voter ID, driving licence, property tax receipt, 7/12 and 8A extracts, or rent receipt.",
+        "alternatives": [
+          "Use one proof listed by the live service. The official guide lists the examples described here."
+        ],
+        "ifMissing": "Check the live portal for the accepted document list for your application.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf"
+      },
+      {
+        "id": "selfDeclaration",
+        "name": "Self-declaration",
+        "nameHi": "स्व-घोषणा",
+        "why": "The official guide lists a self-declaration under documents marked mandatory.",
+        "alternatives": [
+          "No substitute is confirmed by the guide."
+        ],
+        "ifMissing": "Open the current service page for the declaration format.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf"
+      },
+      {
+        "id": "minorAgeProof",
+        "name": "One proof of age for a minor",
+        "nameHi": "नाबालिग के लिए आयु प्रमाण में से एक",
+        "why": "The official guide lists age proof for minor applicants.",
+        "alternatives": [
+          "The guide lists SFC certificate, birth certificate, bonafide certificate, school leaving certificate or an extract from the primary school entry. Confirm which is accepted for the applicant."
+        ],
+        "ifMissing": "Check the live portal for the applicable age-proof options.",
+        "showIf": {
+          "applicantAge": "minor"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf"
+      },
+      {
+        "id": "medicalCertificate",
+        "name": "Health or medical officer certificate",
+        "nameHi": "स्वास्थ्य या चिकित्सा अधिकारी का प्रमाणपत्र",
+        "why": "The official guide says this is required when the income certificate is for obtaining a medical facility.",
+        "alternatives": [
+          "No substitute is confirmed by the guide."
+        ],
+        "ifMissing": "Ask the relevant health/medical authority and confirm the live portal attachment requirement.",
+        "showIf": {
+          "purpose": "medical"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Use the live attachment list",
+        "fix": "The guide describes the service, but the portal controls the current upload slots. Match each file to the live list before submitting.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf"
+      },
+      {
+        "title": "Choose one proof from each required category",
+        "fix": "The guide asks for one identity proof and one address proof. Confirm your selected records appear in the current portal list.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf"
+      },
+      {
+        "title": "Include the declaration and minor/medical papers when applicable",
+        "fix": "The guide marks a self-declaration as mandatory and calls for age proof for minors and a medical officer certificate for medical-facility use.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aaple Sarkar Income Certificate guide: checklist, fee and timeline",
+        "url": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Income%20Certificate.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Maharashtra notified services and designated officers",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/CitizenServices_RTS",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Aaple Sarkar citizen call-centre FAQ",
+        "url": "https://aaplesarkar.mahaonline.gov.in/pdf/FAQ-English-22-11-2021.pdf",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "The Aaple Sarkar checklist PDF has no visible publication date and may not reflect recent portal changes. Verify each attachment, fee and timeline on the live service before applying.",
+      "The guide does not specify income-source-specific evidence in its checklist; this app does not invent salary, farm-income or other income documents."
+    ]
+  },
+  {
+    "id": "ration-card",
+    "name": "Ration Card (Maharashtra)",
+    "nameHi": "राशन कार्ड (महाराष्ट्र)",
+    "icon": "Wheat",
+    "officialLink": "https://rcms.mahafood.gov.in/",
+    "whereToApply": "For Maharashtra only. The Food, Civil Supplies and Consumer Protection Department links the online Ration Card Management System (RCMS) for new-card and card-change services. This checklist covers a new card, a change of address, or adding a child under 16; other requests need the relevant official form.",
+    "fee": {
+      "summary": "The department service guide lists new-card fees of ₹5 (yellow), ₹20 (saffron) and ₹50 (white). Confirm the current fee and card category in RCMS before payment.",
+      "rows": [
+        {
+          "category": "Yellow ration card (guide amount)",
+          "amount": "₹5"
+        },
+        {
+          "category": "Saffron ration card (guide amount)",
+          "amount": "₹20"
+        },
+        {
+          "category": "White ration card (guide amount)",
+          "amount": "₹50"
+        }
+      ],
+      "note": "The department may update fees or processes; the live portal controls.",
+      "source": "https://mahafood.gov.in/website/PDF_files/Food%20Civil%20Supply%20and%20Consumer%20Protection%20Department%20-%20Services.pdf"
+    },
+    "processingTime": {
+      "summary": "The department guide shows a 30-day workflow for new-card issuance. Actual processing may vary; check the current RCMS status and department notice.",
+      "note": "The workflow comes from the department service PDF, not a case-specific guarantee.",
+      "source": "https://mahafood.gov.in/website/PDF_files/Food%20Civil%20Supply%20and%20Consumer%20Protection%20Department%20-%20Services.pdf"
+    },
+    "help": {
+      "intro": "Use the Maharashtra RCMS portal or the department grievance channels for ration-card questions.",
+      "note": "Never share ration-card numbers, Aadhaar details or documents with Papers Ready.",
+      "channels": [
+        {
+          "label": "Ration Card Management System",
+          "detail": "Official Maharashtra portal for ration-card services.",
+          "url": "https://rcms.mahafood.gov.in/"
+        },
+        {
+          "label": "Public Distribution helpline",
+          "value": "1800-22-4950",
+          "detail": "Department toll-free grievance number.",
+          "url": "https://mahafood.gov.in/en/grievance-redressal/",
+          "phone": "1800224950"
+        },
+        {
+          "label": "One Nation One Ration Card helpline",
+          "value": "14445",
+          "detail": "Department-listed helpline.",
+          "url": "https://mahafood.gov.in/en/grievance-redressal/"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-12",
+    "questions": [
+      {
+        "id": "requestType",
+        "label": "Which covered service do you need?",
+        "labelHi": "आपको इनमें से कौन-सी सेवा चाहिए?",
+        "options": [
+          {
+            "value": "newCard",
+            "label": "Apply for a new ration card",
+            "labelHi": "नया राशन कार्ड बनवाएँ"
+          },
+          {
+            "value": "addressChange",
+            "label": "Change the address on a ration card",
+            "labelHi": "राशन कार्ड का पता बदलें"
+          },
+          {
+            "value": "addChild",
+            "label": "Add a child under 16 to a ration card",
+            "labelHi": "16 वर्ष से कम आयु के बच्चे का नाम जोड़ें"
+          }
+        ]
+      },
+      {
+        "id": "cardCategory",
+        "label": "Has the department confirmed your ration-card category?",
+        "labelHi": "क्या विभाग ने आपके राशन कार्ड की श्रेणी बताई है?",
+        "options": [
+          {
+            "value": "yellow",
+            "label": "Yellow",
+            "labelHi": "पीला"
+          },
+          {
+            "value": "saffron",
+            "label": "Saffron",
+            "labelHi": "केसरिया"
+          },
+          {
+            "value": "white",
+            "label": "White",
+            "labelHi": "सफेद"
+          },
+          {
+            "value": "unknown",
+            "label": "Not sure yet",
+            "labelHi": "अभी निश्चित नहीं"
+          }
+        ]
+      },
+      {
+        "id": "applicationStage",
+        "label": "Where are you in the application process?",
+        "labelHi": "आवेदन प्रक्रिया में आप किस चरण पर हैं?",
+        "options": [
+          {
+            "value": "preparing",
+            "label": "Preparing the application",
+            "labelHi": "आवेदन तैयार कर रहे हैं"
+          },
+          {
+            "value": "submitted",
+            "label": "Already submitted",
+            "labelHi": "पहले ही जमा किया है"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "newCardAddressProof",
+        "name": "One listed address document for a new card",
+        "nameHi": "नए कार्ड के लिए सूचीबद्ध पते का एक दस्तावेज़",
+        "why": "The department guide lists a rent receipt, maintenance-charge receipt, registered leave-and-license agreement, electricity bill or telephone bill (if any) for a new ration card.",
+        "alternatives": [
+          "Use a document accepted for your case by RCMS or the local rationing office. The department PDF lists the examples above."
+        ],
+        "ifMissing": "Confirm the current accepted proof in RCMS before submitting.",
+        "showIf": {
+          "requestType": "newCard"
+        },
+        "source": "https://mahafood.gov.in/website/PDF_files/Food%20Civil%20Supply%20and%20Consumer%20Protection%20Department%20-%20Services.pdf"
+      },
+      {
+        "id": "addressChangeProof",
+        "name": "One listed address document for an address change",
+        "nameHi": "पता बदलने के लिए सूचीबद्ध पते का एक दस्तावेज़",
+        "why": "The department guide lists a rent receipt, maintenance-charge receipt, registered leave-and-license agreement or electricity bill for a ration-card address change.",
+        "alternatives": [
+          "Use one address proof accepted by the live service. The department guide also lists voter ID, Aadhaar, driving licence and bank passbook as optional documents, not substitutes for the stated mandatory proof."
+        ],
+        "ifMissing": "Confirm the current accepted proof in RCMS before submitting.",
+        "showIf": {
+          "requestType": "addressChange"
+        },
+        "source": "https://mahafood.gov.in/website/PDF_files/Food%20Civil%20Supply%20and%20Consumer%20Protection%20Department%20-%20Services.pdf"
+      },
+      {
+        "id": "childBirthCertificate",
+        "name": "Child’s birth certificate",
+        "nameHi": "बच्चे का जन्म प्रमाणपत्र",
+        "why": "The department guide lists a birth certificate as the mandatory document for adding a child under 16.",
+        "alternatives": [
+          "The guide lists school bonafide, school leaving certificate and Aadhaar card as optional supporting documents; it does not identify them as replacements for the birth certificate."
+        ],
+        "ifMissing": "Ask RCMS or the local rationing office what to do if the birth certificate is unavailable.",
+        "showIf": {
+          "requestType": "addChild"
+        },
+        "source": "https://mahafood.gov.in/website/PDF_files/Food%20Civil%20Supply%20and%20Consumer%20Protection%20Department%20-%20Services.pdf"
+      },
+      {
+        "id": "form1",
+        "name": "Form 1: new ration-card application",
+        "nameHi": "फॉर्म 1: नया राशन कार्ड आवेदन",
+        "why": "The department lists Form 1 for a new ration-card application.",
+        "alternatives": [
+          "No substitute confirmed for a new-card application."
+        ],
+        "ifMissing": "Download the current Form 1 from the department forms page or use the linked RCMS service.",
+        "showIf": {
+          "requestType": "newCard"
+        },
+        "source": "https://mahafood.gov.in/en/services/"
+      },
+      {
+        "id": "form14",
+        "name": "Form 14: ration-card address change",
+        "nameHi": "फॉर्म 14: राशन कार्ड का पता बदलना",
+        "why": "The department lists Form 14 for an address change.",
+        "alternatives": [
+          "No substitute confirmed for an address-change application."
+        ],
+        "ifMissing": "Use the current form or online workflow linked by the department.",
+        "showIf": {
+          "requestType": "addressChange"
+        },
+        "source": "https://mahafood.gov.in/en/services/"
+      },
+      {
+        "id": "form8",
+        "name": "Form 8: add a household member",
+        "nameHi": "फॉर्म 8: परिवार के सदस्य का नाम जोड़ना",
+        "why": "The department lists Form 8 for adding a household member, including a child under 16.",
+        "alternatives": [
+          "No substitute confirmed for an addition request."
+        ],
+        "ifMissing": "Use the current form or online workflow linked by the department.",
+        "showIf": {
+          "requestType": "addChild"
+        },
+        "source": "https://mahafood.gov.in/en/services/"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Select the right service type",
+        "fix": "The department uses different forms for a new card, an address change and adding a member. Confirm the matching service before submitting.",
+        "source": "https://mahafood.gov.in/website/PDF_files/Food%20Civil%20Supply%20and%20Consumer%20Protection%20Department%20-%20Services.pdf"
+      },
+      {
+        "title": "Use the mandatory document for that service",
+        "fix": "For the listed new-card/address-change workflows, provide an accepted address record. For adding a child under 16, the department guide names a birth certificate as mandatory.",
+        "source": "https://mahafood.gov.in/website/PDF_files/Food%20Civil%20Supply%20and%20Consumer%20Protection%20Department%20-%20Services.pdf"
+      },
+      {
+        "title": "Confirm category and current fee in RCMS",
+        "fix": "The published guide lists different new-card fees by colour category. Check the category and payment amount in RCMS before paying.",
+        "source": "https://mahafood.gov.in/website/PDF_files/Food%20Civil%20Supply%20and%20Consumer%20Protection%20Department%20-%20Services.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maharashtra Food Department service guide: ration-card documents, fees and workflow",
+        "url": "https://mahafood.gov.in/website/PDF_files/Food%20Civil%20Supply%20and%20Consumer%20Protection%20Department%20-%20Services.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Food Department service listings and current RCMS application link",
+        "url": "https://mahafood.gov.in/en/services/",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Maharashtra Ration Card Management System",
+        "url": "https://rcms.mahafood.gov.in/",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Food Department grievance helplines",
+        "url": "https://mahafood.gov.in/en/grievance-redressal/",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "The department service PDF was checked on 2026-12-12 but its web page does not show a publication/revision date. Confirm documents, forms, fee and timeline in RCMS or with the district office before applying.",
+      "This checklist covers only a new card, address change and adding a child under 16. It does not cover removal, duplicate cards, eligibility for a card category, or other family-member cases.",
+      "The guide lists some optional records separately. They are not treated as required documents or substitutes here."
+    ]
+  },
+  {
+    "id": "domicile-certificate",
+    "name": "Age, Nationality and Domicile Certificate (Maharashtra)",
+    "nameHi": "आयु, राष्ट्रीयता और अधिवास प्रमाणपत्र (महाराष्ट्र)",
+    "icon": "MapPinned",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/en/",
+    "whereToApply": "For applicants using the Maharashtra Revenue Department service. The official Aaple Sarkar guide describes the combined Age, Nationality and Domicile Certificate application. Confirm on the live portal that this is the certificate you need.",
+    "fee": {
+      "summary": "The Aaple Sarkar guide lists a ₹20 service fee. Confirm the current amount in the live portal before payment.",
+      "rows": [
+        {
+          "category": "Combined certificate service fee (guide amount)",
+          "amount": "₹20"
+        }
+      ],
+      "note": "The live portal controls the current charge.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+    },
+    "processingTime": {
+      "summary": "The Aaple Sarkar guide lists a notified timeline of 15 days. This is not a guarantee for every application.",
+      "note": "Check current service information and application status on Aaple Sarkar.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+    },
+    "help": {
+      "intro": "Use Aaple Sarkar for the current document list, application and status help.",
+      "note": "Papers Ready cannot check applications. Do not share application numbers or personal documents here.",
+      "channels": [
+        {
+          "label": "Aaple Sarkar portal",
+          "detail": "Open the Revenue Department service and confirm the required certificate type.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/CitizenServices_RTS"
+        },
+        {
+          "label": "Citizen Call Centre",
+          "value": "1800 120 8040",
+          "detail": "Aaple Sarkar FAQ lists this toll-free citizen call centre.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/pdf/FAQ-English-22-11-2021.pdf",
+          "phone": "18001208040"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-12",
+    "questions": [
+      {
+        "id": "applicantAge",
+        "label": "Is the applicant an adult or a minor?",
+        "labelHi": "आवेदक वयस्क है या नाबालिग?",
+        "options": [
+          {
+            "value": "adult",
+            "label": "Adult",
+            "labelHi": "वयस्क"
+          },
+          {
+            "value": "minor",
+            "label": "Minor",
+            "labelHi": "नाबालिग"
+          }
+        ]
+      },
+      {
+        "id": "residenceEvidence",
+        "label": "Which listed authority can provide your residence proof?",
+        "labelHi": "सूचीबद्ध प्राधिकारी में से कौन निवास प्रमाण दे सकता है?",
+        "options": [
+          {
+            "value": "talathi",
+            "label": "Talathi",
+            "labelHi": "तलाठी"
+          },
+          {
+            "value": "gramSevak",
+            "label": "Gram Sevak",
+            "labelHi": "ग्राम सेवक"
+          },
+          {
+            "value": "billCollector",
+            "label": "Bill Collector",
+            "labelHi": "बिल कलेक्टर"
+          }
+        ]
+      },
+      {
+        "id": "applicationStage",
+        "label": "Where are you in the application process?",
+        "labelHi": "आवेदन प्रक्रिया में आप किस चरण पर हैं?",
+        "options": [
+          {
+            "value": "preparing",
+            "label": "Preparing the application",
+            "labelHi": "आवेदन तैयार कर रहे हैं"
+          },
+          {
+            "value": "submitted",
+            "label": "Already submitted",
+            "labelHi": "पहले ही जमा किया है"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "identityProof",
+        "name": "One accepted proof of identity",
+        "nameHi": "स्वीकृत पहचान प्रमाण में से एक",
+        "why": "The guide asks for one identity proof. It lists examples including PAN, passport, RSBY, Aadhaar, voter ID, driving licence, MNREGA job card, applicant photo/signature or a government/semi-government ID.",
+        "alternatives": [
+          "Use one identity proof on the live service list. The guide lists the examples described here."
+        ],
+        "ifMissing": "Check the current attachment list on Aaple Sarkar.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+      },
+      {
+        "id": "addressProof",
+        "name": "One accepted proof of address",
+        "nameHi": "स्वीकृत पते के प्रमाण में से एक",
+        "why": "The guide asks for one address proof and lists passport, water bill, ration card, Aadhaar or voter ID.",
+        "alternatives": [
+          "Use one address proof on the live service list."
+        ],
+        "ifMissing": "Check the current attachment list on Aaple Sarkar.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+      },
+      {
+        "id": "residenceProofTalathi",
+        "name": "Residence proof from the Talathi",
+        "nameHi": "तलाठी से निवास प्रमाण",
+        "why": "The guide lists a Talathi residence proof as one of the residence-proof options.",
+        "alternatives": [
+          "The guide also lists a Gram Sevak or Bill Collector residence proof. Carry the option you selected and confirm the live portal accepts it."
+        ],
+        "ifMissing": "Check the live service for the current evidence options.",
+        "showIf": {
+          "residenceEvidence": "talathi"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+      },
+      {
+        "id": "residenceProofGramSevak",
+        "name": "Residence proof from the Gram Sevak",
+        "nameHi": "ग्राम सेवक से निवास प्रमाण",
+        "why": "The guide lists a Gram Sevak residence proof as one of the residence-proof options.",
+        "alternatives": [
+          "The guide also lists a Talathi or Bill Collector residence proof. Carry the option you selected and confirm the live portal accepts it."
+        ],
+        "ifMissing": "Check the live service for the current evidence options.",
+        "showIf": {
+          "residenceEvidence": "gramSevak"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+      },
+      {
+        "id": "residenceProofBillCollector",
+        "name": "Residence proof from the Bill Collector",
+        "nameHi": "बिल कलेक्टर से निवास प्रमाण",
+        "why": "The guide lists a Bill Collector residence proof as one of the residence-proof options.",
+        "alternatives": [
+          "The guide also lists a Talathi or Gram Sevak residence proof. Carry the option you selected and confirm the live portal accepts it."
+        ],
+        "ifMissing": "Check the live service for the current evidence options.",
+        "showIf": {
+          "residenceEvidence": "billCollector"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+      },
+      {
+        "id": "selfDeclaration",
+        "name": "Self-declaration",
+        "nameHi": "स्व-घोषणा",
+        "why": "The official guide lists a self-declaration under mandatory documents.",
+        "alternatives": [
+          "No substitute is confirmed by the guide."
+        ],
+        "ifMissing": "Open the live portal for its declaration format.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+      },
+      {
+        "id": "minorAgeProof",
+        "name": "One proof of age for a minor",
+        "nameHi": "नाबालिग के लिए आयु प्रमाण में से एक",
+        "why": "The official guide lists an age-proof category for minor applicants.",
+        "alternatives": [
+          "The guide lists an SFC certificate, bonafide certificate, school leaving certificate, father’s domicile certificate or primary school entry extract. Confirm which is accepted for the applicant."
+        ],
+        "ifMissing": "Check the current options on the live portal.",
+        "showIf": {
+          "applicantAge": "minor"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Confirm the certificate type",
+        "fix": "The guide describes a combined Age, Nationality and Domicile Certificate. Check that this matches the certificate requested by the receiving institution.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+      },
+      {
+        "title": "Prepare evidence from each listed category",
+        "fix": "The guide separates identity proof, address proof, residence proof and self-declaration. Confirm each attachment against the current portal list.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+      },
+      {
+        "title": "Check the minor-specific list where applicable",
+        "fix": "The guide adds a separate age-proof category for minor applicants. Use an option accepted by the live service.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aaple Sarkar Age, Nationality and Domicile Certificate guide",
+        "url": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Domicile%20Certificate.pdf",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Maharashtra notified services and designated officers",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/CommonForm/CitizenServices_RTS",
+        "checked": "2026-12-12"
+      },
+      {
+        "label": "Aaple Sarkar citizen call-centre FAQ",
+        "url": "https://aaplesarkar.mahaonline.gov.in/pdf/FAQ-English-22-11-2021.pdf",
+        "checked": "2026-12-12"
+      }
+    ],
+    "unverified": [
+      "The Aaple Sarkar checklist PDF has no visible publication date and may not reflect recent portal changes. Verify every document, fee and timeline on the live service.",
+      "The task covers the combined Age, Nationality and Domicile Certificate shown by the state guide; it does not claim to cover every institution-specific domicile certificate."
+    ]
+  },
+  {
+    "id": "bank-account",
+    "name": "Bank Account",
+    "nameHi": "बैंक खाता",
+    "icon": "Landmark",
+    "officialLink": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782",
+    "whereToApply": "Visit the bank where you want to open a savings account. Banks may have additional requirements for their own products; confirm the current form and document list with that bank.",
+    "fee": {
+      "summary": "The RBI KYC guidance does not set an account-opening fee. Ask the selected bank about account-specific charges.",
+      "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782",
+      "note": "Fees and minimum balance rules depend on the bank and account type."
+    },
+    "processingTime": {
+      "summary": "The RBI KYC guidance does not set a processing time. The bank will explain its verification and activation timeline.",
+      "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782",
+      "note": "Ask the selected bank."
+    },
+    "help": {
+      "intro": "For account-specific requirements, contact the bank where you plan to apply.",
+      "channels": [
+        {
+          "label": "RBI KYC FAQs",
+          "detail": "Official KYC document and minor account guidance.",
+          "url": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+        }
+      ],
+      "note": "Never share your PIN, OTP or full account credentials."
+    },
+    "lastVerified": "2026-12-13",
+    "summary": "A practical KYC preparation checklist for an individual or minor savings account.",
+    "questions": [
+      {
+        "id": "holderType",
+        "label": "Who will hold the savings account?",
+        "labelHi": "बचत खाते का खाताधारक कौन होगा?",
+        "options": [
+          {
+            "value": "individual",
+            "label": "An individual adult",
+            "labelHi": "वयस्क व्यक्ति"
+          },
+          {
+            "value": "minor",
+            "label": "A minor, with a parent or guardian",
+            "labelHi": "नाबालिग, माता-पिता या अभिभावक के साथ"
+          }
+        ]
+      },
+      {
+        "id": "aadhaar",
+        "label": "Do you have Aadhaar?",
+        "labelHi": "क्या आपके पास आधार है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      },
+      {
+        "id": "workStatus",
+        "label": "Which best describes the applicant?",
+        "labelHi": "आवेदक की स्थिति क्या है?",
+        "options": [
+          {
+            "value": "salaried",
+            "label": "Salaried",
+            "labelHi": "वेतनभोगी"
+          },
+          {
+            "value": "student",
+            "label": "Student",
+            "labelHi": "विद्यार्थी"
+          },
+          {
+            "value": "other",
+            "label": "Other",
+            "labelHi": "अन्य"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "identityAddress",
+        "name": "One Officially Valid Document (identity and address)",
+        "nameHi": "पहचान और पते का एक आधिकारिक वैध दस्तावेज़",
+        "why": "RBI KYC guidance asks an individual for one Officially Valid Document (OVD) or equivalent e-document containing name and address. Aadhaar is one option; it is not the only option.",
+        "alternatives": [
+          "Passport",
+          "Driving licence",
+          "Proof of possession of Aadhaar number",
+          "Voter ID",
+          "NREGA job card",
+          "National Population Register letter"
+        ],
+        "ifMissing": "Ask the bank which current OVD or permitted e-document it accepts. Aadhaar is not the only KYC option.",
+        "showIf": {
+          "aadhaar": "yes"
+        },
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "id": "alternativeOvd",
+        "name": "An accepted OVD if Aadhaar is unavailable",
+        "nameHi": "आधार न होने पर स्वीकृत OVD",
+        "why": "RBI lists multiple OVDs for identity and address. The bank must complete KYC using a permitted document.",
+        "alternatives": [
+          "Passport",
+          "Driving licence",
+          "Voter ID",
+          "NREGA job card",
+          "National Population Register letter"
+        ],
+        "ifMissing": "Ask the bank which OVD it accepts for your application.",
+        "showIf": {
+          "aadhaar": "no"
+        },
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "id": "panForm60",
+        "name": "PAN card or Form 60",
+        "nameHi": "PAN कार्ड या Form 60",
+        "why": "RBI KYC FAQs list PAN or Form 60 as a document required when opening an individual account.",
+        "alternatives": [
+          "PAN card or its equivalent e-document",
+          "Form 60 as prescribed in the Income-tax Rules"
+        ],
+        "ifMissing": "Ask the bank for the current Form 60 format if you do not have PAN.",
+        "showIf": {},
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "id": "photograph",
+        "name": "Recent photograph",
+        "nameHi": "हाल की फ़ोटो",
+        "why": "RBI customer due diligence rules include a recent photograph for an individual account.",
+        "alternatives": [
+          "Recent passport-size photograph, if requested by the bank"
+        ],
+        "ifMissing": "Confirm the photograph format and number with the bank.",
+        "showIf": {},
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "id": "minorGuardian",
+        "name": "Minor applicant and parent or guardian records",
+        "nameHi": "नाबालिग आवेदक और माता-पिता या अभिभावक के दस्तावेज़",
+        "why": "A minor account may be opened through a natural or legal guardian; banks set operating terms and may require the guardian’s KYC and proof of relationship.",
+        "alternatives": [
+          "Minor’s date-of-birth or school record",
+          "Guardian’s KYC documents",
+          "Proof of guardianship where applicable"
+        ],
+        "ifMissing": "Ask the bank which minor account form and guardian records it requires.",
+        "showIf": {
+          "holderType": "minor"
+        },
+        "source": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12835"
+      },
+      {
+        "id": "studentProof",
+        "name": "Student or school/college identification, if requested",
+        "nameHi": "माँगे जाने पर छात्र पहचान या स्कूल/कॉलेज प्रमाण",
+        "why": "Banks may request additional documents for the account product or customer profile. Student proof is not a universal RBI KYC requirement.",
+        "alternatives": [
+          "School/college ID or bonafide certificate, if requested"
+        ],
+        "ifMissing": "Confirm whether the selected bank requires student proof.",
+        "showIf": {
+          "workStatus": "student"
+        },
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "id": "incomeEmployment",
+        "name": "Employment or income information, if requested",
+        "nameHi": "माँगे जाने पर रोज़गार या आय की जानकारी",
+        "why": "RBI allows regulated entities to seek other documents relating to the nature of business and financial status when required. A salary slip is not a universal KYC document.",
+        "alternatives": [
+          "Employer details or salary evidence only if the bank requests it"
+        ],
+        "ifMissing": "Ask the bank whether it needs any occupation or income evidence for your chosen account.",
+        "showIf": {
+          "workStatus": [
+            "salaried",
+            "other"
+          ]
+        },
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Use an OVD accepted under current RBI KYC rules",
+        "fix": "An Aadhaar number is not the only route. Confirm the bank accepts the OVD or equivalent e-document you plan to submit.",
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "title": "Carry PAN or the prescribed Form 60",
+        "fix": "RBI KYC guidance lists PAN or Form 60 for an individual account.",
+        "source": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782"
+      },
+      {
+        "title": "Check minor account terms with the bank",
+        "fix": "Banks set the age and operating terms for independent minor accounts and may require a guardian. Confirm the selected bank’s current conditions.",
+        "source": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12835"
+      }
+    ],
+    "sources": [
+      {
+        "label": "RBI: FAQs on Master Direction on KYC",
+        "url": "https://m.rbi.org.in/commonman/English/scripts/FAQs.aspx?Id=3782",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "RBI: KYC directions for Local Area Banks, minor accounts",
+        "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12835",
+        "checked": "2026-12-13"
+      }
+    ],
+    "unverified": [
+      "Banks can request additional product-specific records and set account features or minimum balance conditions. Confirm the selected bank’s live requirements."
+    ]
+  },
+  {
+    "id": "caste-certificate",
+    "name": "Caste Certificate (Maharashtra)",
+    "nameHi": "जाति प्रमाणपत्र (महाराष्ट्र)",
+    "icon": "ScrollText",
+    "officialLink": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289",
+    "whereToApply": "Apply through Maharashtra Aaple Sarkar under Revenue Services, or use an authorized service centre. Submit the evidence requested for your case in the live portal.",
+    "fee": {
+      "summary": "The Aaple Sarkar guide lists a ₹40 service fee. Confirm the current amount in the live portal before payment.",
+      "rows": [
+        {
+          "category": "Guide amount",
+          "amount": "₹40"
+        }
+      ],
+      "note": "The live portal controls current fees.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf"
+    },
+    "processingTime": {
+      "summary": "The live Aaple Sarkar service lists a 45 day notified timeline.",
+      "note": "Check the live portal for the current notified timeline.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+    },
+    "help": {
+      "intro": "Use Aaple Sarkar to check current document slots and application help.",
+      "channels": [
+        {
+          "label": "Aaple Sarkar Caste Certificate documents",
+          "detail": "Government of Maharashtra live document list.",
+          "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+        }
+      ],
+      "note": "Do not send caste or identity records to Papers Ready."
+    },
+    "lastVerified": "2026-12-13",
+    "summary": "Maharashtra caste certificate preparation checklist. Evidence varies with the applicant’s family records and category.",
+    "questions": [
+      {
+        "id": "category",
+        "label": "Which category are you applying under?",
+        "labelHi": "आप किस श्रेणी के अंतर्गत आवेदन कर रहे हैं?",
+        "options": [
+          {
+            "value": "sc",
+            "label": "Scheduled Caste (SC)",
+            "labelHi": "अनुसूचित जाति (SC)"
+          },
+          {
+            "value": "st",
+            "label": "Scheduled Tribe (ST)",
+            "labelHi": "अनुसूचित जनजाति (ST)"
+          },
+          {
+            "value": "vJnt",
+            "label": "VJ/NT",
+            "labelHi": "VJ/NT"
+          },
+          {
+            "value": "obc",
+            "label": "Other Backward Class (OBC)",
+            "labelHi": "अन्य पिछड़ा वर्ग (OBC)"
+          },
+          {
+            "value": "sbc",
+            "label": "Special Backward Class (SBC)",
+            "labelHi": "विशेष पिछड़ा वर्ग (SBC)"
+          }
+        ]
+      },
+      {
+        "id": "student",
+        "label": "Is this certificate for a student seeking admission or reservation benefits?",
+        "labelHi": "क्या यह प्रमाणपत्र प्रवेश या आरक्षण लाभ चाहने वाले विद्यार्थी के लिए है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      },
+      {
+        "id": "familyRecord",
+        "label": "Do you have old caste or residence records from a family member?",
+        "labelHi": "क्या परिवार के सदस्य का पुराना जाति या निवास रिकॉर्ड है?",
+        "options": [
+          {
+            "value": "yes",
+            "label": "Yes",
+            "labelHi": "हाँ"
+          },
+          {
+            "value": "no",
+            "label": "No",
+            "labelHi": "नहीं"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "identity",
+        "name": "One proof of identity",
+        "nameHi": "पहचान का एक प्रमाण",
+        "why": "Aaple Sarkar lists one identity proof, such as PAN, passport, RSBY, MNREGA job card, driving licence, applicant photo or government/semi-government ID.",
+        "alternatives": [
+          "PAN",
+          "Passport",
+          "Driving licence",
+          "MNREGA job card",
+          "Government or semi-government photo ID"
+        ],
+        "ifMissing": "Choose one identity proof accepted by the live service.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      },
+      {
+        "id": "address",
+        "name": "One proof of address",
+        "nameHi": "पते का एक प्रमाण",
+        "why": "Aaple Sarkar lists one address proof. Aadhaar is among the listed options.",
+        "alternatives": [
+          "Aadhaar",
+          "Passport",
+          "Ration card",
+          "Voter ID",
+          "Utility bill",
+          "7/12 or 8A extract or rent receipt"
+        ],
+        "ifMissing": "Choose one address proof from the live service list.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      },
+      {
+        "id": "casteEvidence",
+        "name": "Evidence supporting caste and ordinary residence",
+        "nameHi": "जाति और सामान्य निवास का समर्थन करने वाला प्रमाण",
+        "why": "The state checklist asks for documentary evidence regarding caste and ordinary residence. It lists old school, revenue, village and family records as possible evidence.",
+        "alternatives": [
+          "Applicant/father/grandfather school leaving or admission register extract",
+          "Father or relative caste certificate or caste validity",
+          "Old village, revenue, service-book or Kotwal-book record"
+        ],
+        "ifMissing": "Ask Aaple Sarkar or the competent authority which available family record is relevant to your case.",
+        "showIf": {
+          "familyRecord": "yes"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf"
+      },
+      {
+        "id": "evidenceSearch",
+        "name": "Caste and residence evidence to locate",
+        "nameHi": "जाति और निवास का प्रमाण खोजें",
+        "why": "The state checklist requires caste/residence documentary evidence; older family records can support the application when relevant.",
+        "alternatives": [
+          "Ask relatives for old school leaving certificates, admission register entries, caste certificates, village or revenue records"
+        ],
+        "ifMissing": "If you do not have a family record, contact the competent authority about acceptable alternatives; do not assume a particular document is mandatory.",
+        "showIf": {
+          "familyRecord": "no"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf"
+      },
+      {
+        "id": "affidavit",
+        "name": "Affidavit or declaration if required by the live service",
+        "nameHi": "लाइव सेवा द्वारा माँगा गया शपथपत्र या घोषणा",
+        "why": "The official list includes affidavit options, including category-specific forms. Use the current form shown for your application.",
+        "alternatives": [
+          "Affidavit format made available by Aaple Sarkar or the competent authority"
+        ],
+        "ifMissing": "Check the live portal for the correct form and whether it applies to your category.",
+        "showIf": {},
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      },
+      {
+        "id": "stForm",
+        "name": "ST caste affidavit (Form A-1), if applicable",
+        "nameHi": "लागू होने पर ST जाति शपथपत्र (Form A-1)",
+        "why": "The Maharashtra checklist specifically lists an ST caste affidavit in Form A-1.",
+        "alternatives": [
+          "Form A-1 as specified by the live service"
+        ],
+        "ifMissing": "Confirm current format and requirement with Aaple Sarkar.",
+        "showIf": {
+          "category": "st"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf"
+      },
+      {
+        "id": "studentValidity",
+        "name": "Caste Validity Certificate, if required by the admission/scheme",
+        "nameHi": "प्रवेश या योजना द्वारा माँगे जाने पर जाति वैधता प्रमाणपत्र",
+        "why": "Aaple Sarkar lists caste validity records among possible evidence. Educational admissions and schemes may separately require validity; confirm the receiving authority’s rule.",
+        "alternatives": [
+          "Applicant’s caste validity certificate",
+          "Father or relative validity certificate as supporting family evidence"
+        ],
+        "ifMissing": "Ask the school, college or scheme whether validity is required for your specific benefit.",
+        "showIf": {
+          "student": "yes"
+        },
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Match old records to the applicant’s family line",
+        "fix": "The state list includes school and family records. Confirm the relationship and name details requested by the current service.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      },
+      {
+        "title": "Use the correct affidavit form",
+        "fix": "The official list includes different affidavit options, including Form A-1 for ST. Use only the form requested by your live application.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf"
+      },
+      {
+        "title": "Check whether caste validity is needed separately",
+        "fix": "A caste certificate and a caste validity certificate are distinct records. Confirm the college or scheme requirement before applying.",
+        "source": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aaple Sarkar: Caste Certificate live document list",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1289",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "Maharashtra Caste Certificate guide: documents, fee and procedure",
+        "url": "https://aaplesarkar.mahaonline.gov.in/pdf/Fees%2C%20Procedure%2C%20Checklist_Caste%20Certificate.pdf",
+        "checked": "2026-12-13"
+      }
+    ],
+    "unverified": [
+      "Which evidence is relevant depends on family history, category and authority review. The portal’s live attachment list and competent authority decide the applicable documents."
+    ]
+  },
+  {
+    "id": "scholarship",
+    "name": "Scholarship",
+    "nameHi": "छात्रवृत्ति",
+    "icon": "GraduationCap",
+    "officialLink": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes",
+    "whereToApply": "Compare scheme eligibility first. Maharashtra students can use MahaDBT; central schemes onboarded for the academic year are listed on the National Scholarship Portal (NSP). Apply only through the scheme’s official portal.",
+    "fee": "Scholarship application charges, if any, vary by scheme. Check the official portal for current charges.",
+    "processingTime": "Deadlines and verification timelines vary by scheme and academic year. Check the official portal for current dates.",
+    "help": {
+      "intro": "Use the help and grievance channel on the portal where you apply.",
+      "channels": [
+        {
+          "label": "MahaDBT eligible schemes",
+          "detail": "Maharashtra scheme finder.",
+          "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes"
+        },
+        {
+          "label": "National Scholarship Portal",
+          "detail": "Central scholarships and applicant guidance.",
+          "url": "https://scholarships.gov.in/"
+        }
+      ],
+      "note": "Never share portal passwords, OTPs or full Aadhaar details."
+    },
+    "lastVerified": "2026-12-13",
+    "summary": "Common preparation checklist for Maharashtra MahaDBT and central NSP applications; each scheme has its own eligibility and attachment list.",
+    "questions": [
+      {
+        "id": "portal",
+        "label": "Where will you check/apply?",
+        "labelHi": "आप कहाँ योजना देखेंगे या आवेदन करेंगे?",
+        "options": [
+          {
+            "value": "maharashtra",
+            "label": "Maharashtra MahaDBT",
+            "labelHi": "महाराष्ट्र MahaDBT"
+          },
+          {
+            "value": "central",
+            "label": "Central National Scholarship Portal",
+            "labelHi": "केंद्रीय National Scholarship Portal"
+          }
+        ]
+      },
+      {
+        "id": "category",
+        "label": "Which category applies to the student?",
+        "labelHi": "विद्यार्थी पर कौन-सी श्रेणी लागू होती है?",
+        "options": [
+          {
+            "value": "open",
+            "label": "Open / no reserved category",
+            "labelHi": "खुली / आरक्षित श्रेणी नहीं"
+          },
+          {
+            "value": "scst",
+            "label": "SC or ST",
+            "labelHi": "SC या ST"
+          },
+          {
+            "value": "obc",
+            "label": "OBC / VJNT / SBC",
+            "labelHi": "OBC / VJNT / SBC"
+          },
+          {
+            "value": "other",
+            "label": "Another category / scheme-defined category",
+            "labelHi": "अन्य / योजना में परिभाषित श्रेणी"
+          }
+        ]
+      },
+      {
+        "id": "courseLevel",
+        "label": "What is the current course level?",
+        "labelHi": "वर्तमान पाठ्यक्रम स्तर क्या है?",
+        "options": [
+          {
+            "value": "school",
+            "label": "School",
+            "labelHi": "स्कूल"
+          },
+          {
+            "value": "undergraduate",
+            "label": "Undergraduate / diploma",
+            "labelHi": "स्नातक / डिप्लोमा"
+          },
+          {
+            "value": "professional",
+            "label": "Professional or postgraduate course",
+            "labelHi": "व्यावसायिक या स्नातकोत्तर पाठ्यक्रम"
+          }
+        ]
+      },
+      {
+        "id": "incomeRange",
+        "label": "What is the approximate annual family income?",
+        "labelHi": "परिवार की अनुमानित वार्षिक आय कितनी है?",
+        "options": [
+          {
+            "value": "under250k",
+            "label": "Up to ₹2.5 lakh",
+            "labelHi": "₹2.5 लाख तक"
+          },
+          {
+            "value": "250k500k",
+            "label": "₹2.5 lakh to ₹5 lakh",
+            "labelHi": "₹2.5 लाख से ₹5 लाख"
+          },
+          {
+            "value": "over500k",
+            "label": "Above ₹5 lakh",
+            "labelHi": "₹5 लाख से अधिक"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "id": "aadhaar",
+        "name": "Student Aadhaar or permitted enrolment details",
+        "nameHi": "विद्यार्थी का आधार या अनुमत नामांकन विवरण",
+        "why": "NSP guidance requires Aadhaar for students assigned a number; it describes an enrolment ID route where Aadhaar is not yet available. Scheme requirements vary.",
+        "alternatives": [
+          "Aadhaar number as requested by the portal",
+          "Aadhaar Enrolment ID where the portal permits it"
+        ],
+        "ifMissing": "Follow the selected scheme’s current identity requirements.",
+        "showIf": {},
+        "source": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1"
+      },
+      {
+        "id": "income",
+        "name": "Family income certificate or income declaration",
+        "nameHi": "परिवार का आय प्रमाणपत्र या आय घोषणा",
+        "why": "MahaDBT schemes and NSP schemes may require income evidence. For example, central CSSS asks fresh applicants for a family income certificate; Maharashtra schemes specify their own certificate authority.",
+        "alternatives": [
+          "Income certificate from the competent authority specified by the selected scheme",
+          "Income declaration only where the scheme accepts it"
+        ],
+        "ifMissing": "Check the exact income proof and issuing authority in the selected scheme details.",
+        "showIf": {},
+        "source": "https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772"
+      },
+      {
+        "id": "caste",
+        "name": "Caste certificate, when applying to a category-based scheme",
+        "nameHi": "श्रेणी आधारित योजना के लिए जाति प्रमाणपत्र",
+        "why": "Reserved-category schemes ask for category/caste certification. The issuing authority and additional validity rules depend on scheme and course.",
+        "alternatives": [
+          "Valid caste certificate from the competent state authority"
+        ],
+        "ifMissing": "If you are not applying under a category-based scheme, this may not apply. Check the scheme.",
+        "showIf": {
+          "category": [
+            "scst",
+            "obc",
+            "other"
+          ]
+        },
+        "source": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1"
+      },
+      {
+        "id": "casteValidity",
+        "name": "Caste Validity Certificate where the scheme/course requires it",
+        "nameHi": "योजना या पाठ्यक्रम द्वारा माँगा गया जाति वैधता प्रमाणपत्र",
+        "why": "Some Maharashtra MahaDBT professional degree and postgraduate schemes explicitly require caste validity; it is not universal for every scheme or course.",
+        "alternatives": [
+          "Caste validity certificate issued by the competent scrutiny committee"
+        ],
+        "ifMissing": "Check scheme details for your exact course; do not treat this as universal.",
+        "showIf": {
+          "category": [
+            "scst",
+            "obc"
+          ],
+          "courseLevel": "professional"
+        },
+        "source": "https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772"
+      },
+      {
+        "id": "domicile",
+        "name": "Domicile or residence proof if required",
+        "nameHi": "आवश्यक होने पर अधिवास या निवास प्रमाण",
+        "why": "State schemes may require Maharashtra domicile/residence proof. Central schemes may set different residence rules.",
+        "alternatives": [
+          "Maharashtra domicile certificate or other proof specified by scheme"
+        ],
+        "ifMissing": "Check the selected scheme’s official eligibility and document list.",
+        "showIf": {},
+        "source": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes"
+      },
+      {
+        "id": "marksheet",
+        "name": "Latest marksheet or qualifying examination result",
+        "nameHi": "नवीनतम अंकपत्र या अर्हक परीक्षा का परिणाम",
+        "why": "Official guidance asks fresh/renewal applicants for academic results; the exact examination depends on scheme and year.",
+        "alternatives": [
+          "Previous year or qualifying examination marksheet",
+          "Class 12 marksheet for applicable central CSSS fresh applications"
+        ],
+        "ifMissing": "Use the academic record specified by the selected scheme.",
+        "showIf": {},
+        "source": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1"
+      },
+      {
+        "id": "admission",
+        "name": "Admission, enrolment or bonafide proof",
+        "nameHi": "प्रवेश, नामांकन या बोनाफाइड प्रमाण",
+        "why": "Scholarship applications ask for academic and institution details; NSP SOP says provide a bonafide student certificate in the no-Aadhaar route. Some schemes ask admission proof.",
+        "alternatives": [
+          "Admission letter or fee receipt, if required",
+          "Bonafide certificate or enrolment proof"
+        ],
+        "ifMissing": "Confirm whether the selected scheme requires an uploaded admission document.",
+        "showIf": {},
+        "source": "https://scholarships.gov.in/public/FAQ/NSP_SOP.pdf"
+      },
+      {
+        "id": "bank",
+        "name": "Active bank passbook/account details linked with Aadhaar for DBT",
+        "nameHi": "DBT के लिए आधार से जुड़ी सक्रिय बैंक पासबुक/खाता जानकारी",
+        "why": "Scholarship DBT guidance says the bank account should be Aadhaar seeded for payment; NSP asks bank details and recommends a functional account.",
+        "alternatives": [
+          "Passbook front page showing student/account holder name and account details",
+          "Aadhaar seeding confirmation from bank, where scheme requires it"
+        ],
+        "ifMissing": "Ensure the account is active and linked as required by your scheme. Never share full account details outside the official portal.",
+        "showIf": {},
+        "source": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1"
+      }
+    ],
+    "rejectionTips": [
+      {
+        "title": "Select the exact scheme before preparing uploads",
+        "fix": "The portal lists scheme-specific eligibility and document rules; this common checklist is only a starting point.",
+        "source": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes"
+      },
+      {
+        "title": "Match income and category records to the scheme",
+        "fix": "Check issuing authority, income threshold and validity requirements in the selected scheme details.",
+        "source": "https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772"
+      },
+      {
+        "title": "Keep the DBT account active and Aadhaar seeded when required",
+        "fix": "NSP guidance says scholarship payments are sent to an Aadhaar-seeded bank account and applicants should keep the account functional.",
+        "source": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MahaDBT: find eligible schemes",
+        "url": "https://mahadbt.maharashtra.gov.in/FindEligibleSchemes/FindEligibleSchemes",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "MahaDBT example scheme: required documents and caste validity conditions",
+        "url": "https://www.mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A668ED132B54E2162E54C475F826D85C79DA948301E5F7772",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "National Scholarship Portal",
+        "url": "https://scholarships.gov.in/",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "NSP CSSS official FAQ: uploads and Aadhaar-seeded account",
+        "url": "https://scholarships.gov.in/public/schemeGuidelines/FAQ_DOHE_CSSS.pdf?v=1",
+        "checked": "2026-12-13"
+      },
+      {
+        "label": "NSP official application SOP",
+        "url": "https://scholarships.gov.in/public/FAQ/NSP_SOP.pdf",
+        "checked": "2026-12-13"
+      }
+    ],
+    "unverified": [
+      "Scholarship documents, income ceilings, category rules, deadlines and course eligibility differ across schemes and academic years. Use the selected scheme’s current official details as the final checklist."
+    ]
+  }
+]
