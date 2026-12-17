@@ -7,7 +7,14 @@ export const SHAPE_MATCH_TOLERANCE = 0.02
 export const SHAPE_WATCH_TOLERANCE = 0.05
 export const COLOUR_CHANNEL_THRESHOLD = 24
 export const DPI_EXACT_TOLERANCE = 2
-export const SUPPORTED_PHOTO_DOC_IDS = ['pan', 'voter-id']
+export const SUPPORTED_PHOTO_DOC_IDS = [
+  'pan',
+  'voter-id',
+  'driving-licence',
+  'passport',
+  'ration-card',
+  'bank-account',
+]
 
 const CHECK_ORDER = ['format', 'fileSize', 'dpi', 'colour', 'shape']
 const FILE_UPLOAD_SPEC_IDS = new Set(['onlineDscFile', 'onlineESignFile'])

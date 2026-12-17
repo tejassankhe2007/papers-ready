@@ -136,7 +136,14 @@ run('File size and ratio formatting handles small, KB and MB values', () => {
 // --- Spec data and methods -------------------------------------------------
 
 run('Photo spec data has valid official methods, sources and dates', () => {
-  assert.deepEqual(SUPPORTED_PHOTO_DOC_IDS, ['pan', 'voter-id'])
+  assert.deepEqual(SUPPORTED_PHOTO_DOC_IDS, [
+    'pan',
+    'voter-id',
+    'driving-licence',
+    'passport',
+    'ration-card',
+    'bank-account',
+  ])
 
   for (const docId of SUPPORTED_PHOTO_DOC_IDS) {
     const doc = photoSpecs.documents[docId]
