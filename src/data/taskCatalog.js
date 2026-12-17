@@ -151,6 +151,15 @@ const catalog = [
     descriptionHi: 'महाराष्ट्र: जाति वैधता प्रमाणपत्र के लिए मार्ग, दस्तावेज़ और प्रक्रिया, जिसमें अनुसूचित जनजाति की अलग ई-ट्राइब प्रक्रिया शामिल है।',
   },
   {
+    id: 'birth-certificate',
+    name: 'Birth Certificate (Maharashtra)',
+    nameHi: 'जन्म प्रमाणपत्र (महाराष्ट्र)',
+    icon: ScrollText,
+    category: 'certificates',
+    description: 'Maharashtra: registration, copies, delayed registration, name addition and corrections.',
+    descriptionHi: 'महाराष्ट्र: नोंदणी, प्रतिलिपि, विलंबित नोंदणी, नाव जोड़ना और सुधार।',
+  },
+  {
     id: 'scholarship',
     name: 'Scholarship',
     nameHi: 'छात्रवृत्ति',

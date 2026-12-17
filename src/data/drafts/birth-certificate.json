@@ -1,0 +1,598 @@
+{
+  "id": "birth-certificate",
+  "name": "Birth Certificate (Maharashtra)",
+  "nameHi": "जन्म प्रमाणपत्र (महाराष्ट्र)",
+  "icon": "ScrollText",
+  "category": "certificates",
+  "description": "Maharashtra routes for new birth registration, a certified copy, delayed registration, adding a child's name and correcting a birth record.",
+  "descriptionHi": "महाराष्ट्र में नई जन्म नोंदणी, प्रमाणित प्रतिलिपि, विलंबित नोंदणी, बच्चे का नाव जोड़ना और जन्म नोंद में सुधार के मार्ग।",
+  "officialLink": "https://dc.crsorgi.gov.in/crs/",
+  "whereToApply": "Use the route that matches the birth: for an urban birth, the Directorate of Municipal Administration's FAQ says to visit the Citizen Facilitation Centre (CFC) of the Urban Local Body to obtain the certificate and to submit correction applications to the Registrar at the ULB. For a rural birth, the Maharashtra Aaple Sarkar service page lists a five-day Birth Certificate service handled by the Gram Sevak, with the Assistant Block Development Officer and Block Development Officer as appellate officers. The central Civil Registration System portal (https://dc.crsorgi.gov.in/crs/) lists Maharashtra among the states open for public reporting of home births and certificate services. Institutional births are normally reported by the hospital or public-health institution to the Registrar; the central CRS circular dated 12 June 2025 asks hospitals to issue the birth certificate before the mother is discharged. Confirm which of these channels your Registrar currently uses (TODO: verify).",
+  "fee": {
+    "summary": "Maharashtra's Public Health Department checklist lists: registration and one certificate free if reported within 21 days; ₹2 if reported within 30 days; ₹5 if reported after 30 days but within one year; and ₹10 if reported after one year. Other listed fees are ₹2 for a search of a single entry in the first year, ₹2 for each additional year searched, ₹5 for each birth extract, ₹2 for a non-availability certificate and ₹5 for inclusion of a child's name. The first copy is free; extra copies are charged as levied by the ULB or Gram Panchayat.",
+    "note": "The same checklist warns that fees may vary under ULB and Gram Panchayat byelaws, and the central CRS pricing page says state fees vary and its Model Rules 2024 amounts are only indicative. The 2026 central amendment uses a 'prescribed fee' for delayed registration; the current Maharashtra fee schedule after 1 October 2026 is not confirmed in the sources checked (TODO: verify). Pay only through the official portal or office counter and take a receipt.",
+    "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
+  },
+  "processingTime": {
+    "summary": "Maharashtra's Public Health Department checklist lists a notified certificate timeline of five days in rural areas and three days in urban areas. The Aaple Sarkar rural Birth Certificate service page also lists five days.",
+    "note": "These are notified service timelines for issuing the certificate, not a promise for delayed registration, name inclusion or correction. Separate timelines for those applications were not found in the official sources checked (TODO: verify).",
+    "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
+  },
+  "validity": {
+    "summary": "No fixed expiry period for a birth certificate was found in the official Act, Rules or portal guidance checked. The Civil Registration System describes registration as continuous and permanent, so do not assume the certificate expires; follow any instruction from the authority asking for it.",
+    "note": "A separate name-inclusion window applies to a birth registered without the child's name. Rule 10 of the Maharashtra Rules 2000 allows inclusion within 12 months and, with a ₹5 late fee, up to 15 years. An official central circular model and Maharashtra's checklist refer to an extension for older registrations up to 27 April 2026; that date has passed and no later official extension was found in the sources checked (TODO: verify before applying).",
+    "source": "https://dc.crsorgi.gov.in/crs/about"
+  },
+  "help": {
+    "intro": "Use the official CRS portal, the Aaple Sarkar Rural Development service page or your ULB's CFC/Registrar for current forms, fees and application status. Papers Ready cannot register a birth, correct a record or check government status.",
+    "channels": [
+      {
+        "label": "Maharashtra 24x7 Citizen Call Center",
+        "value": "1800 120 8040 (toll free)",
+        "detail": "Aaple Sarkar publishes this number for questions about Right to Services Act services, including the rural Birth Certificate service, and for application or authentication-certificate queries.",
+        "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2476",
+        "phone": "18001208040"
+      },
+      {
+        "label": "CRS portal contact (Registrar General, India)",
+        "value": "drg-crs.rgi@gov.in · srocrs.rgi@nic.in",
+        "detail": "Official email addresses published on the Civil Registration System home page for CRS portal and policy guidance. For a local application, contact the Registrar or ULB handling the birth record.",
+        "url": "https://dc.crsorgi.gov.in/crs/home"
+      },
+      {
+        "label": "Download Certificate instructions",
+        "detail": "Official steps for downloading a PDF certificate with the Application Reference Number and an OTP sent to the registered mobile number.",
+        "url": "https://dc.crsorgi.gov.in/crs/dwnld"
+      },
+      {
+        "label": "Directorate of Municipal Administration FAQ",
+        "detail": "Official urban guidance: obtain a birth or death certificate at the ULB CFC Centre and submit name corrections with supporting documents to the Registrar at the ULB.",
+        "url": "https://mahadma.maharashtra.gov.in/en/faq"
+      }
+    ],
+    "note": "Papers Ready is independent and is not connected to the Registrar General of India, the Government of Maharashtra, any ULB or any Gram Panchayat. Do not share your application details or documents with anyone claiming to represent Papers Ready."
+  },
+  "lastVerified": "2026-12-17",
+  "prerequisites": [
+    "Identify the place of birth and the correct Registrar. Births are registered at the place where the event occurred; the central CRS portal, the rural Aaple Sarkar service and the urban ULB CFC are different entry points (TODO: verify which channel your Registrar currently accepts for each case).",
+    "Check how long after the birth you are applying. Reporting within 21 days is the normal period; 22–30 days, 31 days to one year, one to two years and more than two years each have different fees or orders.",
+    "For delayed registration after one year, use the current central rule effective 1 October 2026: one to two years needs an order from the District Magistrate, Sub-Divisional Magistrate or an Executive Magistrate authorised by the District Magistrate; more than two years needs an order from a Judicial Magistrate of the First Class. Older Maharashtra checklist wording and the Rules 2000 should be confirmed with the Registrar (TODO: verify local implementation).",
+    "For a certified copy downloaded online, keep the Application Reference Number and access to the mobile number registered on the application; the CRS download page sends an OTP to that number.",
+    "For name inclusion or correction, first confirm that a birth entry exists and identify the Registrar holding the register. Corrections go through the concerned Registrar; the DMA FAQ directs urban correction applications to the Registrar at the ULB.",
+    "For older registrations without the child's name, confirm the current Rule 10 position before applying: the previously notified extension to 27 April 2026 has passed and no later official extension was found (TODO: verify).",
+    "Keep originals and clear copies ready. The Public Health checklist names Form 1 and, for home births, any other document required by the Registrar, but it does not publish a fixed identity-document list (TODO: verify with the Registrar).",
+    "Confirm the fee with your ULB or Gram Panchayat before paying. The state checklist notes that local byelaws may vary the amounts."
+  ],
+  "steps": {
+    "online": [
+      "Choose the entry point: general public registration on the central CRS portal (https://dc.crsorgi.gov.in/crs/) for home events, the Aaple Sarkar Rural Development Birth Certificate service for the notified rural route, or the ULB's online service/CFC route for an urban birth. Confirm the active route with your Registrar (TODO: verify).",
+      "On the central CRS portal, register or log in as a general public user and complete the identity, address, mobile and email verification fields the portal marks mandatory. Track the application through the same account.",
+      "Select birth reporting and enter the date and place of birth, parents' or informant's details and other Form 1 information. For an institutional birth, the hospital or public-health institution is normally the informant; a 12 June 2025 CRS circular asks hospitals to issue the certificate before the mother is discharged.",
+      "For a home birth, complete the parents' declaration in Form 1 and upload any additional document the Registrar requires. For delayed reporting, upload the non-availability certificate, informant affidavit/declaration and the applicable permission or magistrate order.",
+      "Pay the prescribed fee through the official portal where online payment is offered, submit the application and save the acknowledgement or Application Reference Number.",
+      "Track the application on the same portal. To download the certificate, open the official Download Certificate page, enter the Application Reference Number, verify the OTP sent to the registered mobile number and save the PDF.",
+      "For name inclusion or correction, submit the application and supporting proof to the Registrar through the currently active portal or ULB channel, then keep the acknowledgement and respond to any verification request."
+    ],
+    "offline": [
+      "For a rural birth, use the Aaple Sarkar-listed service: visit the notified service centre with the required documents, pay the local fee and collect the certificate within the five-day notified timeline; the designated officer is the Gram Sevak, with the Assistant Block Development Officer and Block Development Officer as first and second appellate officers.",
+      "For an urban birth, the DMA FAQ says to visit the CFC Centre in the ULB to obtain the certificate. For a name correction, submit a correction application with supporting documents to the Registrar at the ULB.",
+      "For an institutional birth, ask the hospital or public-health institution to submit Form 1 and confirm how the certificate will be issued before discharge or collected later.",
+      "For delayed registration, carry the non-availability certificate, affidavit/declaration and the correct authority's permission or order. Because the 2026 central Act replaced the older section 13(3), confirm the current authority and fee at the Registrar's office before submitting (TODO: verify).",
+      "Keep originals safe, take a receipt for every payment and do not give documents or money to an unofficial agent."
+    ]
+  },
+  "questions": [
+    {
+      "id": "applicationType",
+      "label": "What do you need to do with the birth certificate?",
+      "labelHi": "जन्म प्रमाणपत्र के साथ आपको क्या करना है?",
+      "options": [
+        {
+          "value": "newRegistration",
+          "label": "Register a new birth",
+          "labelHi": "नई जन्म नोंदणी कराना"
+        },
+        {
+          "value": "certifiedCopy",
+          "label": "Get a certified copy of an existing registration",
+          "labelHi": "पहले से नोंदणीकृत जन्म की प्रमाणित प्रतिलिपि लेना"
+        },
+        {
+          "value": "delayedRegistration",
+          "label": "Register a birth after the normal 21-day period",
+          "labelHi": "सामान्य 21 दिनों की अवधि के बाद जन्म नोंदणी कराना"
+        },
+        {
+          "value": "addName",
+          "label": "Add a child's name to an existing birth record",
+          "labelHi": "मौजूदा जन्म नोंद में बच्चे का नाव जोड़ना"
+        },
+        {
+          "value": "correction",
+          "label": "Correct an entry in an existing birth record",
+          "labelHi": "मौजूदा जन्म नोंद में प्रविष्टि सुधारना"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "placeOfBirth",
+      "label": "Where did the birth take place?",
+      "labelHi": "जन्म कहाँ हुआ था?",
+      "options": [
+        {
+          "value": "institution",
+          "label": "Hospital, clinic or other health institution",
+          "labelHi": "अस्पताल, क्लिनिक या अन्य स्वास्थ्य संस्थान"
+        },
+        {
+          "value": "home",
+          "label": "Home or other non-institutional place",
+          "labelHi": "घर या अन्य गैर-संस्थागत स्थान"
+        },
+        {
+          "value": "other",
+          "label": "Another place (for example a public place or hostel)",
+          "labelHi": "अन्य स्थान (जैसे सार्वजनिक स्थान या छात्रावास)"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "reportingDelay",
+      "label": "How long after the birth are you applying?",
+      "labelHi": "जन्म के कितने समय बाद आवेदन कर रहे हैं?",
+      "options": [
+        {
+          "value": "within21",
+          "label": "Within 21 days",
+          "labelHi": "21 दिनों के भीतर"
+        },
+        {
+          "value": "day22To30",
+          "label": "22–30 days",
+          "labelHi": "22–30 दिन"
+        },
+        {
+          "value": "day31To365",
+          "label": "31 days to one year",
+          "labelHi": "31 दिन से एक वर्ष तक"
+        },
+        {
+          "value": "oneToTwoYears",
+          "label": "More than one year but within two years",
+          "labelHi": "एक वर्ष से अधिक परंतु दो वर्ष के भीतर"
+        },
+        {
+          "value": "overTwoYears",
+          "label": "More than two years",
+          "labelHi": "दो वर्ष से अधिक"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "localBodyArea",
+      "label": "Is the place of birth in a rural or urban area?",
+      "labelHi": "जन्म स्थान ग्रामीण है या शहरी?",
+      "options": [
+        {
+          "value": "rural",
+          "label": "Rural / Gram Panchayat area",
+          "labelHi": "ग्रामीण / ग्राम पंचायत क्षेत्र"
+        },
+        {
+          "value": "urban",
+          "label": "Urban / Municipal Corporation, Council, Nagar Panchayat or Cantonment area",
+          "labelHi": "शहरी / महानगरपालिका, नगरपालिका, नगर पंचायत या छावनी क्षेत्र"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    },
+    {
+      "id": "existingRegistration",
+      "label": "What is the status of the birth entry?",
+      "labelHi": "जन्म प्रविष्टि की क्या स्थिति है?",
+      "options": [
+        {
+          "value": "registeredWithName",
+          "label": "Registered and the child's name is included",
+          "labelHi": "नोंदणीकृत है और बच्चे का नाव शामिल है"
+        },
+        {
+          "value": "registeredWithoutName",
+          "label": "Registered but the child's name is missing",
+          "labelHi": "नोंदणीकृत है परंतु बच्चे का नाव नहीं है"
+        },
+        {
+          "value": "notRegistered",
+          "label": "Not registered yet",
+          "labelHi": "अभी नोंदणी नहीं हुई"
+        },
+        {
+          "value": "notSure",
+          "label": "Not sure",
+          "labelHi": "पता नहीं"
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "form1BirthReport",
+      "name": "Form No. 1 — Birth Report",
+      "nameHi": "फ़ॉर्म क्रमांक 1 — जन्म रिपोर्ट",
+      "requirement": "mandatory",
+      "why": "Maharashtra's Public Health checklist lists Form No. 1 for registration of an institutional birth within 21 days. For a home birth it lists a declaration by the parents in the prescribed Form No. 1.",
+      "alternatives": [
+        "Form No. 1 Birth Report submitted by the hospital or health institution",
+        "Parents' declaration in Form No. 1 for a home or domiciliary birth"
+      ],
+      "ifMissing": "Ask the hospital or health institution for the Form 1 report; for a home birth, complete the prescribed parents' declaration with the Registrar.",
+      "showIf": {
+        "applicationType": ["newRegistration", "delayedRegistration"],
+        "placeOfBirth": ["institution", "home", "other", "notSure"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
+    },
+    {
+      "id": "homeBirthDeclaration",
+      "name": "Parents' declaration for a home birth",
+      "nameHi": "गृह जन्म के लिए माता-पिता का घोषणापत्र",
+      "requirement": "mandatory",
+      "why": "The Public Health checklist specifically requires a declaration by parents in prescribed Form No. 1 for a home (domiciliary) birth.",
+      "alternatives": [
+        "Declaration by both parents in Form No. 1, plus any other document required by the Registrar"
+      ],
+      "ifMissing": "Complete the prescribed declaration with the Registrar and ask which additional document is required; the checklist does not publish a fixed list (TODO: verify).",
+      "showIf": {
+        "applicationType": ["newRegistration", "delayedRegistration"],
+        "placeOfBirth": ["home", "notSure"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
+    },
+    {
+      "id": "registrarIdentityDocument",
+      "name": "Any identity document required by the Registrar",
+      "nameHi": "रजिस्ट्रार द्वारा आवश्यक कोई भी पहचान दस्तावेज़",
+      "requirement": "optional",
+      "why": "The Public Health checklist says a home birth may require 'any other document(s) required by Registrar', but it does not name a fixed document. Ask the Registrar before visiting.",
+      "alternatives": [
+        "Any identity or supporting document the Registrar specifically asks for (exact list not published in the checked checklist — TODO: verify)"
+      ],
+      "ifMissing": "Do not guess which ID proof will be accepted. Contact the ULB Registrar, Gram Sevak or the 24x7 call centre and carry the document they name.",
+      "showIf": {
+        "applicationType": ["newRegistration", "delayedRegistration"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
+    },
+    {
+      "id": "nonAvailabilityCertificate",
+      "name": "Non-availability certificate (Form 10A/10B)",
+      "nameHi": "अनुपलब्धता प्रमाणपत्र (फ़ॉर्म 10A/10B)",
+      "requirement": "mandatory",
+      "why": "Maharashtra's checklist requires a Non-availability Certificate in Form 10A/10B for delayed reporting beyond 30 days.",
+      "alternatives": [
+        "Form 10A or Form 10B non-availability certificate, as required by the Registrar"
+      ],
+      "ifMissing": "Apply to the Registrar for the non-availability certificate before submitting the delayed registration application.",
+      "showIf": {
+        "applicationType": ["delayedRegistration"],
+        "reportingDelay": ["day31To365", "oneToTwoYears", "overTwoYears", "notSure"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
+    },
+    {
+      "id": "informantAffidavit",
+      "name": "Affidavit or declaration by the informant",
+      "nameHi": "सूचक का शपथपत्र या घोषणापत्र",
+      "requirement": "mandatory",
+      "why": "The Public Health checklist requires an affidavit/declaration by the informant for delayed reporting beyond 30 days.",
+      "alternatives": [
+        "Affidavit or declaration by the informant in the format accepted by the Registrar"
+      ],
+      "ifMissing": "Ask the Registrar for the current format and complete it before submitting the delayed registration application.",
+      "showIf": {
+        "applicationType": ["delayedRegistration"],
+        "reportingDelay": ["day31To365", "oneToTwoYears", "overTwoYears", "notSure"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
+    },
+    {
+      "id": "competentAuthorityPermission",
+      "name": "Permission from the competent authority for 31 days to one year",
+      "nameHi": "31 दिन से एक वर्ष तक के लिए सक्षम प्राधिकारी की अनुमति",
+      "requirement": "either-or",
+      "why": "The checklist lists permission from the Block Development Officer in rural areas or the Executive Health Officer / Medical Officer / Chief Officer of the ULB / Chief Executive Officer of the Cantonment Board in urban areas for reporting after 30 days but within one year.",
+      "alternatives": [
+        "Rural: written permission of the Block Development Officer",
+        "Urban: written permission of the Executive Health Officer, Medical Officer, Chief Officer of the ULB or Chief Executive Officer of the Cantonment Board"
+      ],
+      "ifMissing": "Identify your rural or urban authority first and obtain written permission before submitting the delayed registration application.",
+      "showIf": {
+        "applicationType": ["delayedRegistration"],
+        "reportingDelay": ["day31To365", "notSure"]
+      },
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
+    },
+    {
+      "id": "districtMagistrateOrder",
+      "name": "Order for delayed registration between one and two years",
+      "nameHi": "एक से दो वर्ष के विलंबित नोंदणी के लिए आदेश",
+      "requirement": "either-or",
+      "why": "Section 13(3) as substituted by the Registration of Births and Deaths (Amendment) Act, 2026, effective 1 October 2026, requires an order of the District Magistrate, Sub-Divisional Magistrate or an Executive Magistrate authorised by the District Magistrate for delayed information after one year but within two years.",
+      "alternatives": [
+        "Order of the District Magistrate having jurisdiction",
+        "Order of the Sub-Divisional Magistrate having jurisdiction",
+        "Order of an Executive Magistrate authorised by the District Magistrate"
+      ],
+      "ifMissing": "Contact the Registrar and the District Magistrate's office for the current application format; do not rely on older checklist wording saying only a Magistrate after one year (TODO: verify local implementation).",
+      "showIf": {
+        "applicationType": ["delayedRegistration"],
+        "reportingDelay": ["oneToTwoYears", "notSure"]
+      },
+      "source": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf"
+    },
+    {
+      "id": "judicialMagistrateOrder",
+      "name": "Order for delayed registration after two years",
+      "nameHi": "दो वर्ष से अधिक विलंबित नोंदणी के लिए आदेश",
+      "requirement": "mandatory",
+      "why": "Section 13(3A) inserted by the Registration of Births and Deaths (Amendment) Act, 2026, effective 1 October 2026, requires an order of a Judicial Magistrate of the First Class having jurisdiction after verifying the birth.",
+      "alternatives": [
+        "Order of the Judicial Magistrate of the First Class having jurisdiction over the place of birth"
+      ],
+      "ifMissing": "Ask the Registrar which court and verification documents are required for your place of birth before filing the application.",
+      "showIf": {
+        "applicationType": ["delayedRegistration"],
+        "reportingDelay": ["overTwoYears", "notSure"]
+      },
+      "source": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf"
+    },
+    {
+      "id": "applicationReferenceNumber",
+      "name": "Application Reference Number",
+      "nameHi": "आवेदन संदर्भ क्रमांक",
+      "requirement": "mandatory",
+      "why": "The official CRS Download Certificate page asks for the Application Reference Number before an OTP is sent for PDF certificate download.",
+      "alternatives": [
+        "Application Reference Number from the CRS portal acknowledgement",
+        "Acknowledgement or application ID from the Aaple Sarkar or ULB channel used for the birth entry"
+      ],
+      "ifMissing": "Find the number in the acknowledgement SMS, email or receipt. If it is lost, ask the Registrar or the portal help channel how to retrieve it.",
+      "showIf": {
+        "applicationType": ["certifiedCopy", "addName", "correction"]
+      },
+      "source": "https://dc.crsorgi.gov.in/crs/dwnld"
+    },
+    {
+      "id": "registeredMobile",
+      "name": "Mobile number registered with the application",
+      "nameHi": "आवेदन के साथ पंजीकृत मोबाइल नंबर",
+      "requirement": "mandatory",
+      "why": "The CRS download instructions say an OTP is automatically sent to the registered mobile number and must be verified before the certificate is downloaded.",
+      "alternatives": [
+        "The mobile number used at CRS registration or on the birth application"
+      ],
+      "ifMissing": "Use the registered number to receive the OTP. If access is lost, contact the official portal help channel or the Registrar for the approved recovery process.",
+      "showIf": {
+        "applicationType": ["certifiedCopy", "addName", "correction"]
+      },
+      "source": "https://dc.crsorgi.gov.in/crs/dwnld"
+    },
+    {
+      "id": "existingBirthEntryProof",
+      "name": "Details or proof of the existing birth entry",
+      "nameHi": "मौजूदा जन्म प्रविष्टि के विवरण या प्रमाण",
+      "requirement": "either-or",
+      "why": "To add a name or correct an entry, the Registrar must first locate the registered birth entry; the DMA FAQ directs correction applications with supporting documents to the Registrar at the ULB.",
+      "alternatives": [
+        "Existing birth certificate or registration number",
+        "Date, place and parents' names sufficient for the Registrar to locate the entry"
+      ],
+      "ifMissing": "Ask the Registrar or ULB CFC how to search for the birth entry before applying for name inclusion or correction.",
+      "showIf": {
+        "applicationType": ["addName", "correction"]
+      },
+      "source": "https://mahadma.maharashtra.gov.in/en/faq"
+    },
+    {
+      "id": "nameInclusionApplication",
+      "name": "Application to include the child's name",
+      "nameHi": "बच्चे का नाव जोड़ने का आवेदन",
+      "requirement": "mandatory",
+      "why": "Rule 10 of the Maharashtra Registration of Births and Deaths Rules, 2000 provides for a parent or guardian to give the child's name in writing, and for an application with prescribed proof after 12 months.",
+      "alternatives": [
+        "Written application to the Registrar under Rule 10"
+      ],
+      "ifMissing": "Ask the Registrar for the current Rule 10 application format and confirm whether the ordinary 12-month route or the later-fee route applies.",
+      "showIf": {
+        "applicationType": ["addName"]
+      },
+      "source": "https://mahadma.maharashtra.gov.in/wp-content/uploads/2025/07/Maharashtra-Birth-_-Death-registration-rules-20001459421184.pdf"
+    },
+    {
+      "id": "nameProof",
+      "name": "Proof of the name to be entered",
+      "nameHi": "दर्ज किए जाने वाले नाव का प्रमाण",
+      "requirement": "either-or",
+      "why": "Rule 10(2) of the Maharashtra Rules 2000 refers to an application with prescribed proof or a certified extract, but the checked official sources do not publish a fixed list of acceptable name proofs.",
+      "alternatives": [
+        "Any proof of the name accepted by the Registrar under Rule 10 (exact list not published in the sources checked — TODO: verify)",
+        "Certified extract showing the name, where required by the Registrar"
+      ],
+      "ifMissing": "Confirm the acceptable proof with the Registrar before submitting; do not assume a particular school or identity record will be accepted.",
+      "showIf": {
+        "applicationType": ["addName"]
+      },
+      "source": "https://mahadma.maharashtra.gov.in/wp-content/uploads/2025/07/Maharashtra-Birth-_-Death-registration-rules-20001459421184.pdf"
+    },
+    {
+      "id": "correctionApplication",
+      "name": "Correction application for the birth record",
+      "nameHi": "जन्म नोंद का सुधार आवेदन",
+      "requirement": "mandatory",
+      "why": "The Directorate of Municipal Administration FAQ says to submit a correction application with supporting documents to the Registrar at the ULB.",
+      "alternatives": [
+        "Correction application in the format accepted by the Registrar at the ULB"
+      ],
+      "ifMissing": "Ask the Registrar at the ULB or the concerned Registrar holding the register for the current correction application format.",
+      "showIf": {
+        "applicationType": ["correction"]
+      },
+      "source": "https://mahadma.maharashtra.gov.in/en/faq"
+    },
+    {
+      "id": "supportingCorrectionProof",
+      "name": "Supporting documents for the correction",
+      "nameHi": "सुधार के लिए सहायक दस्तावेज़",
+      "requirement": "mandatory",
+      "why": "The DMA FAQ requires supporting documents with the correction application, and Rule 11 of the Maharashtra Rules 2000 provides for verification of errors and additional proof.",
+      "alternatives": [
+        "Official record showing the correct entry, accepted by the Registrar",
+        "Affidavit and supporting proof where the Registrar requires additional evidence under Rule 11"
+      ],
+      "ifMissing": "Ask the Registrar exactly which record proves the correction; Rule 11 does not publish a fixed list for every type of error (TODO: verify).",
+      "showIf": {
+        "applicationType": ["correction"]
+      },
+      "source": "https://mahadma.maharashtra.gov.in/en/faq"
+    }
+  ],
+  "rejectionTips": [
+    {
+      "title": "Applied through the wrong route",
+      "fix": "Match the route to the event: ULB CFC/Registrar for urban births, the Aaple Sarkar rural Birth Certificate service for the notified rural route, and the central CRS portal for public reporting of home births where accepted. Confirm the active local route before submitting.",
+      "source": "https://mahadma.maharashtra.gov.in/en/faq"
+    },
+    {
+      "title": "Delayed registration without the current authority's order",
+      "fix": "For after one year, use the 2026 amended section 13: DM/SDM/authorised Executive Magistrate for one to two years, and Judicial Magistrate of the First Class after two years. Older Maharashtra checklist wording may not reflect the current rule; confirm with the Registrar.",
+      "source": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf"
+    },
+    {
+      "title": "Missing Form 1 or home-birth declaration",
+      "fix": "Use Form No. 1 Birth Report for institutional births and the parents' declaration in Form No. 1 for home births, plus any other document the Registrar requires.",
+      "source": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf"
+    },
+    {
+      "title": "Cannot download the certificate",
+      "fix": "Enter the exact Application Reference Number on the official CRS Download Certificate page and verify the OTP sent to the mobile number registered on the application.",
+      "source": "https://dc.crsorgi.gov.in/crs/dwnld"
+    },
+    {
+      "title": "Name addition treated as an ordinary correction",
+      "fix": "Adding a name to a birth registered without one follows Rule 10, while correcting a wrong entry follows Rule 11 and the ULB correction process. Ask the Registrar to classify the request correctly.",
+      "source": "https://mahadma.maharashtra.gov.in/wp-content/uploads/2025/07/Maharashtra-Birth-_-Death-registration-rules-20001459421184.pdf"
+    },
+    {
+      "title": "Fee amount did not match the local office",
+      "fix": "Check the Public Health checklist amounts with your ULB or Gram Panchayat, because local byelaws may vary the fee. Do not use the central CRS Model Rules 2024 indicative table as the Maharashtra amount.",
+      "source": "https://dc.crsorgi.gov.in/crs/pricing"
+    }
+  ],
+  "sources": [
+    {
+      "label": "CRS portal — Home (Maharashtra listed as open for public birth/death reporting)",
+      "url": "https://dc.crsorgi.gov.in/crs/home",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "CRS portal — Product & Services",
+      "url": "https://dc.crsorgi.gov.in/crs/product-services",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "CRS portal — Download Certificate instructions",
+      "url": "https://dc.crsorgi.gov.in/crs/dwnld",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "CRS portal — Pricing and state-wise fee note",
+      "url": "https://dc.crsorgi.gov.in/crs/pricing",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "CRS portal — About CRS (continuous and permanent registration)",
+      "url": "https://dc.crsorgi.gov.in/crs/about",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "CRS procedural FAQ",
+      "url": "https://dc.crsorgi.gov.in/assets/download/FAQ_of_CRS_Latest.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Registration of Births and Deaths (Amendment) Act, 2026 and commencement notification S.O. 5081(E)",
+      "url": "https://dc.crsorgi.gov.in/assets/download/RBD_act_2026.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "CRS circular — extension of period for insertion of name in birth record",
+      "url": "https://dc.crsorgi.gov.in/assets/circulars/Circulars_Extention_Period_Insertion_of_name_birth_record.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "CRS circular — issuance of birth certificate before discharge of mother from hospital",
+      "url": "https://dc.crsorgi.gov.in/assets/circulars/CRS_Circular_Issuance_of_Birth_Certificate_before_discharge_of_mother_from_hospital_12062025.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Maharashtra Aaple Sarkar — rural Birth Certificate service (ServiceId 2476)",
+      "url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=2476",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Maharashtra Public Health Department — Fees, Procedure and Document Checklist for Birth Registration Certificate",
+      "url": "https://aaplesarkar.mahaonline.gov.in/pdf/MHEODB_FeesProcedureChecklist_BirthCertificate.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Maharashtra Registration of Births and Deaths Rules, 2000 (Directorate of Municipal Administration scan)",
+      "url": "https://mahadma.maharashtra.gov.in/wp-content/uploads/2025/07/Maharashtra-Birth-_-Death-registration-rules-20001459421184.pdf",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Directorate of Municipal Administration — Birth Certificate service",
+      "url": "https://mahadma.maharashtra.gov.in/en/services/birth-certificate",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Directorate of Municipal Administration — FAQ (CFC centre, Registrar corrections)",
+      "url": "https://mahadma.maharashtra.gov.in/en/faq",
+      "checked": "2026-12-17"
+    },
+    {
+      "label": "Zilla Parishad Jalna — Health Department (current delayed-registration authorities and central CRS link)",
+      "url": "https://zpjalna.maharashtra.gov.in/en/health-department",
+      "checked": "2026-12-17"
+    }
+  ],
+  "unverified": [
+    "TODO: verify which of the central CRS portal, Aaple Sarkar rural service and ULB CFC/online channels is currently active for each district and type of birth in Maharashtra.",
+    "TODO: verify Maharashtra's implementing rules or circulars after the central RBD (Amendment) Act, 2026 came into force on 1 October 2026; older Maharashtra Rules and checklists still describe earlier delayed-registration authorities.",
+    "TODO: verify the current name-inclusion position after 27 April 2026; the official central circular model and Maharashtra checklist refer to that extension, but no later official extension was found.",
+    "TODO: verify the exact documents accepted as 'any other document(s) required by Registrar' for home births and as proof of a child's name under Rule 10.",
+    "TODO: verify current ULB and Gram Panchayat fees, including delayed-registration fees after the 2026 amendment, because the state checklist says local byelaws may vary the amounts.",
+    "TODO: verify separate timelines for delayed registration, name inclusion and correction; the official sources checked only list three days urban and five days rural for certificate issuance.",
+    "TODO: verify the current online application and payment flow for name inclusion and corrections on the CRS, Aaple Sarkar and ULB portals.",
+    "TODO: verify how Maharashtra implements the 12 June 2025 central circular on issuing birth certificates before maternal discharge in hospitals.",
+    "TODO: verify the certified-copy route for urban births if the applicant has only registration details and no Application Reference Number."
+  ]
+}
