@@ -30,6 +30,11 @@
     "test:fix-guide-integration": "node scripts/test-fix-guide-integration.mjs",
     "test:fix-guide": "node scripts/test-fix-guide-checker.mjs",
     "test:audit": "node scripts/test-final-audit.mjs",
+    "test:fix-it-data": "node scripts/test-fix-it-data.mjs",
+    "test:fix-it-logic": "node scripts/test-fix-it-logic.mjs",
+    "test:fix-it-integration": "node scripts/test-fix-it-integration.mjs",
+    "test:fix-it-final": "node scripts/test-fix-it-final.mjs",
+    "test:fix-it": "node scripts/test-fix-it-checker.mjs",
     "test:visual": "node scripts/visual-check.mjs",
     "docs:hindi": "node scripts/build-hindi-proofreading.mjs"
   },

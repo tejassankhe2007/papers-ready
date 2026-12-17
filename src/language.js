@@ -459,12 +459,54 @@ export const hindi = {
     'आधिकारिक नियम और सुधार चरण देखने के लिए नीचे कोई दस्तावेज़ चुनें।',
   'Official rule': 'आधिकारिक नियम',
   'Fix-it step': 'सुधार का चरण',
-  'This guide is guidance only. It is not official approval.':
-    'यह मार्गदर्शिका केवल सहायता के लिए है। यह आधिकारिक मंज़ूरी नहीं है।',
   'No fix-it steps available for this service yet.':
     'इस सेवा के लिए अभी कोई सुधार चरण उपलब्ध नहीं है।',
   'Always confirm the current rules on the official website before you apply.':
     'आवेदन से पहले मौजूदा नियम हमेशा आधिकारिक वेबसाइट पर जाँचें।',
+
+  // Fix-It Guide with Document Roadmap
+  'Fix-It Guide with Document Roadmap': 'दस्तावेज़ मार्गदर्शिका के साथ सुधार मार्गदर्शिका',
+  'Mark the documents you already have. See what to fix and what to get next.':
+    'जो दस्तावेज़ आपके पास पहले से हैं उन्हें चिह्नित करें। फिर देखें कि क्या सुधारना है और आगे क्या लेना है।',
+  'Nothing is uploaded': 'कुछ भी अपलोड नहीं होता',
+  'Your choices and check results stay in this tab only. Refreshing clears them.':
+    'आपके चुनाव और जाँच के नतीजे केवल इसी टैब में रहते हैं। रीफ़्रेश करने पर वे हट जाते हैं।',
+  'No service selected': 'कोई सेवा नहीं चुनी गई',
+  'Choose a service above to start your document roadmap.':
+    'दस्तावेज़ मार्गदर्शिका शुरू करने के लिए ऊपर कोई सेवा चुनें।',
+  'Your documents': 'आपके दस्तावेज़',
+  'Tick what you already have. Nothing is uploaded or saved.':
+    'जो आपके पास पहले से है उस पर टिक लगाएँ। कुछ भी अपलोड या सेव नहीं होता।',
+  'All documents ready': 'सभी दस्तावेज़ तैयार हैं',
+  'You have everything needed for this service.':
+    'इस सेवा के लिए आपके पास सब कुछ है।',
+  'Do this next': 'अगले चरण में ये करें',
+  'Nothing to do right now': 'अभी कुछ करने की ज़रूरत नहीं है',
+  'Every remaining document is blocked. Fix a prerequisite first.':
+    'बाकी सभी दस्तावेज़ अवरुद्ध हैं। पहले कोई पूर्व शर्त पूरी करें।',
+  Progress: 'प्रगति',
+  '{done} of {total} documents ready': '{total} में से {done} दस्तावेज़ तैयार',
+  'Problems found': 'मिली समस्याएँ',
+  'No problems found': 'कोई समस्या नहीं मिली',
+  Step: 'चरण',
+  Done: 'पूर्ण',
+  'Needs fix': 'सुधार ज़रूरी',
+  'To get': 'लेना है',
+  Blocked: 'अवरुद्ध',
+  'Blocked by: {names}': 'इसके कारण अवरुद्ध: {names}',
+  'This guide is guidance only. It is not official approval.':
+    'यह मार्गदर्शिका केवल सहायता के लिए है। यह आधिकारिक मंज़ूरी नहीं है।',
+  'Your choices stay in this tab’s memory and are cleared when you refresh.':
+    'आपके चुनाव केवल इसी टैब की मेमोरी में रहते हैं और रीफ़्रेश करने पर हट जाते हैं।',
+  'How to fix': 'कैसे सुधारें',
+  'Hide steps': 'चरण छिपाएँ',
+  Blocker: 'रुकावट',
+  Warning: 'चेतावनी',
+  'Why this is a problem': 'यह समस्या क्यों है',
+  'Numbered steps': 'क्रमांकित चरण',
+  'Where to go': 'कहाँ जाना है',
+  'Documents needed': 'ज़रूरी दस्तावेज़',
+  'No fix steps available': 'कोई सुधार चरण उपलब्ध नहीं है',
 
   // 404
   "We couldn't find that page": 'हमें वह पेज नहीं मिला',

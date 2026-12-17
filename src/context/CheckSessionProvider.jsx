@@ -16,6 +16,26 @@ export function CheckSessionProvider({ children }) {
   const [detailsResult, setDetailsResult] = useState(null)
   const [photoResult, setPhotoResult] = useState(null)
   const [formatInputs, setFormatInputs] = useState(EMPTY_FORMAT_INPUTS)
+  const [fixItState, setFixItState] = useState({
+    serviceId: '',
+    userDocuments: [],
+  })
+
+  const setFixItService = useCallback((serviceId) => {
+    setFixItState({ serviceId, userDocuments: [] })
+  }, [])
+
+  const toggleFixItDocument = useCallback((documentId) => {
+    setFixItState((previous) => {
+      const owned = previous.userDocuments ?? []
+      return {
+        ...previous,
+        userDocuments: owned.includes(documentId)
+          ? owned.filter((id) => id !== documentId)
+          : [...owned, documentId],
+      }
+    })
+  }, [])
 
   // Format results are derived from the in-memory inputs, so they are always
   // up to date and available to the Fix-It Guide later.
@@ -43,6 +63,9 @@ export function CheckSessionProvider({ children }) {
       formatResults,
       setFormatInput,
       clearFormats,
+      fixItState,
+      setFixItService,
+      toggleFixItDocument,
     }),
     [
       detailsDocs,
@@ -52,6 +75,9 @@ export function CheckSessionProvider({ children }) {
       formatResults,
       setFormatInput,
       clearFormats,
+      fixItState,
+      setFixItService,
+      toggleFixItDocument,
     ],
   )
 
